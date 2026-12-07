@@ -1,0 +1,729 @@
+{
+  "keys": [
+    "stage",
+    "seed",
+    "n_splits",
+    "cv",
+    "xgb_params",
+    "predictors_numeric",
+    "predictors_categorical",
+    "poc_maoc_log_transform",
+    "smearing_estimator",
+    "georgiou",
+    "hassink",
+    "analysis_n",
+    "georgiou_stats",
+    "cs_sun_vs_soilgrids",
+    "models",
+    "organic_sensitivity_apply_mineral_model",
+    "grid",
+    "elapsed_s",
+    "sunonly_fPOC_cv",
+    "stage2"
+  ],
+  "section_keys": {
+    "stage": "str",
+    "seed": "int",
+    "n_splits": "int",
+    "cv": "str",
+    "xgb_params": [
+      "n_estimators",
+      "max_depth",
+      "learning_rate",
+      "subsample",
+      "colsample_bytree",
+      "min_child_weight",
+      "tree_method",
+      "n_jobs",
+      "random_state",
+      "verbosity"
+    ],
+    "predictors_numeric": "list",
+    "predictors_categorical": "list",
+    "poc_maoc_log_transform": "bool",
+    "smearing_estimator": "str",
+    "georgiou": [
+      "citation",
+      "doi",
+      "url",
+      "quantile",
+      "intercept",
+      "cs_unit",
+      "cs_size_cutoff_um",
+      "moc_unit",
+      "beta_per_pct_CS",
+      "beta_90pct_CI",
+      "beta_mgC_per_g_mineral",
+      "beta_mgC_90pct_CI",
+      "hm_definition",
+      "lm_definition",
+      "sun_hm_lm_source"
+    ],
+    "hassink": [
+      "doi",
+      "computed",
+      "checked",
+      "source",
+      "is_oa",
+      "oa_status",
+      "has_repository_copy",
+      "oa_locations",
+      "title",
+      "journal",
+      "published_date",
+      "reason"
+    ],
+    "analysis_n": [
+      "sun_mineral_in_grid_rows",
+      "sun_mineral_sites",
+      "sun_organic_rows",
+      "fpoc_rows",
+      "fpoc_sites",
+      "fpoc_by_source",
+      "sun_method",
+      "sun_landcover",
+      "sun_HM_LM",
+      "liu_strict_dups_removed",
+      "sun_outside_0p5_grid"
+    ],
+    "georgiou_stats": [
+      "overall_mineral_in_grid",
+      "by_mineral",
+      "by_landcover",
+      "n_missing_mineral_type"
+    ],
+    "cs_sun_vs_soilgrids": [
+      "n",
+      "pearson_r",
+      "median_sun_minus_sg"
+    ],
+    "models": [
+      "POC",
+      "MAOC",
+      "fPOC",
+      "POC_incl_organic_sensitivity",
+      "MAOC_incl_organic_sensitivity"
+    ],
+    "organic_sensitivity_apply_mineral_model": [
+      "n",
+      "SOC_g_kg",
+      "POC",
+      "MAOC",
+      "note"
+    ],
+    "grid": [
+      "resolution_deg",
+      "nlat",
+      "nlon",
+      "lat_range",
+      "silt_file",
+      "sg_cs_0_30"
+    ],
+    "elapsed_s": "float",
+    "sunonly_fPOC_cv": [
+      "n",
+      "R2",
+      "RMSE",
+      "MAE",
+      "bias",
+      "n_sites"
+    ],
+    "stage2": [
+      "baseline_adj",
+      "baseline_rawCS",
+      "gcm_counts_excl_BCC",
+      "gwl4_ssp245_nGCM",
+      "gwl4_ssp245_flag",
+      "gwl1.5_ssp585",
+      "gwl2.0_ssp585",
+      "gwl3.0_ssp585",
+      "gwl4.0_ssp585",
+      "gwl1.5_ssp245",
+      "gwl2.0_ssp245",
+      "gwl3.0_ssp245",
+      "gwl4.0_ssp245",
+      "cs_sensitivity",
+      "fPOC_threshold",
+      "mask",
+      "cs_bias",
+      "HM_LM_classifier",
+      "sunonly_fPOC_cv",
+      "NBOOT",
+      "models_excluded",
+      "elapsed_s",
+      "supersaturation_note",
+      "aoa_fPOC_repair",
+      "map_agreement_and_area",
+      "fPOC_threshold_regional_ssp585",
+      "baseline_by_zone_and_landcover",
+      "ssp245_global_from_budgets",
+      "oversat_map_fullmodel_area_frac",
+      "figures",
+      "realised",
+      "realised_methods",
+      "gcm_spread",
+      "gcm_inventory",
+      "nboot_note",
+      "si_figures",
+      "figure_extras"
+    ]
+  },
+  "xgb_params": {
+    "n_estimators": 600,
+    "max_depth": 6,
+    "learning_rate": 0.04,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 5,
+    "tree_method": "hist",
+    "n_jobs": 8,
+    "random_state": 2026,
+    "verbosity": 0
+  },
+  "predictors_numeric": [
+    "clim_MAT",
+    "clim_DTR",
+    "clim_TSEAS",
+    "clim_MAP",
+    "clim_PSEAS",
+    "clim_AI",
+    "elev",
+    "CS_use",
+    "depth_mid"
+  ],
+  "cv": "GroupKFold by site_id (unique lat,lon to 6 decimals); random grouping, not spatial blocking",
+  "elapsed_s": 26.8,
+  "NBOOT": null,
+  "stage2": {
+    "mask": {
+      "n_cells": 29101,
+      "area_Mkm2": 72.40093885963756,
+      "n_organic_excluded": 6470,
+      "organic_area_Mkm2": 8.542760041203357,
+      "note": "Mineral vegetated topsoil 0–30 cm: SoilGrids 0–30 cm SOC <=120 g/kg, vegetated fraction >=0.10, water/snow <0.50, lat>=-60. Climate zones (not WWF biomes; no local ecoregion raster) follow paper 1: dryland AI<0.65, tropical_humid MAT>=20 and AI>=0.65, boreal_polar MAT<0, else temperate_humid. Tundra class: MAT<0 and dominant herb/shrub. Method on the grid: particle_size; depth_mid=15 cm. Capacity held fixed (texture and mineralogy fixed), so Δdeficit = −ΔMAOC."
+    },
+    "NBOOT": 20,
+    "models_excluded": [
+      "BCC-CSM2-MR"
+    ],
+    "elapsed_s": 499.2,
+    "aoa_fPOC_repair": {
+      "issue": "Merged fPOC row-level AOA threshold collapsed to 0 (Q3 of leave-one-row DI was 0 because many training rows share a site or identical features). Maps aoa_fPOC_* were therefore all-false. Stock summaries labelled aoa_dfPOC use the POC∩MAOC AOA, not the collapsed fPOC AOA.",
+      "fix": "Site-grouped AOA: DI is distance to the nearest training row from a different site, same Tukey rule (Q3+1.5·IQR). Only merged-fPOC AOA maps were overwritten; POC/MAOC AOA and member_budgets were left unchanged.",
+      "row_level": {
+        "thr": 0.0,
+        "train_aoa": 0.7712883189741535,
+        "frac_di_zero": 0.7712883189741535,
+        "di_q1": 0.0,
+        "di_q3": 0.0,
+        "dbar": 0.05752513000624629,
+        "note": "Row-level k=2 (leave-one-row-out) DI; Q3=0 when many same-site or duplicate feature rows exist, collapsing the Tukey threshold to 0 and masking the entire grid out of AOA."
+      },
+      "site_grouped": {
+        "dbar": 0.033223438093681355,
+        "thr": 3.626585446673661,
+        "train_aoa": 0.977837061358506,
+        "n": 9982.0,
+        "n_sites": 2719.0,
+        "n_no_other_site": 236.0,
+        "di_median": 0.8215930737046983,
+        "di_q3": 1.4895406612779063,
+        "frac_di_zero": 0.2614706471648968
+      },
+      "baseline_area_frac_site_grouped": 0.6090959910130792,
+      "gwl_ssp585_area_frac": {
+        "gwl1.5": {
+          "n_gcm": 15,
+          "area_frac_majority": 0.6047386026579713,
+          "area_frac_mean": 0.6022098507242637
+        },
+        "gwl2.0": {
+          "n_gcm": 15,
+          "area_frac_majority": 0.5954766144347946,
+          "area_frac_mean": 0.5918525890034575
+        },
+        "gwl3.0": {
+          "n_gcm": 15,
+          "area_frac_majority": 0.5573748803091311,
+          "area_frac_mean": 0.5518763941261042
+        },
+        "gwl4.0": {
+          "n_gcm": 12,
+          "area_frac_majority": 0.5076121492707196,
+          "area_frac_mean": 0.49263339715133475
+        }
+      },
+      "sunonly_baseline_area_frac_rowlevel": 0.16257300972938538,
+      "POC_MAOC_intersection_baseline_area_frac": 0.26133835315704346
+    },
+    "oversat_map_fullmodel_area_frac": 0.0010270955972373486,
+    "realised": {
+      "gwl1.5_ssp585": {
+        "n_gcm": 15,
+        "dt_yr": {
+          "mean": 42.13333333333333,
+          "lo": 30.1,
+          "hi": 53.550000000000004,
+          "n": 15
+        },
+        "map_committed_POC_Pg": {
+          "mean": -8.104220275092059,
+          "lo": -8.104220275092057,
+          "hi": -8.104220275092057,
+          "n": 15
+        },
+        "map_committed_MAOC_Pg": {
+          "mean": -8.382637487906432,
+          "lo": -8.382637487906429,
+          "hi": -8.382637487906429,
+          "n": 15
+        },
+        "realised_POC_fast_map_Pg": {
+          "mean": -6.279242013760198,
+          "lo": -6.582039138566227,
+          "hi": -5.842088193062361,
+          "n": 15
+        },
+        "realised_POC_slow_map_Pg": {
+          "mean": -0.23162521750110607,
+          "lo": -0.292356971292671,
+          "hi": -0.16686489711754185,
+          "n": 15
+        },
+        "realised_MAOC_fast_map_Pg": {
+          "mean": -5.433509538482922,
+          "lo": -5.898274135358424,
+          "hi": -4.783837489452495,
+          "n": 15
+        },
+        "realised_MAOC_slow_map_Pg": {
+          "mean": -0.2856857309566401,
+          "lo": -0.36021836333066326,
+          "hi": -0.20607113436211513,
+          "n": 15
+        },
+        "committed_POC_budget_Pg": {
+          "mean": -8.104950059574854,
+          "lo": -12.701643581352885,
+          "hi": -4.722850801327442,
+          "n": 300
+        },
+        "committed_MAOC_budget_Pg": {
+          "mean": -8.373303532911498,
+          "lo": -12.68751597827244,
+          "hi": -4.5490793656204165,
+          "n": 300
+        },
+        "realised_POC_fast_scaled_Pg": {
+          "mean": -6.287354176611168,
+          "lo": -9.843618435474106,
+          "hi": -3.576744564089382,
+          "n": 300
+        },
+        "realised_POC_slow_scaled_Pg": {
+          "mean": -0.23303518397238454,
+          "lo": -0.4005857534060539,
+          "hi": -0.1119850691563564,
+          "n": 300
+        },
+        "realised_MAOC_fast_scaled_Pg": {
+          "mean": -5.446307807925842,
+          "lo": -8.655419706506974,
+          "hi": -2.673601322929082,
+          "n": 300
+        },
+        "realised_MAOC_slow_scaled_Pg": {
+          "mean": -0.2880571902675128,
+          "lo": -0.501318306335301,
+          "hi": -0.12206449812652034,
+          "n": 300
+        },
+        "fraction_POC_fast": {
+          "mean": 0.7748113699548809,
+          "lo": 0.7089240597861679,
+          "hi": 0.8186456019289798,
+          "n": 300
+        },
+        "fraction_POC_slow": {
+          "mean": 0.028580814642093996,
+          "lo": 0.01918329809758634,
+          "hi": 0.03767012364644934,
+          "n": 300
+        },
+        "fraction_MAOC_fast": {
+          "mean": 0.6481861521891896,
+          "lo": 0.5539856740438542,
+          "hi": 0.7134233001545681,
+          "n": 300
+        },
+        "fraction_MAOC_slow": {
+          "mean": 0.03408064960089194,
+          "lo": 0.022909159859285502,
+          "hi": 0.044862717821059155,
+          "n": 300
+        }
+      },
+      "gwl2.0_ssp585": {
+        "n_gcm": 15,
+        "dt_yr": {
+          "mean": 54.266666666666666,
+          "lo": 40.45,
+          "hi": 67.6,
+          "n": 15
+        },
+        "map_committed_POC_Pg": {
+          "mean": -10.816927086663638,
+          "lo": -10.816927086663636,
+          "hi": -10.816927086663636,
+          "n": 15
+        },
+        "map_committed_MAOC_Pg": {
+          "mean": -11.266738191106016,
+          "lo": -11.266738191106018,
+          "hi": -11.266738191106018,
+          "n": 15
+        },
+        "realised_POC_fast_map_Pg": {
+          "mean": -8.765580388006883,
+          "lo": -9.098213334854103,
+          "hi": -8.311898079720603,
+          "n": 15
+        },
+        "realised_POC_slow_map_Pg": {
+          "mean": -0.39273714211352373,
+          "lo": -0.4853671715105215,
+          "hi": -0.2955562419257098,
+          "n": 15
+        },
+        "realised_MAOC_fast_map_Pg": {
+          "mean": -7.907697141315449,
+          "lo": -8.43082151557915,
+          "hi": -7.207884681961526,
+          "n": 15
+        },
+        "realised_MAOC_slow_map_Pg": {
+          "mean": -0.4860035005833414,
+          "lo": -0.5999374025460342,
+          "hi": -0.3662578823116524,
+          "n": 15
+        },
+        "committed_POC_budget_Pg": {
+          "mean": -10.815988085056214,
+          "lo": -15.96333083192778,
+          "hi": -6.128874472807094,
+          "n": 300
+        },
+        "committed_MAOC_budget_Pg": {
+          "mean": -11.245127413206204,
+          "lo": -16.626070716764648,
+          "hi": -6.2666584506373475,
+          "n": 300
+        },
+        "realised_POC_fast_scaled_Pg": {
+          "mean": -8.77153206856841,
+          "lo": -12.861131022247235,
+          "hi": -4.815382621882335,
+          "n": 300
+        },
+        "realised_POC_slow_scaled_Pg": {
+          "mean": -0.3943373595861309,
+          "lo": -0.6178154628427394,
+          "hi": -0.18577795415080584,
+          "n": 300
+        },
+        "realised_MAOC_fast_scaled_Pg": {
+          "mean": -7.912147888433065,
+          "lo": -11.825722224847098,
+          "hi": -4.090981244279695,
+          "n": 300
+        },
+        "realised_MAOC_slow_scaled_Pg": {
+          "mean": -0.4888720371532767,
+          "lo": -0.8012690062034898,
+          "hi": -0.21762384806896118,
+          "n": 300
+        },
+        "fraction_POC_fast": {
+          "mean": 0.8103577215394295,
+          "lo": 0.7591154857065251,
+          "hi": 0.8436704176911946,
+          "n": 300
+        },
+        "fraction_POC_slow": {
+          "mean": 0.03630764439539725,
+          "lo": 0.025714341351384833,
+          "hi": 0.04576062328454859,
+          "n": 300
+        },
+        "fraction_MAOC_fast": {
+          "mean": 0.7018621545282554,
+          "lo": 0.6262102885604401,
+          "hi": 0.7522154662000059,
+          "n": 300
+        },
+        "fraction_MAOC_slow": {
+          "mean": 0.04313613153512286,
+          "lo": 0.030601486064970644,
+          "hi": 0.054297365090783145,
+          "n": 300
+        }
+      },
+      "gwl3.0_ssp585": {
+        "n_gcm": 15,
+        "dt_yr": {
+          "mean": 74.6,
+          "lo": 58.1,
+          "hi": 91.3,
+          "n": 15
+        },
+        "map_committed_POC_Pg": {
+          "mean": -16.132001616961336,
+          "lo": -16.13200161696134,
+          "hi": -16.13200161696134,
+          "n": 15
+        },
+        "map_committed_MAOC_Pg": {
+          "mean": -16.858575874618477,
+          "lo": -16.858575874618477,
+          "hi": -16.858575874618477,
+          "n": 15
+        },
+        "realised_POC_fast_map_Pg": {
+          "mean": -13.62866082747472,
+          "lo": -14.024231765034704,
+          "hi": -13.136646503383451,
+          "n": 15
+        },
+        "realised_POC_slow_map_Pg": {
+          "mean": -0.7777808045717304,
+          "lo": -0.9426645358908725,
+          "hi": -0.6126518688193023,
+          "n": 15
+        },
+        "realised_MAOC_fast_map_Pg": {
+          "mean": -12.84749977020989,
+          "lo": -13.462694265225283,
+          "hi": -12.088445104993811,
+          "n": 15
+        },
+        "realised_MAOC_slow_map_Pg": {
+          "mean": -0.9680700835004892,
+          "lo": -1.1717264040008057,
+          "hi": -0.7637337769938842,
+          "n": 15
+        },
+        "committed_POC_budget_Pg": {
+          "mean": -16.129185937143077,
+          "lo": -23.249462700770064,
+          "hi": -10.126863753774659,
+          "n": 300
+        },
+        "committed_MAOC_budget_Pg": {
+          "mean": -16.807972718850685,
+          "lo": -24.076321350182063,
+          "hi": -10.544680741511348,
+          "n": 300
+        },
+        "realised_POC_fast_scaled_Pg": {
+          "mean": -13.625933187880683,
+          "lo": -19.76711063472166,
+          "hi": -8.695328027524347,
+          "n": 300
+        },
+        "realised_POC_slow_scaled_Pg": {
+          "mean": -0.777773034437032,
+          "lo": -1.1749588233772994,
+          "hi": -0.4665101636313393,
+          "n": 300
+        },
+        "realised_MAOC_fast_scaled_Pg": {
+          "mean": -12.813505469097864,
+          "lo": -18.381055965665194,
+          "hi": -7.8495826302153215,
+          "n": 300
+        },
+        "realised_MAOC_slow_scaled_Pg": {
+          "mean": -0.9667202899823237,
+          "lo": -1.497938248365443,
+          "hi": -0.5555839827432981,
+          "n": 300
+        },
+        "fraction_POC_fast": {
+          "mean": 0.8448214394638675,
+          "lo": 0.8094757533658559,
+          "hi": 0.8701575562568576,
+          "n": 300
+        },
+        "fraction_POC_slow": {
+          "mean": 0.048213533759751445,
+          "lo": 0.0366575085693703,
+          "hi": 0.058856835722815554,
+          "n": 300
+        },
+        "fraction_MAOC_fast": {
+          "mean": 0.7620750332507336,
+          "lo": 0.7099545861665776,
+          "hi": 0.7997885685279246,
+          "n": 300
+        },
+        "fraction_MAOC_slow": {
+          "mean": 0.057423004807776935,
+          "lo": 0.04373667797442323,
+          "hi": 0.07000155829398559,
+          "n": 300
+        }
+      },
+      "gwl4.0_ssp585": {
+        "n_gcm": 12,
+        "dt_yr": {
+          "mean": 86.75,
+          "lo": 71.65,
+          "hi": 97.9,
+          "n": 12
+        },
+        "map_committed_POC_Pg": {
+          "mean": -21.452844082171655,
+          "lo": -21.452844082171655,
+          "hi": -21.452844082171655,
+          "n": 12
+        },
+        "map_committed_MAOC_Pg": {
+          "mean": -21.82432097306315,
+          "lo": -21.824320973063145,
+          "hi": -21.824320973063145,
+          "n": 12
+        },
+        "realised_POC_fast_map_Pg": {
+          "mean": -18.21862165980028,
+          "lo": -18.53329841921449,
+          "hi": -17.723129307001248,
+          "n": 12
+        },
+        "realised_POC_slow_map_Pg": {
+          "mean": -1.1386597453990908,
+          "lo": -1.2767259102651856,
+          "hi": -0.9497705561903899,
+          "n": 12
+        },
+        "realised_MAOC_fast_map_Pg": {
+          "mean": -17.255096095761864,
+          "lo": -17.69309092738249,
+          "hi": -16.565198783305142,
+          "n": 12
+        },
+        "realised_MAOC_slow_map_Pg": {
+          "mean": -1.4301408068696617,
+          "lo": -1.602060796707422,
+          "hi": -1.1945926913366014,
+          "n": 12
+        },
+        "committed_POC_budget_Pg": {
+          "mean": -21.45016711057916,
+          "lo": -29.402921180565052,
+          "hi": -14.220994952506311,
+          "n": 240
+        },
+        "committed_MAOC_budget_Pg": {
+          "mean": -21.74269460884847,
+          "lo": -30.239030340361975,
+          "hi": -14.295080856874918,
+          "n": 240
+        },
+        "realised_POC_fast_scaled_Pg": {
+          "mean": -18.208906947359083,
+          "lo": -25.163597599673853,
+          "hi": -12.154677220948814,
+          "n": 240
+        },
+        "realised_POC_slow_scaled_Pg": {
+          "mean": -1.1354768394757504,
+          "lo": -1.6033540635807875,
+          "hi": -0.7455939096817895,
+          "n": 240
+        },
+        "realised_MAOC_fast_scaled_Pg": {
+          "mean": -17.188898878205222,
+          "lo": -23.749489546803435,
+          "hi": -11.256691460818432,
+          "n": 240
+        },
+        "realised_MAOC_slow_scaled_Pg": {
+          "mean": -1.4240808950581008,
+          "lo": -1.9637598182399774,
+          "hi": -0.8783001696839702,
+          "n": 240
+        },
+        "fraction_POC_fast": {
+          "mean": 0.8492403892936896,
+          "lo": 0.8232040696326458,
+          "hi": 0.8651655011181645,
+          "n": 240
+        },
+        "fraction_POC_slow": {
+          "mean": 0.05307733282531857,
+          "lo": 0.04330043788944988,
+          "hi": 0.060142062191916444,
+          "n": 240
+        },
+        "fraction_MAOC_fast": {
+          "mean": 0.7906361035039355,
+          "lo": 0.7550003674606738,
+          "hi": 0.8124242733189304,
+          "n": 240
+        },
+        "fraction_MAOC_slow": {
+          "mean": 0.06552968170853175,
+          "lo": 0.053543490730005396,
+          "hi": 0.07417590120637427,
+          "n": 240
+        }
+      }
+    },
+    "realised_methods": {
+      "formula": "frac = 1 - (τ/Δt)(1 - exp(-Δt/τ)); Δt = GWL-window centre year − 1985 (Hauser windows, same as paper 1).",
+      "poc_fast": "τ = clip(POC stock / NPP, 1, 1000) yr; NPP from MUSES, kg C m−2 yr−1.",
+      "poc_slow": "τ = mean 14C age of 0–30 cm (Shi et al.), zone-median filled where missing.",
+      "maoc_fast": "τ = clip((POC+MAOC) stock / NPP, 5, 5000) yr; bulk apparent turnover (optimistic / more realised for MAOC).",
+      "maoc_slow": "τ = mean 14C age of 0–30 cm (Shi et al.).",
+      "assumption": "First-order, linear ramp of the equilibrium target from 1985 to the GWL year; land use, texture and inputs held fixed. The 14C age of bulk SOC overestimates inertia of the fast-cycling fraction. This brackets, rather than predicts, the change realised by the time each GWL is reached. SI only.",
+      "tau_poc_fast_yr": {
+        "median": 3.724028217931263,
+        "mean": 9.206235530633805,
+        "p25": 1.8612957204166203,
+        "p75": 9.714429729193284,
+        "n": 28381
+      },
+      "tau_poc_slow_yr": {
+        "median": 706.6666870117188,
+        "mean": 1031.3085104876898,
+        "p25": 479.0400085449219,
+        "p75": 1191.3333740234375,
+        "n": 28381
+      },
+      "tau_maoc_fast_yr": {
+        "median": 13.065509361609076,
+        "mean": 26.3941668604298,
+        "p25": 7.211795124501679,
+        "p75": 31.708151002734045,
+        "n": 28381
+      },
+      "tau_maoc_slow_yr": {
+        "median": 706.6666870117188,
+        "mean": 1031.3085104876898,
+        "p25": 479.0400085449219,
+        "p75": 1191.3333740234375,
+        "n": 28381
+      },
+      "npp_units": "grid_static_v2.npp is g C m−2 yr−1; divided by 1000 to kg C m−2 yr−1 as in paper 1.",
+      "n_cells": 28381
+    },
+    "nboot_note": {
+      "NBOOT": 20,
+      "seed": 2026,
+      "scheme": "Site-grouped nonparametric bootstrap: sites resampled with replacement, all rows of a drawn site kept. 20 replicates × GCM ensemble. Intervals are the 2.5th–97.5th percentiles of the pooled boot×GCM members. NBOOT=20 is a computational compromise and does not capture the full posterior of the learning algorithm.",
+      "excluded_gcms": [
+        "BCC-CSM2-MR"
+      ]
+    }
+  }
+}

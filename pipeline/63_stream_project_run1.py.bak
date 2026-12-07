@@ -1,0 +1,638 @@
+#!/usr/bin/env python3
+"""Streaming full-member projection on the frozen mineral 0-30 cm domain.
+
+Writes only under revision_2026-11-25/. Does not keep member×boot rasters.
+Baseline is predicted once and reused. Land use and texture are held fixed.
+"""
+from __future__ import annotations
+
+import gc, json, sys, time, resource
+from collections import defaultdict
+from datetime import datetime
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import xgboost as xgb
+
+sys.path.insert(0, "/workspace/topic2_POC_MAOC/revision_2026-11-25/pipeline")
+import revutil as U
+
+CLIM_DIR = Path("/workspace/topic1_TC/data/interim/v2")
+WINDOWS = U.REV / "audit" / "gwl_dates_original_vs_cached.csv"
+MASK = U.REV / "covariates" / "domain_mask_0p5.parquet"
+META = U.REV / "models" / "xgb_full_meta.json"
+TRAIN = U.REV / "covariates" / "training_table_main_exact1e6_complete.csv"
+ENS = U.REV / "ensembles"
+OUT_P = U.REV / "proj_revision"
+OUT_S = U.REV / "summaries"
+OUT_V = U.REV / "validation"
+for p in (OUT_P, OUT_S, OUT_V):
+    p.mkdir(parents=True, exist_ok=True)
+
+POOLS = ("POC_g_kg", "MAOC_g_kg")
+LCS = U.LC_CLASSES  # Forest, Shrubland, Grassland, Cropland, Tundra
+FRAC_COL = {
+    "Forest": "lc_tree",
+    "Shrubland": "lc_shrub_fixed",
+    "Grassland": "lc_herb_fixed",
+    "Cropland": "lc_crop",
+    "Tundra": "lc_tundra_baseline",
+}
+# Pg C = sum(kg m-2 * km2) * 1e6 m2/km2 * 1e-12 Pg/kg
+PG_SCALE = 1e-6
+
+
+def rss_mb():
+    return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024.0
+
+
+def load_model(path):
+    m = xgb.XGBRegressor()
+    m.load_model(str(path))
+    return m
+
+
+def lc_fractions(dom: pd.DataFrame) -> np.ndarray:
+    """(n, 5) fractions 0-1, rescaled if the used classes sum over 1."""
+    fr = np.column_stack([dom[FRAC_COL[k]].fillna(0).to_numpy(float) / 100.0 for k in LCS])
+    fr = np.clip(fr, 0, None)
+    s = fr.sum(axis=1)
+    over = s > 1.0
+    fr[over] = fr[over] / s[over, None]
+    return fr
+
+
+def build_template(dom, meta, method_prev):
+    """Design matrix template: 15 blocks of n rows (5 lc × 3 layers)."""
+    n = len(dom)
+    rows = []
+    for lc in LCS:
+        for lay, top, bot, thick in U.LAYERS:
+            rec = {
+                "clim_MAT": dom["clim_MAT"].to_numpy(float),
+                "clim_DTR": dom["clim_DTR"].to_numpy(float),
+                "clim_TSEAS": dom["clim_TSEAS"].to_numpy(float),
+                "clim_MAP": dom["clim_MAP"].to_numpy(float),
+                "clim_PSEAS": dom["clim_PSEAS"].to_numpy(float),
+                "clim_PET": dom["clim_PET"].to_numpy(float),
+                "moisture_deficit": dom["moisture_deficit"].to_numpy(float),
+                "clim_AI": dom["clim_AI"].to_numpy(float),
+                "elev": dom["elev"].to_numpy(float),
+                "sg_phh2o_interval_weighted": dom[f"sg_phh2o_{lay}"].to_numpy(float),
+                "sg_bdod_interval_weighted": dom[f"sg_bdod_{lay}"].to_numpy(float),
+                "sg_cfvo_interval_weighted": dom[f"sg_cfvo_{lay}"].to_numpy(float),
+                "sg_clay_interval_weighted": dom[f"sg_clay_{lay}"].to_numpy(float),
+                "sg_silt_interval_weighted": dom[f"sg_silt_{lay}"].to_numpy(float),
+                "sg_sand_interval_weighted": dom[f"sg_sand_{lay}"].to_numpy(float),
+                "sg_cs_interval_weighted": dom[f"sg_cs_{lay}"].to_numpy(float),
+                "depth_top_cm": np.full(n, top),
+                "depth_bot_cm": np.full(n, bot),
+                "thickness_cm": np.full(n, thick),
+                "method": np.full(n, next(iter(method_prev))),  # placeholder
+                "landcover": np.full(n, lc),
+            }
+            rows.append(pd.DataFrame(rec))
+    big = pd.concat(rows, axis=0, ignore_index=True)
+    X, _ = U.design(big, dummy_cols=meta["dummy_cols"], feature_order=meta["features"])
+    Xnp = X.to_numpy(np.float32, copy=True)
+    cols = list(X.columns)
+    # freeze method as training-prevalence mix
+    for c in cols:
+        if c.startswith("method_"):
+            level = c[len("method_"):]
+            Xnp[:, cols.index(c)] = np.float32(method_prev.get(level, 0.0))
+    clim_idx = {k: cols.index(k) for k in
+                ("clim_MAT", "clim_DTR", "clim_TSEAS", "clim_MAP", "clim_PSEAS",
+                 "clim_PET", "moisture_deficit", "clim_AI")}
+    return Xnp, cols, clim_idx, n
+
+
+def set_climate(Xnp, clim_idx, fields, n):
+    """Overwrite climate columns; fields are length-n arrays. 15 identical blocks."""
+    nblocks = Xnp.shape[0] // n
+    for name, arr in fields.items():
+        a = np.asarray(arr, np.float32)
+        Xnp[:, clim_idx[name]] = np.tile(a, nblocks)
+
+
+def climate_fields(mat, dtr, tseas, map_, pseas, pet):
+    d = U.climate_from_fields(mat, dtr, tseas, map_, pseas, pet)
+    return {k: d[k] for k in
+            ("clim_MAT", "clim_DTR", "clim_TSEAS", "clim_MAP", "clim_PSEAS",
+             "clim_PET", "moisture_deficit", "clim_AI")}, d["AI_usable_PET_gt_1"]
+
+
+def predict_stock(model, smear, Xnp, n, bd, cf, thick, frac):
+    """Return cell stock (kg C m-2) from a log-XGB model."""
+    pred = U.inv_log(model.predict(Xnp), smear)  # (15n,)
+    conc = pred.reshape(len(LCS), len(U.LAYERS), n)  # (lc, layer, cell)
+    stock_k = np.zeros((len(LCS), n), dtype=np.float64)
+    for j, (lay, _t, _b, th) in enumerate(U.LAYERS):
+        stock_k += conc[:, j, :] * bd[j] * th * (1.0 - cf[j] / 100.0) / 100.0
+    cell = (frac.T * stock_k).sum(axis=0)
+    return cell, stock_k
+
+
+def area_stock_fpoc(poc, maoc, area, veg_area):
+    tot = poc + maoc
+    with np.errstate(invalid="ignore", divide="ignore"):
+        fpoc = np.where(tot > 0, poc / tot, np.nan)
+    aw = float(np.nansum(fpoc * veg_area) / np.nansum(veg_area)) if np.nansum(veg_area) else None
+    poc_pg = float(np.sum(poc * area) * PG_SCALE)
+    maoc_pg = float(np.sum(maoc * area) * PG_SCALE)
+    sw = (poc_pg / (poc_pg + maoc_pg)) if (poc_pg + maoc_pg) else None
+    return {"POC_Pg": poc_pg, "MAOC_Pg": maoc_pg, "SOC_Pg": poc_pg + maoc_pg,
+            "fPOC_area": aw, "fPOC_stock": sw}
+
+
+def subset_budget(poc, maoc, area, veg_area, mask, prefix):
+    if mask.sum() == 0:
+        return {f"{prefix}_{k}": None for k in
+                ("n", "area_Mkm2", "POC_Pg", "MAOC_Pg", "dPOC_Pg", "dMAOC_Pg")}
+    # used for deltas when poc/maoc already are deltas, or for stocks
+    out = {
+        f"{prefix}_n": int(mask.sum()),
+        f"{prefix}_area_Mkm2": float(area[mask].sum() / 1e6),
+        f"{prefix}_veg_Mkm2": float(veg_area[mask].sum() / 1e6),
+        f"{prefix}_POC_Pg": float(np.sum(poc[mask] * area[mask]) * PG_SCALE),
+        f"{prefix}_MAOC_Pg": float(np.sum(maoc[mask] * area[mask]) * PG_SCALE),
+    }
+    return out
+
+
+def load_boots(nboot):
+    smears = pd.read_csv(ENS / "boot_smears.csv")
+    models = {p: [] for p in POOLS}
+    sm = {p: [] for p in POOLS}
+    for b in range(nboot):
+        for p in POOLS:
+            models[p].append(load_model(ENS / f"xgb_{p}_boot{b:04d}.json"))
+            sm[p].append(float(smears.loc[(smears.boot == b) & (smears.pool == p), "smear"].iloc[0]))
+    return models, sm
+
+
+def aoa_baseline(dom, train, features_num):
+    """Site-level 1-NN DI in standardized numeric space; threshold = 95th pct of site LOO DI.
+
+    Support is computed on baseline features and then held fixed.
+    """
+    # thickness-weighted 0-30 soil on the grid already as layer values; compute weighted
+    tw = 5 + 10 + 15
+    def wmean(df, prefix):
+        return (df[f"{prefix}_0-5cm"] * 5 + df[f"{prefix}_5-15cm"] * 10 + df[f"{prefix}_15-30cm"] * 15) / tw
+
+    grid_feat = pd.DataFrame({
+        "clim_MAT": dom.clim_MAT, "clim_DTR": dom.clim_DTR, "clim_TSEAS": dom.clim_TSEAS,
+        "clim_MAP": dom.clim_MAP, "clim_PSEAS": dom.clim_PSEAS, "clim_PET": dom.clim_PET,
+        "moisture_deficit": dom.moisture_deficit, "clim_AI": dom.clim_AI, "elev": dom.elev,
+        "sg_phh2o": wmean(dom, "sg_phh2o"), "sg_bdod": wmean(dom, "sg_bdod"),
+        "sg_cfvo": wmean(dom, "sg_cfvo"), "sg_clay": wmean(dom, "sg_clay"),
+        "sg_silt": wmean(dom, "sg_silt"), "sg_sand": wmean(dom, "sg_sand"),
+        "sg_cs": wmean(dom, "sg_cs"),
+    })
+    # training: site means of the same names if present, else interval-weighted
+    t = train.copy()
+    rename = {
+        "sg_phh2o_interval_weighted": "sg_phh2o",
+        "sg_bdod_interval_weighted": "sg_bdod",
+        "sg_cfvo_interval_weighted": "sg_cfvo",
+        "sg_clay_interval_weighted": "sg_clay",
+        "sg_silt_interval_weighted": "sg_silt",
+        "sg_sand_interval_weighted": "sg_sand",
+        "sg_cs_interval_weighted": "sg_cs",
+    }
+    t = t.rename(columns=rename)
+    cols = list(grid_feat.columns)
+    site = t.groupby("site_id")[cols].mean()
+    ok = site.notna().all(axis=1)
+    site = site.loc[ok]
+    mu = site.mean()
+    sd = site.std(ddof=1).replace(0, 1.0)
+    Zs = ((site - mu) / sd).to_numpy(float)
+    Zg = ((grid_feat - mu) / sd).to_numpy(float)
+    # LOO 1-NN among sites (chunked)
+    n_s = len(Zs)
+    loo = np.empty(n_s)
+    # pairwise is 1786^2 fine
+    d2 = ((Zs[:, None, :] - Zs[None, :, :]) ** 2).sum(axis=2)
+    np.fill_diagonal(d2, np.inf)
+    loo = np.sqrt(d2.min(axis=1))
+    thr = float(np.quantile(loo, 0.95))
+    # grid to nearest site, batched
+    di = np.empty(len(Zg))
+    bs = 4000
+    for i0 in range(0, len(Zg), bs):
+        sl = Zg[i0:i0+bs]
+        d = ((sl[:, None, :] - Zs[None, :, :]) ** 2).sum(axis=2)
+        di[i0:i0+bs] = np.sqrt(d.min(axis=1))
+    inside = di <= thr
+    return {
+        "threshold_q95_site_loo": thr,
+        "n_sites_used": int(n_s),
+        "n_inside": int(inside.sum()),
+        "n_outside": int((~inside).sum()),
+        "area_inside_km2": None,  # filled later
+        "di": di,
+        "inside": inside,
+        "features": cols,
+        "note": "AOA is a fixed baseline-support mask. Area change of AOA is not counted as carbon loss.",
+    }
+
+
+def main():
+    t_all = time.perf_counter()
+    meta = json.loads(META.read_text())
+    train = pd.read_csv(TRAIN)
+    method_prev = train["method"].value_counts(normalize=True).to_dict()
+    windows = pd.read_csv(WINDOWS)
+    mask = pd.read_parquet(MASK)
+    # main domain only
+    dom = mask.loc[mask["domain_main"]].reset_index(drop=True)
+    n = len(dom)
+    assert n == 47808, n
+    grid_idx = dom["grid_idx_0p5"].to_numpy(int)
+    area = dom["area_km2"].to_numpy(float)
+    frac = lc_fractions(dom)
+    veg_area = frac.sum(axis=1) * area
+    bd = [dom[f"sg_bdod_{lay}"].to_numpy(float) for lay, *_ in U.LAYERS]
+    cf = [dom[f"sg_cfvo_{lay}"].to_numpy(float) for lay, *_ in U.LAYERS]
+    thick = [th for *_, th in U.LAYERS]
+
+    # NBOOT from ensembles
+    boot_meta = json.loads((ENS / "boot_meta.json").read_text())
+    nboot = int(boot_meta["NBOOT"])
+    print(f"domain n={n} NBOOT={nboot} building template", flush=True)
+
+    Xnp, cols, clim_idx, n = build_template(dom, meta, method_prev)
+    # baseline climate already in template
+    full = {p: load_model(meta["models"][p]["path"]) for p in POOLS}
+    smear_full = {p: float(meta["models"][p]["smear"]) for p in POOLS}
+
+    # Baseline stocks (full model)
+    poc_b, poc_k_b = predict_stock(full["POC_g_kg"], smear_full["POC_g_kg"], Xnp, n, bd, cf, thick, frac)
+    maoc_b, maoc_k_b = predict_stock(full["MAOC_g_kg"], smear_full["MAOC_g_kg"], Xnp, n, bd, cf, thick, frac)
+    base_glob = area_stock_fpoc(poc_b, maoc_b, area, veg_area)
+    print("baseline global", base_glob, flush=True)
+
+    # Δ=0 clone check
+    poc_c, _ = predict_stock(full["POC_g_kg"], smear_full["POC_g_kg"], Xnp, n, bd, cf, thick, frac)
+    maoc_c, _ = predict_stock(full["MAOC_g_kg"], smear_full["MAOC_g_kg"], Xnp, n, bd, cf, thick, frac)
+    d0_poc = float(np.nanmax(np.abs(poc_c - poc_b)))
+    d0_maoc = float(np.nanmax(np.abs(maoc_c - maoc_b)))
+    print(f"clone Δ max |dPOC|={d0_poc} |dMAOC|={d0_maoc}", flush=True)
+    if d0_poc != 0.0 or d0_maoc != 0.0:
+        # allow tiny float noise only
+        if d0_poc > 0 or d0_maoc > 0:
+            print("WARNING: clone not exact zero", flush=True)
+
+    # Algebraic capacity check (fixed C): Δdeficit + ΔMAOC == 0
+    C = maoc_b + 1.0  # any fixed field; not a scientific capacity estimate
+    def_b = C - maoc_b
+    def_c = C - maoc_c
+    ident = float(np.nanmax(np.abs((def_c - def_b) + (maoc_c - maoc_b))))
+
+    # AOA on baseline support
+    print("computing AOA", flush=True)
+    aoa = aoa_baseline(dom, train, None)
+    aoa["area_inside_km2"] = float(area[aoa["inside"]].sum())
+    aoa["area_outside_km2"] = float(area[~aoa["inside"]].sum())
+    aoa["veg_area_inside_km2"] = float(veg_area[aoa["inside"]].sum())
+    aoa["veg_area_outside_km2"] = float(veg_area[~aoa["inside"]].sum())
+    aoa_mask = aoa["inside"]
+    # persist AOA mask only (not DI-as-loss)
+    aoa_df = pd.DataFrame({
+        "grid_idx_0p5": grid_idx, "lon": dom.lon, "lat": dom.lat,
+        "area_km2": area, "veg_area_km2": veg_area,
+        "DI": aoa["di"], "AOA_inside": aoa["inside"],
+        "zone_lat": dom.zone_lat, "zone_climate": dom.zone_climate,
+    })
+    U.assert_rev_path(OUT_P / "aoa_fixed_support.parquet")
+    aoa_df.to_parquet(OUT_P / "aoa_fixed_support.parquet", index=False)
+    di = aoa.pop("di"); inside = aoa.pop("inside")  # don't dump arrays into json later
+
+    # load boots
+    print("loading boots", flush=True)
+    boot_models, boot_smears = load_boots(nboot)
+    # baseline boot stocks (for paired deltas)
+    boot_poc_b = np.zeros((nboot, n), dtype=np.float32)
+    boot_maoc_b = np.zeros((nboot, n), dtype=np.float32)
+    for b in range(nboot):
+        boot_poc_b[b], _ = predict_stock(boot_models["POC_g_kg"][b], boot_smears["POC_g_kg"][b], Xnp, n, bd, cf, thick, frac)
+        boot_maoc_b[b], _ = predict_stock(boot_models["MAOC_g_kg"][b], boot_smears["MAOC_g_kg"][b], Xnp, n, bd, cf, thick, frac)
+        if (b + 1) % 50 == 0:
+            print(f"  baseline boot {b+1}/{nboot} rss={rss_mb():.0f}", flush=True)
+
+    # member inventory
+    files = sorted(CLIM_DIR.glob("clim_gwl*.parquet"))
+    members = []
+    for f in files:
+        info = U.parse_clim_filename(f.name)
+        if not info:
+            continue
+        w = windows[(windows.gwl == info["gwl"]) & (windows.gcm == info["gcm"]) & (windows.ssp == info["ssp"])]
+        rec = {**info, "path": str(f)}
+        if len(w):
+            wr = w.iloc[0]
+            rec.update({
+                "centre_clim2090_or_cached": float(wr["centre"]),
+                "centre_true": float(wr["actual_window_centre"]),
+                "clipped_centre": bool(wr["clipped_centre"]),
+                "start_year": int(wr["start_year"]),
+                "end_year": int(wr["end_year"]),
+                "ensemble": str(wr["ensemble"]),
+            })
+        else:
+            rec.update({k: None for k in ("centre_clim2090_or_cached", "centre_true", "clipped_centre",
+                                          "start_year", "end_year", "ensemble")})
+        members.append(rec)
+    # priority: ssp585 all, then ssp245
+    members.sort(key=lambda r: (0 if r["ssp"] == "ssp585" else 1, r["gwl"], r["gcm"]))
+    print(f"n members cached={len(members)}", flush=True)
+
+    # completeness table
+    present = defaultdict(list)
+    for m in members:
+        present[(m["ssp"], m["gwl"])].append(m["gcm"])
+    all_gcms = sorted({m["gcm"] for m in members})
+    completeness = {}
+    for ssp in ("ssp585", "ssp245"):
+        for gwl in (1.5, 2.0, 3.0, 4.0):
+            have = sorted(present.get((ssp, gwl), []))
+            miss = [g for g in all_gcms if g not in have]
+            completeness[f"{ssp}_{gwl}"] = {
+                "n_have": len(have), "have": have, "n_missing": len(miss), "missing": miss,
+                "note": ("sensitivity only; do not stitch into a continuous main conclusion"
+                         if (ssp == "ssp245" and gwl >= 3.0) or (ssp == "ssp585" and gwl == 4.0 and miss)
+                         else "main" if ssp == "ssp585" else "sensitivity scenario"),
+            }
+
+    # regional masks
+    zone_lat = dom.zone_lat.to_numpy()
+    zone_clim = dom.zone_climate.to_numpy()
+
+    def pack_member(tag, poc, maoc, poc0, maoc0, valid, extras=None):
+        v = valid
+        a, va = area, veg_area
+        st0 = area_stock_fpoc(poc0[v], maoc0[v], a[v], va[v])
+        st1 = area_stock_fpoc(poc[v], maoc[v], a[v], va[v])
+        row = {
+            "tag": tag,
+            "n_valid": int(v.sum()),
+            "n_dropped_nonfinite_climate": int((~v).sum()),
+            "area_valid_Mkm2": float(a[v].sum() / 1e6),
+            "veg_area_valid_Mkm2": float(va[v].sum() / 1e6),
+            **{f"base_{k}": st0[k] for k in st0},
+            **{f"fut_{k}": st1[k] for k in st1},
+            "dPOC_Pg": st1["POC_Pg"] - st0["POC_Pg"],
+            "dMAOC_Pg": st1["MAOC_Pg"] - st0["MAOC_Pg"],
+            "dSOC_Pg": st1["SOC_Pg"] - st0["SOC_Pg"],
+            "rel_POC": (st1["POC_Pg"] - st0["POC_Pg"]) / st0["POC_Pg"] if st0["POC_Pg"] else None,
+            "rel_MAOC": (st1["MAOC_Pg"] - st0["MAOC_Pg"]) / st0["MAOC_Pg"] if st0["MAOC_Pg"] else None,
+            "rel_SOC": (st1["SOC_Pg"] - st0["SOC_Pg"]) / st0["SOC_Pg"] if st0["SOC_Pg"] else None,
+            "dfPOC_area": (st1["fPOC_area"] - st0["fPOC_area"]) if (st1["fPOC_area"] is not None and st0["fPOC_area"] is not None) else None,
+            "dfPOC_stock": (st1["fPOC_stock"] - st0["fPOC_stock"]) if (st1["fPOC_stock"] is not None and st0["fPOC_stock"] is not None) else None,
+        }
+        # loss shares (not clipped to 1:1)
+        dsoc = row["dSOC_Pg"]
+        if dsoc not in (0, None):
+            row["share_of_dSOC_from_POC"] = row["dPOC_Pg"] / dsoc
+            row["share_of_dSOC_from_MAOC"] = row["dMAOC_Pg"] / dsoc
+        else:
+            row["share_of_dSOC_from_POC"] = None
+            row["share_of_dSOC_from_MAOC"] = None
+        # regions on paired deltas
+        dp, dm = (poc - poc0), (maoc - maoc0)
+        for z in sorted(set(zone_lat)):
+            row.update(subset_budget(dp, dm, a, va, v & (zone_lat == z), f"d_{z}"))
+        for z in sorted(set(zone_clim)):
+            row.update(subset_budget(dp, dm, a, va, v & (zone_clim == z), f"d_{z}"))
+        # AOA in/out of paired Δ (fixed support ∩ valid)
+        row.update(subset_budget(dp, dm, a, va, v & aoa_mask, "d_AOA_in"))
+        row.update(subset_budget(dp, dm, a, va, v & (~aoa_mask), "d_AOA_out"))
+        # land-cover class budgets: frac_k * area * stock_k  -- need stock_k deltas passed in extras
+        if extras:
+            row.update(extras)
+        return row
+
+    budgets = []
+    # ensemble accumulators for maps: per (ssp,gwl) list of cell deltas
+    acc = defaultdict(lambda: {"poc": [], "maoc": [], "gcm": []})
+    preview_written = set()
+
+    # helpers to apply a climate file onto domain cells
+    def read_future(path):
+        c = pd.read_parquet(path)
+        assert len(c) == 216000
+        sl = c.iloc[grid_idx]
+        fields, usable = climate_fields(sl["MAT"], sl["DTR"], sl["TSEAS"], sl["MAP"], sl["PSEAS"], sl["PET"])
+        valid = np.asarray(usable) & np.all(np.column_stack([
+            np.isfinite(fields[k]) for k in fields
+        ]), axis=1)
+        return fields, valid
+
+    # process members
+    t_proj = time.perf_counter()
+    for i, mem in enumerate(members):
+        fields, valid = read_future(mem["path"])
+        set_climate(Xnp, clim_idx, fields, n)
+        poc_f, poc_k_f = predict_stock(full["POC_g_kg"], smear_full["POC_g_kg"], Xnp, n, bd, cf, thick, frac)
+        maoc_f, maoc_k_f = predict_stock(full["MAOC_g_kg"], smear_full["MAOC_g_kg"], Xnp, n, bd, cf, thick, frac)
+        # land-cover extras (fixed fractions)
+        extras = {}
+        for ki, lc in enumerate(LCS):
+            a_k = frac[:, ki] * area
+            extras[f"lc_{lc}_area_Mkm2"] = float(a_k[valid].sum() / 1e6)
+            extras[f"lc_{lc}_dPOC_Pg"] = float(np.sum((poc_k_f[ki] - poc_k_b[ki])[valid] * a_k[valid]) * PG_SCALE)
+            extras[f"lc_{lc}_dMAOC_Pg"] = float(np.sum((maoc_k_f[ki] - maoc_k_b[ki])[valid] * a_k[valid]) * PG_SCALE)
+        row = pack_member(f"{mem['ssp']}_{mem['gwl']}_{mem['gcm']}", poc_f, maoc_f, poc_b, maoc_b, valid, extras)
+        row.update({k: mem[k] for k in ("gwl", "gcm", "ssp", "centre_true", "centre_clim2090_or_cached",
+                                         "clipped_centre", "start_year", "end_year", "ensemble")})
+        row["is_BCC"] = mem["gcm"] == "BCC-CSM2-MR"
+        # bootstrap global budgets only (no boot maps)
+        if nboot > 0:
+            dP = np.empty(nboot); dM = np.empty(nboot); rP = np.empty(nboot); rM = np.empty(nboot)
+            dfA = np.empty(nboot); dfS = np.empty(nboot)
+            for b in range(nboot):
+                p_f, _ = predict_stock(boot_models["POC_g_kg"][b], boot_smears["POC_g_kg"][b], Xnp, n, bd, cf, thick, frac)
+                m_f, _ = predict_stock(boot_models["MAOC_g_kg"][b], boot_smears["MAOC_g_kg"][b], Xnp, n, bd, cf, thick, frac)
+                st0 = area_stock_fpoc(boot_poc_b[b][valid], boot_maoc_b[b][valid], area[valid], veg_area[valid])
+                st1 = area_stock_fpoc(p_f[valid], m_f[valid], area[valid], veg_area[valid])
+                dP[b] = st1["POC_Pg"] - st0["POC_Pg"]
+                dM[b] = st1["MAOC_Pg"] - st0["MAOC_Pg"]
+                rP[b] = dP[b] / st0["POC_Pg"] if st0["POC_Pg"] else np.nan
+                rM[b] = dM[b] / st0["MAOC_Pg"] if st0["MAOC_Pg"] else np.nan
+                dfA[b] = st1["fPOC_area"] - st0["fPOC_area"]
+                dfS[b] = st1["fPOC_stock"] - st0["fPOC_stock"]
+            for name, arr in (("dPOC_Pg", dP), ("dMAOC_Pg", dM), ("rel_POC", rP), ("rel_MAOC", rM),
+                               ("dfPOC_area", dfA), ("dfPOC_stock", dfS)):
+                row[f"boot_{name}_p10"] = float(np.nanpercentile(arr, 10))
+                row[f"boot_{name}_p50"] = float(np.nanpercentile(arr, 50))
+                row[f"boot_{name}_p90"] = float(np.nanpercentile(arr, 90))
+        budgets.append(row)
+        key = (mem["ssp"], mem["gwl"])
+        acc[key]["poc"].append((poc_f - poc_b, valid, mem["gcm"]))
+        acc[key]["maoc"].append((maoc_f - maoc_b, valid, mem["gcm"]))
+        acc[key]["gcm"].append(mem["gcm"])
+
+        if (i + 1) % 5 == 0 or i == 0:
+            print(f"  member {i+1}/{len(members)} {mem['ssp']} {mem['gwl']} {mem['gcm']} "
+                  f"dPOC={row['dPOC_Pg']:.3f} dMAOC={row['dMAOC_Pg']:.3f} "
+                  f"wall={time.perf_counter()-t_all:.0f}s rss={rss_mb():.0f}MB", flush=True)
+        # intermediate flush after each GWL group
+        if i == len(members) - 1 or (members[i+1]["ssp"], members[i+1]["gwl"]) != key:
+            bud_path = OUT_S / "member_budgets.csv"
+            U.assert_rev_path(bud_path)
+            pd.DataFrame(budgets).to_csv(bud_path, index=False)
+
+    # ensemble-mean / percentile maps from paired deltas (members, not boots)
+    map_rows = []
+    ens_summaries = []
+    for (ssp, gwl), pack in acc.items():
+        # common valid across members
+        v_all = np.ones(n, dtype=bool)
+        for arr, valid, gcm in pack["poc"]:
+            v_all &= valid
+        mats_p = np.column_stack([arr for arr, valid, gcm in pack["poc"]])
+        mats_m = np.column_stack([arr for arr, valid, gcm in pack["maoc"]])
+        # where a member is invalid, set nan
+        for j, (arr, valid, gcm) in enumerate(pack["poc"]):
+            mats_p[~valid, j] = np.nan
+            mats_m[~valid, j] = np.nan
+        p_mean = np.nanmean(mats_p, axis=1)
+        m_mean = np.nanmean(mats_m, axis=1)
+        p_p10 = np.nanpercentile(mats_p, 10, axis=1)
+        p_p50 = np.nanpercentile(mats_p, 50, axis=1)
+        p_p90 = np.nanpercentile(mats_p, 90, axis=1)
+        m_p10 = np.nanpercentile(mats_m, 10, axis=1)
+        m_p50 = np.nanpercentile(mats_m, 50, axis=1)
+        m_p90 = np.nanpercentile(mats_m, 90, axis=1)
+        out = pd.DataFrame({
+            "grid_idx_0p5": grid_idx, "lon": dom.lon, "lat": dom.lat,
+            "area_km2": area, "veg_area_km2": veg_area,
+            "dPOC_mean": p_mean, "dPOC_p10": p_p10, "dPOC_p50": p_p50, "dPOC_p90": p_p90,
+            "dMAOC_mean": m_mean, "dMAOC_p10": m_p10, "dMAOC_p50": m_p50, "dMAOC_p90": m_p90,
+            "n_members_finite": np.isfinite(mats_p).sum(axis=1),
+            "AOA_inside": aoa_mask, "zone_lat": zone_lat, "zone_climate": zone_clim,
+        })
+        path = OUT_P / f"paired_delta_percentiles_{ssp}_gwl{gwl}.parquet"
+        U.assert_rev_path(path)
+        out.to_parquet(path, index=False)
+        map_rows.append(str(path))
+        # ensemble summary using member budgets (equal member weight)
+        sub = [r for r in budgets if r["ssp"] == ssp and r["gwl"] == gwl]
+        def ens(key, exclude_bcc=False):
+            xs = [r[key] for r in sub if r[key] is not None and (not exclude_bcc or not r["is_BCC"])]
+            if not xs:
+                return None
+            a = np.array(xs, float)
+            return {"n": int(len(a)), "mean": float(np.mean(a)), "p10": float(np.percentile(a, 10)),
+                    "p50": float(np.percentile(a, 50)), "p90": float(np.percentile(a, 90)),
+                    "min": float(np.min(a)), "max": float(np.max(a))}
+        rec = {
+            "ssp": ssp, "gwl": gwl, "n_members": len(sub),
+            "gcms": [r["gcm"] for r in sub],
+            "missing": completeness[f"{ssp}_{gwl}"]["missing"],
+            "note": completeness[f"{ssp}_{gwl}"]["note"],
+            "path_percentile_map": str(path),
+            "ensemble": {k: ens(k) for k in
+                         ("dPOC_Pg", "dMAOC_Pg", "dSOC_Pg", "rel_POC", "rel_MAOC", "rel_SOC",
+                          "dfPOC_area", "dfPOC_stock", "share_of_dSOC_from_POC", "share_of_dSOC_from_MAOC",
+                          "d_AOA_in_POC_Pg", "d_AOA_in_MAOC_Pg", "d_AOA_out_POC_Pg", "d_AOA_out_MAOC_Pg")},
+            "ensemble_noBCC": {k: ens(k, True) for k in ("dPOC_Pg", "dMAOC_Pg", "dSOC_Pg", "rel_POC", "rel_MAOC")},
+        }
+        ens_summaries.append(rec)
+        del mats_p, mats_m
+        gc.collect()
+
+    # diagnostic preview (not a final main figure) for ssp585 2C
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+        p = OUT_P / "paired_delta_percentiles_ssp585_gwl2.0.parquet"
+        if p.exists():
+            d = pd.read_parquet(p)
+            fig, ax = plt.subplots(1, 2, figsize=(10, 3.8))
+            for a, col, title in ((ax[0], "dPOC_mean", "ΔPOC (kg C m$^{-2}$), member mean — diagnostic"),
+                                   (ax[1], "dMAOC_mean", "ΔMAOC (kg C m$^{-2}$), member mean — diagnostic")):
+                sc = a.scatter(d.lon, d.lat, c=d[col], s=0.2, cmap="RdBu_r",
+                               vmin=np.nanpercentile(d[col], 2), vmax=np.nanpercentile(d[col], 98))
+                fig.colorbar(sc, ax=a, shrink=0.8)
+                a.set_title(title, fontsize=9)
+                a.set_xlim(-180, 180); a.set_ylim(-60, 90)
+                a.set_xlabel("lon"); a.set_ylabel("lat")
+            fig.tight_layout()
+            fp = OUT_V / "diag_preview_delta_ssp585_gwl2.png"
+            U.assert_rev_path(fp)
+            fig.savefig(fp, dpi=110)
+            plt.close()
+            preview = str(fp)
+        else:
+            preview = None
+    except Exception as e:
+        preview = repr(e)
+
+    # unit check record
+    unit_check = {
+        "concentration": "g/kg (interval mean, three layers then integrated)",
+        "bdod": "g/cm3 (SoilGrids bdod/100 already applied in grid)",
+        "cfvo": "vol% (SoilGrids cfvo/10 already applied)",
+        "stock_formula": "sum_layers conc_g_kg * bd * thick_cm * (1-cfvo/100) / 100  -> kg C m-2",
+        "Pg_formula": "sum(stock_kgm2 * area_km2) * 1e-6",
+        "lc_fractions": "percent 0-100 in mask; converted /100 and rescaled if sum>1; land-use budgets use frac*cell area, not dominant-label area",
+        "clone_delta_max_abs_kgm2": {"POC": d0_poc, "MAOC": d0_maoc},
+        "capacity_identity_max_abs_kgm2": ident,
+        "capacity_note": "Δdeficit+ΔMAOC=0 is algebraic for any fixed capacity field; checked with C=MAOC_baseline+1. Not an independent sink finding.",
+    }
+
+    aoa_json = {k: aoa[k] for k in aoa if k not in ("di", "inside")}
+    summary = {
+        "generated_local": datetime.now().isoformat(timespec="seconds"),
+        "timezone": "Asia/Shanghai (UTC+8)",
+        "NBOOT": nboot,
+        "n_domain": n,
+        "area_domain_Mkm2": float(area.sum() / 1e6),
+        "veg_weighted_area_Mkm2": float(veg_area.sum() / 1e6),
+        "baseline_full_model": base_glob,
+        "clone_check": unit_check["clone_delta_max_abs_kgm2"],
+        "capacity_identity_max_abs": ident,
+        "AOA": aoa_json,
+        "method_prevalence_fixed": method_prev,
+        "completeness": completeness,
+        "ensemble_summaries": ens_summaries,
+        "unit_check": unit_check,
+        "paths": {
+            "member_budgets": str(OUT_S / "member_budgets.csv"),
+            "aoa": str(OUT_P / "aoa_fixed_support.parquet"),
+            "percentile_maps": map_rows,
+            "diagnostic_preview": preview,
+        },
+        "resource": {"wall_s": time.perf_counter() - t_all, "rss_mb": rss_mb(),
+                     "projection_only_s": time.perf_counter() - t_proj},
+        "notes": [
+            "Main scenario is SSP5-8.5; SSP2-4.5 is sensitivity.",
+            "SSP2-4.5 3°C and 4°C have missing members and must not be stitched into a continuous main conclusion.",
+            "GWL centres keep both actual_window_centre (true, may be 2091) and cached/clim centre (may be 2090).",
+            "Map percentiles are from paired member deltas, not unpaired baselines vs futures.",
+            "AOA area is not converted to carbon loss. Inside/outside losses are paired Δ on the fixed support.",
+            "Two-pool loss shares are not clipped to 1:1.",
+            "BCC-CSM2-MR is retained; ensemble_noBCC is a sensitivity only.",
+            "65055 predictable cells are not the study domain; the frozen mineral mask is.",
+        ],
+    }
+    U.dump_json(OUT_S / "projection_summary.json", summary)
+    print(json.dumps({
+        "NBOOT": nboot,
+        "n_members": len(budgets),
+        "clone": unit_check["clone_delta_max_abs_kgm2"],
+        "identity": ident,
+        "AOA_inside_n": aoa_json["n_inside"],
+        "wall_s": summary["resource"]["wall_s"],
+        "rss_mb": summary["resource"]["rss_mb"],
+        "ssp585_2C": next((e for e in ens_summaries if e["ssp"]=="ssp585" and e["gwl"]==2.0), None),
+    }, indent=2, default=U.jdefault), flush=True)
+
+
+if __name__ == "__main__":
+    main()

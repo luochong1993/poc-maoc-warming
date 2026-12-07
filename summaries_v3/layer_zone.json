@@ -1,0 +1,53 @@
+{
+ "source": "/workspace/topic2_POC_MAOC/revision_2026-11-25/proj_revision_v3/baseline_cells_full_model.parquet",
+ "baseline_Pg": {
+  "POC_Pg": 219.69584877316103,
+  "MAOC_Pg": 384.47063221611165
+ },
+ "layers": {
+  "0-5cm": {
+   "POC_Pg": 48.62638054794951,
+   "MAOC_Pg": 69.99756074485131,
+   "fPOC_stock": 0.40992045971499513,
+   "fPOC_area": 0.3995213600435818
+  },
+  "5-15cm": {
+   "POC_Pg": 89.73371447916348,
+   "MAOC_Pg": 132.93710520776256,
+   "fPOC_stock": 0.4029882074594623,
+   "fPOC_area": 0.37940184988247405
+  },
+  "15-30cm": {
+   "POC_Pg": 81.33575374604806,
+   "MAOC_Pg": 181.5359662634978,
+   "fPOC_stock": 0.30941233900358106,
+   "fPOC_area": 0.2929034770047318
+  }
+ },
+ "zones": {
+  "boreal_polar": {
+   "area_Mkm2": 19.688772118287474,
+   "area_outside_AOA_Mkm2": 14.190171208029652,
+   "frac_zone_outside_AOA": 0.720724031076038,
+   "share_of_all_outside_AOA": 0.3190727573541569
+  },
+  "dryland": {
+   "area_Mkm2": 42.59338103068216,
+   "area_outside_AOA_Mkm2": 14.912771001486066,
+   "frac_zone_outside_AOA": 0.3501194467455787,
+   "share_of_all_outside_AOA": 0.3353207578315025
+  },
+  "temperate_humid": {
+   "area_Mkm2": 23.80220635092709,
+   "area_outside_AOA_Mkm2": 5.879155919026869,
+   "frac_zone_outside_AOA": 0.24700046005600138,
+   "share_of_all_outside_AOA": 0.13219562065166843
+  },
+  "tropical_humid": {
+   "area_Mkm2": 23.916274689556268,
+   "area_outside_AOA_Mkm2": 9.491053781067734,
+   "frac_zone_outside_AOA": 0.39684498962592524,
+   "share_of_all_outside_AOA": 0.21341086416267224
+  }
+ }
+}

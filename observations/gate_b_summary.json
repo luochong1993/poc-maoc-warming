@@ -1,0 +1,622 @@
+{
+  "generated_local": "2026-11-25T21:27:48",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "sources": {
+    "xlsx": "/workspace/wosis_ideas/poc_maoc_merge/sun2026_data.xlsx",
+    "xlsx_sha256": "d9f49d908162015097f27e4fffa2c932a35400ea7985502043f0ab427f5cd4d0",
+    "legacy_assign_npy": "/workspace/wosis_ideas/poc_maoc_merge/sun_maoc_assign.npy",
+    "legacy_aligned_csv_rows": 3261,
+    "legacy_mineral_analysis_rows": 3250
+  },
+  "preset_thresholds": {
+    "PRIMARY_REL": 0.001,
+    "EXACT_REL": 1e-06,
+    "SOC_ORG_g_kg": 120.0,
+    "depth_rule": "interval contained in [0, 30] cm (top>=0, bot<=30, bot>top)",
+    "not_tuned_to_preserve_3250": true
+  },
+  "row_alignment": {
+    "n_raw_rows": 3284,
+    "env_NO_equals_row_plus_1": true,
+    "pub_NO_equals_env_NO": true,
+    "poc_soc_key_equality": {
+      "DEPTHtop": 1.0,
+      "DEPTHbotton": 1.0,
+      "Thickness": 1.0,
+      "C\u03b2": 1.0
+    }
+  },
+  "candidate_sensitivity": {
+    "keys_only": {
+      "1e-06": {
+        "classes": {
+          "none": 5,
+          "unique": 3206,
+          "multi_same_value": 73,
+          "multi_different_value": 0
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 3,
+        "n_candidates_median": 1.0,
+        "rows_with_gt1": 73,
+        "method_conflict_among_unique_when_method_not_required": 0
+      },
+      "0.0001": {
+        "classes": {
+          "none": 4,
+          "unique": 3135,
+          "multi_same_value": 69,
+          "multi_different_value": 76
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 3,
+        "n_candidates_median": 1.0,
+        "rows_with_gt1": 145,
+        "method_conflict_among_unique_when_method_not_required": 0
+      },
+      "0.001": {
+        "classes": {
+          "none": 3,
+          "unique": 2667,
+          "multi_same_value": 59,
+          "multi_different_value": 555
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 4,
+        "n_candidates_median": 1.0,
+        "rows_with_gt1": 614,
+        "method_conflict_among_unique_when_method_not_required": 1
+      },
+      "0.01": {
+        "classes": {
+          "none": 1,
+          "unique": 1012,
+          "multi_same_value": 14,
+          "multi_different_value": 2257
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 17,
+        "n_candidates_median": 2.0,
+        "rows_with_gt1": 2271,
+        "method_conflict_among_unique_when_method_not_required": 1
+      },
+      "0.05": {
+        "classes": {
+          "none": 0,
+          "unique": 358,
+          "multi_same_value": 0,
+          "multi_different_value": 2926
+        },
+        "n_candidates_min": 1,
+        "n_candidates_max": 47,
+        "n_candidates_median": 10.0,
+        "rows_with_gt1": 2926,
+        "method_conflict_among_unique_when_method_not_required": 0
+      }
+    },
+    "keys_plus_method": {
+      "1e-06": {
+        "classes": {
+          "none": 5,
+          "unique": 3218,
+          "multi_same_value": 61,
+          "multi_different_value": 0
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 3,
+        "n_candidates_median": 1.0,
+        "rows_with_gt1": 61,
+        "method_conflict_among_unique_when_method_not_required": null
+      },
+      "0.0001": {
+        "classes": {
+          "none": 4,
+          "unique": 3156,
+          "multi_same_value": 59,
+          "multi_different_value": 65
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 3,
+        "n_candidates_median": 1.0,
+        "rows_with_gt1": 124,
+        "method_conflict_among_unique_when_method_not_required": null
+      },
+      "0.001": {
+        "classes": {
+          "none": 4,
+          "unique": 2787,
+          "multi_same_value": 51,
+          "multi_different_value": 442
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 4,
+        "n_candidates_median": 1.0,
+        "rows_with_gt1": 493,
+        "method_conflict_among_unique_when_method_not_required": null
+      },
+      "0.01": {
+        "classes": {
+          "none": 3,
+          "unique": 1238,
+          "multi_same_value": 17,
+          "multi_different_value": 2026
+        },
+        "n_candidates_min": 0,
+        "n_candidates_max": 12,
+        "n_candidates_median": 2.0,
+        "rows_with_gt1": 2043,
+        "method_conflict_among_unique_when_method_not_required": null
+      },
+      "0.05": {
+        "classes": {
+          "none": 0,
+          "unique": 491,
+          "multi_same_value": 0,
+          "multi_different_value": 2793
+        },
+        "n_candidates_min": 1,
+        "n_candidates_max": 33,
+        "n_candidates_median": 8.0,
+        "rows_with_gt1": 2793,
+        "method_conflict_among_unique_when_method_not_required": null
+      }
+    }
+  },
+  "assignment": {
+    "n_assigned": 2836,
+    "n_unassigned": 448,
+    "identity_class_counts": {
+      "unique": 2785,
+      "multi_different_value": 442,
+      "multi_same_value": 51,
+      "none": 5,
+      "method_conflict_no_method_agreeing_candidate": 1
+    },
+    "unique_maoc_indices_used": 2836,
+    "unique_claim_conflicts": 1,
+    "same_value_multi_assigned": 51,
+    "same_value_multi_exhausted": 0,
+    "method_conflicts_unassigned": 1,
+    "legacy_assigned": 3264,
+    "this_equals_legacy_where_both_assigned": 2800,
+    "this_assigned_legacy_not": 15,
+    "legacy_assigned_this_not": 443,
+    "both_assigned_but_different_row": 21,
+    "legacy_method_conflicts": [
+      {
+        "poc_row": 489,
+        "legacy_maoc_row": 1863,
+        "poc_method": "particle_size+density",
+        "maoc_method": "particle_size",
+        "this_assigned": 2791,
+        "relerr_legacy": 5.454545902881362e-10
+      },
+      {
+        "poc_row": 1164,
+        "legacy_maoc_row": 2791,
+        "poc_method": "particle_size",
+        "maoc_method": "particle_size+density",
+        "this_assigned": -1,
+        "relerr_legacy": 0.0
+      },
+      {
+        "poc_row": 2072,
+        "legacy_maoc_row": 874,
+        "poc_method": "density",
+        "maoc_method": "particle_size",
+        "this_assigned": -1,
+        "relerr_legacy": 0.02887288473755417
+      },
+      {
+        "poc_row": 2117,
+        "legacy_maoc_row": 918,
+        "poc_method": "particle_size",
+        "maoc_method": "density",
+        "this_assigned": 876,
+        "relerr_legacy": 0.041387574792717464
+      }
+    ],
+    "legacy_method_conflict_n": 4
+  },
+  "mass_balance_and_C_recovery": {
+    "assigned": {
+      "subset": "assigned",
+      "n": 2836,
+      "massbalance_relerr_max": 6.278293016850523e-09,
+      "massbalance_relerr_median": 2.1386292999497167e-10,
+      "massbalance_relerr_p95": 9.040452194322472e-10,
+      "massbalance_n_gt_1e-6": 0,
+      "massbalance_n_gt_1e-3": 0,
+      "massbalance_n_gt_1e-2": 0,
+      "massbalance_n_gt_5e-2": 0,
+      "Crec_relerr_max": 6.028000266966203e-10,
+      "Crec_relerr_median": 1.3473488125609073e-10,
+      "C_recovery_pub_min": 0.8,
+      "C_recovery_pub_max": 1.199193084,
+      "C_recovery_pub_median": 1.0
+    },
+    "hq_identity": {
+      "subset": "hq_identity",
+      "n": 2836,
+      "massbalance_relerr_max": 6.278293016850523e-09,
+      "massbalance_relerr_median": 2.1386292999497167e-10,
+      "massbalance_relerr_p95": 9.040452194322472e-10,
+      "massbalance_n_gt_1e-6": 0,
+      "massbalance_n_gt_1e-3": 0,
+      "massbalance_n_gt_1e-2": 0,
+      "massbalance_n_gt_5e-2": 0,
+      "Crec_relerr_max": 6.028000266966203e-10,
+      "Crec_relerr_median": 1.3473488125609073e-10,
+      "C_recovery_pub_min": 0.8,
+      "C_recovery_pub_max": 1.199193084,
+      "C_recovery_pub_median": 1.0
+    },
+    "hq_mineral_0_30": {
+      "subset": "hq_mineral_0_30",
+      "n": 2829,
+      "massbalance_relerr_max": 6.278293016850523e-09,
+      "massbalance_relerr_median": 2.129470880503822e-10,
+      "massbalance_relerr_p95": 9.007190676215747e-10,
+      "massbalance_n_gt_1e-6": 0,
+      "massbalance_n_gt_1e-3": 0,
+      "massbalance_n_gt_1e-2": 0,
+      "massbalance_n_gt_5e-2": 0,
+      "Crec_relerr_max": 6.028000266966203e-10,
+      "Crec_relerr_median": 1.3461343149465482e-10,
+      "C_recovery_pub_min": 0.8,
+      "C_recovery_pub_max": 1.199193084,
+      "C_recovery_pub_median": 1.0
+    },
+    "interpretation_note": "When pairing is unique and residuals are at/under machine/rounding tolerance, error is consistent with rounding rather than a wrong match. Residuals that appear only under loosened 1\u20135% tolerances, or in different-value multi-candidate sets, are not treated as certified identity.",
+    "stock_identity_relerr_le_1e-6_rate": {
+      "POCstock_vs_POC_x_BDtable_x_Thickness_over_100": 1.0,
+      "SOCstock_vs_SOC_x_BDtable_x_Thickness_over_100": 1.0,
+      "MAOCstock_assigned_vs_MAOC_x_BDtable_x_Thickness_over_100": 0.9936530324400564,
+      "BD_used": "Environmental-factors Bulk.density (table covariate, not certified site-measured)."
+    }
+  },
+  "quality_counts": {
+    "raw": 3284,
+    "hq_identity": 2836,
+    "hq_identity_exact_1e-6": 2836,
+    "hq_mineral_0_30": 2829,
+    "hq_mineral_0_30_sites": 1787,
+    "hq_mineral_0_30_publications": 447,
+    "hq_mineral_0_30_in_latlon_domain": 2825,
+    "organic_among_hq_identity": 7,
+    "depth_not_contained_0_30_among_hq_identity": 0,
+    "legacy_aligned_clean_rows": 3261,
+    "legacy_mineral_analysis_rows": 3250,
+    "legacy_like_5pct_MAOC_gt0_on_legacy_assign": 3261,
+    "note": "3250 is the legacy mineral-and-in-grid analysis count, not a re-certified high-quality target. Thresholds were not loosened to match it."
+  },
+  "covariate_provenance": {
+    "policy": "Do not call pH, CS, Bulk.density, Calyactivity1 (HM/LM), NPP, AI, MAP, MAT, ET, CEC, LAI, TP, N_deposition, TSeasonality, PSeasonality or Elevation 'site-measured'. They are Environmental-factors table covariates; site measurement is not certified here.",
+    "environmental_factor_columns": [
+      "Elevation",
+      "AI",
+      "MAP",
+      "MAT",
+      "pH",
+      "NPP",
+      "CEC",
+      "N_deposition",
+      "TSeasonality",
+      "PSeasonality",
+      "LAI",
+      "TP",
+      "Bulk.density",
+      "CS",
+      "Calyactivity1",
+      "ET"
+    ],
+    "present_in_label_description": [
+      "AI",
+      "CEC",
+      "CS",
+      "Calyactivity1",
+      "ET",
+      "LAI",
+      "MAP",
+      "MAT",
+      "NPP",
+      "N_deposition",
+      "PSeasonality",
+      "TP",
+      "TSeasonality"
+    ],
+    "absent_from_label_description": [
+      "Bulk.density",
+      "Elevation",
+      "pH"
+    ],
+    "measured_fraction_targets": [
+      "POC",
+      "MAOC",
+      "SOC",
+      "Thickness",
+      "DEPTHtop",
+      "DEPTHbotton",
+      "method",
+      "C recovery"
+    ],
+    "matching_key_Cbeta_label": "relative reduction rate of carbon (C\u03b2); used as a table key, not independently re-derived."
+  },
+  "outputs": {
+    "observation_identity": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/sun_observation_identity.csv",
+    "high_quality_mineral_0_30": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/sun_high_quality_mineral_0_30.csv",
+    "exclusion_flow": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/exclusion_flow.csv",
+    "depth_landuse_support": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/depth_landuse_support_hq_mineral_0_30.csv",
+    "method_counts": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/method_counts.csv"
+  },
+  "exclusion_flow": [
+    {
+      "step": "raw_xlsx_rows",
+      "n_remaining": 3284,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1969,
+      "n_publications_remaining": 470
+    },
+    {
+      "step": "env_poc_soc_pub_row_aligned",
+      "n_remaining": 3284,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1969,
+      "n_publications_remaining": 470
+    },
+    {
+      "step": "one_to_one_assigned_keys_method_primary_rel",
+      "n_remaining": 2836,
+      "n_excluded_this_step": 448,
+      "n_sites_remaining": 1793,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "identity_unique_or_same_value_multi",
+      "n_remaining": 2836,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1793,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "method_agree",
+      "n_remaining": 2836,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1793,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "massbalance_relerr_le_1e-3",
+      "n_remaining": 2836,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1793,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "finite_SOC_POC_MAOC_Crecovery",
+      "n_remaining": 2836,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1793,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "SOC_gt_0_POC_ge_0_MAOC_gt_0",
+      "n_remaining": 2836,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1793,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "hq_identity",
+      "n_remaining": 2836,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1793,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "mineral_SOC_le_120_g_kg",
+      "n_remaining": 2829,
+      "n_excluded_this_step": 7,
+      "n_sites_remaining": 1787,
+      "n_publications_remaining": 447
+    },
+    {
+      "step": "depth_interval_contained_in_0_30_cm",
+      "n_remaining": 2829,
+      "n_excluded_this_step": 0,
+      "n_sites_remaining": 1787,
+      "n_publications_remaining": 447
+    }
+  ],
+  "depth_mid_support_hq_mineral_0_30": [
+    {
+      "depth_bin_mid": "mid_0_5",
+      "vegetation": "ALL",
+      "n_rows": 681,
+      "n_sites": 498,
+      "n_publications": 125,
+      "depth_mid_min": 0.5,
+      "depth_mid_max": 4.75,
+      "n_exact_0_5_interval": 357,
+      "n_exact_0_10_interval": 0,
+      "n_exact_0_15_interval": 0,
+      "n_exact_0_20_interval": 0,
+      "n_exact_0_30_interval": 0,
+      "n_exact_5_15_interval": 0,
+      "n_exact_15_30_interval": 0
+    },
+    {
+      "depth_bin_mid": "mid_15_30",
+      "vegetation": "ALL",
+      "n_rows": 227,
+      "n_sites": 156,
+      "n_publications": 34,
+      "depth_mid_min": 15.0,
+      "depth_mid_max": 26.744999999999997,
+      "n_exact_0_5_interval": 0,
+      "n_exact_0_10_interval": 0,
+      "n_exact_0_15_interval": 0,
+      "n_exact_0_20_interval": 0,
+      "n_exact_0_30_interval": 212,
+      "n_exact_5_15_interval": 0,
+      "n_exact_15_30_interval": 0
+    },
+    {
+      "depth_bin_mid": "mid_5_15",
+      "vegetation": "ALL",
+      "n_rows": 1921,
+      "n_sites": 1147,
+      "n_publications": 312,
+      "depth_mid_min": 5.0,
+      "depth_mid_max": 14.875,
+      "n_exact_0_5_interval": 0,
+      "n_exact_0_10_interval": 946,
+      "n_exact_0_15_interval": 268,
+      "n_exact_0_20_interval": 617,
+      "n_exact_0_30_interval": 0,
+      "n_exact_5_15_interval": 0,
+      "n_exact_15_30_interval": 0
+    }
+  ],
+  "elapsed_s": 8.394836,
+  "exact_1e-6_assignment": {
+    "note": "Separate assignment using EXACT_REL=1e-6 (keys+method). Not a post-hoc replacement of the preset primary 1e-3 HQ definition. At 1e-6, candidate sets contain no different-value multiples; loosening to 1e-3 creates different-value ambiguity and those rows stay out of primary HQ.",
+    "meta": {
+      "unique_claim_conflicts": 0,
+      "same_value_assigned": 61,
+      "class_raw": {
+        "unique": 3218,
+        "multi_same_value": 61,
+        "none": 5
+      }
+    },
+    "n_assigned": 3279,
+    "identity_class_counts": {
+      "unique": 3218,
+      "multi_same_value": 61,
+      "none": 5
+    },
+    "hq_identity": 3279,
+    "hq_mineral_0_30": 3272,
+    "hq_mineral_0_30_sites": 1961,
+    "hq_mineral_0_30_publications": 469,
+    "massbalance_relerr_max": 6.278293016850523e-09,
+    "table": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/sun_high_quality_mineral_0_30_assigned_at_1e-6.csv"
+  },
+  "interval_class_support_path": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/interval_class_support.csv",
+  "interval_class_primary_1e-3": [
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_0_10",
+      "n_rows": 946,
+      "n_sites": 599,
+      "n_publications": 158
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_0_15",
+      "n_rows": 268,
+      "n_sites": 69,
+      "n_publications": 37
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_0_20",
+      "n_rows": 617,
+      "n_sites": 421,
+      "n_publications": 102
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_0_30_bulk",
+      "n_rows": 212,
+      "n_sites": 143,
+      "n_publications": 29
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_0_5",
+      "n_rows": 357,
+      "n_sites": 211,
+      "n_publications": 105
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_10_20",
+      "n_rows": 1,
+      "n_sites": 1,
+      "n_publications": 1
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_10_30",
+      "n_rows": 1,
+      "n_sites": 1,
+      "n_publications": 1
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_5_10",
+      "n_rows": 1,
+      "n_sites": 1,
+      "n_publications": 1
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "int_5_30",
+      "n_rows": 4,
+      "n_sites": 4,
+      "n_publications": 1
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "other_contained_0_30",
+      "n_rows": 382,
+      "n_sites": 331,
+      "n_publications": 42
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "other_contained_0_5",
+      "n_rows": 34,
+      "n_sites": 19,
+      "n_publications": 9
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "other_contained_15_30",
+      "n_rows": 5,
+      "n_sites": 5,
+      "n_publications": 1
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "other_contained_5_15",
+      "n_rows": 1,
+      "n_sites": 1,
+      "n_publications": 1
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "ALL",
+      "n_rows": 2829,
+      "n_sites": 1787,
+      "n_publications": 447
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "TRUE_DEEP_15_30_LIKE",
+      "n_rows": 5,
+      "n_sites": 5,
+      "n_publications": 1
+    },
+    {
+      "set": "primary_1e-3",
+      "interval_class": "BULK_0_30_ONLY",
+      "n_rows": 212,
+      "n_sites": 143,
+      "n_publications": 29
+    }
+  ],
+  "updated_local": "2026-11-25T21:29:00"
+}

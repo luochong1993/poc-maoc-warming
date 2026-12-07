@@ -1,0 +1,6 @@
+{
+ "n_rows": 12,
+ "GWL_offset_C": 0.5,
+ "dt": 0.1,
+ "note": "tau(t)=tau0*Q10^(-(T-T1985)/10); T-T1985 linear to (GWL-0.5)\u00b0C at arrival (accounting for ~0.5\u00b0C of warming by 1985). Q10=1 recovers constant-tau main operator of 72_relaxation_v3.py."
+}

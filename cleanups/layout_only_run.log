@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/topic2_POC_MAOC/revision_2026-11-25/cleanups/layout_only_patch.py", line 14, in <module>
+    main=module('legacy_t2fig_audit',P/'04_figures.py')
+  File "/workspace/topic2_POC_MAOC/revision_2026-11-25/cleanups/layout_only_patch.py", line 13, in module
+    spec=importlib.util.spec_from_file_location(name,path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
+                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/workspace/topic2_POC_MAOC/04_figures.py", line 25, in <module>
+    import cartopy.crs as ccrs
+ModuleNotFoundError: No module named 'cartopy'

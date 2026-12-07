@@ -1,0 +1,54 @@
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:1:"""pH sensitivity (two-level): (A) main reduced-form model (no pH; climate->pH->C path absorbed in climate terms);
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:2:(B) pH-dynamic: layer pH model f(climate, lithology, clay, sand, elev) predicts present and future pH; C model adds pH;
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:3:(C) pH-fixed: same as B but pH held at present-day predicted value (illustrates bias of holding pH constant).
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:24:        X=M.feats(d,l,d[f'clay_{l}'].values,d[f'sand_{l}'].values); X0=X.copy(); X['pH']=ph_pt[k]
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:33:        tots={'A_noPH':[], 'B_pHdynamic':[], 'C_pHfixed':[]}
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:36:            XB=Xg[ci].copy(); XB['pH']=phg[ci]; tots['B_pHdynamic'].append(np.nansum(fB(XB)*area)/1e12)
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:37:            XC=Xg[ci].copy(); XC['pH']=phg[0]; tots['C_pHfixed'].append(np.nansum(fB(XC)*area)/1e12)
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:43:        # mean predicted pH change (area-weighted)
+/workspace/topic1_TC/scripts/06c_ph_sensitivity.py:46:            out.append(dict(target='pH',layer=l,scenario='pred_mean_dpH',gwl=g,base_Pg=float(np.average(phg[0],weights=area)),dPg=float(np.mean([np.average(phg[i]-phg[0],weights=area) for i in idx])),dPg_gcm_sd=np.nan))
+/workspace/topic1_TC/scripts/02_spline.py:51:    # S1 rule: missing TCEQ in a layer with pH<6.5 -> 0 (all profiles); acid OC-only profiles enter only via S1
+/workspace/topic1_TC/scripts/v2_06c_ph.py:1:"""v2 pH sensitivity (single full-data fits, GCM-mean): A reduced-form (no pH, main); B pH-dynamic (pH model -> future pH);
+/workspace/topic1_TC/scripts/v2_06c_ph.py:2:C pH-fixed (present pH held constant)."""
+/workspace/topic1_TC/scripts/v2_06c_ph.py:20:        fA,_=M.fit(t,X[k].reset_index(drop=True),y[k],w[k]); XB=X[k].reset_index(drop=True).copy(); XB['pH']=p[k]; fB,_=M.fit(t,XB,y[k],w[k])
+/workspace/topic1_TC/scripts/v2_06c_ph.py:21:        tots={'A_noPH':[],'B_pHdynamic':[],'C_pHfixed':[]}
+/workspace/topic1_TC/scripts/v2_06c_ph.py:24:            xb=Xg[ci].copy(); xb['pH']=phg[ci]; tots['B_pHdynamic'].append(np.nansum(fB(xb)*area)/1e12)
+/workspace/topic1_TC/scripts/v2_06c_ph.py:25:            xc=Xg[ci].copy(); xc['pH']=phg[0]; tots['C_pHfixed'].append(np.nansum(fB(xc)*area)/1e12)
+/workspace/topic1_TC/scripts/v2_06c_ph.py:33:        out.append(dict(target='pH',layer=l,scenario='mean_dpH',gwl=g,base_Pg=np.average(phg[0],weights=area),dPg=df.mean(),dPg_gcm_sd=df.std()))
+/workspace/topic1_TC/scripts/v2_04_points.py:1:"""v2 point table: v1 stocks + organic-soil flag + 0.5°-cell covariates (land cover, N deposition, NPP if present)."""
+/workspace/topic1_TC/scripts/v2_04_points.py:10:for c in [c for c in ST.columns if c.startswith('lc_')]+['ndep_1980_2014']+([ 'npp'] if 'npp' in ST.columns else []):
+/workspace/topic1_TC/scripts/v2_05_covariates.py:2:HWSD v2 and SoilGrids 2.0 SOC/SIC benchmark stocks, Shi et al. 2020 14C mean soil-carbon age; future climate for
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:30:    rows.append(dict(Layer=LN[l],**{'SOC this study':f"{BT.loc[('SOC',l),'base_Pg']:.0f} ({BT.loc[('SOC',l),'base_lo']:.0f}–{BT.loc[('SOC',l),'base_hi']:.0f})",'SOC incl. organic':f"{BT.loc[('SOCorg',l),'base_Pg']:.0f}",'SOC HWSD v2':f"{bm[f'hwSOC_{l}_Pg']:.0f}",'SOC SoilGrids 2.0':(f"{bm['sgOCS_0_30_Pg']:.0f}" if l=='0_30' else '–'),
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:33:T(5,'Baseline stocks (Pg C) compared with gridded products summed over the same prediction domain (145 million km^2^). Published inventories: SOC 684–724 (0–30 cm), 1,462–1,548 (0–100 cm) and 2,376–2,456 Pg (0–200 cm) (Batjes 1996); 1,502 Pg (0–1 m) and 491 Pg (1–2 m) (Jobbágy & Jackson 2000); SIC 695–748 Pg (0–1 m; Batjes 1996) and 2,305 ± 636 Pg (0–2 m; Huang et al. 2024). SoilGrids correlation for SOC 0–30 cm: r = '+f"{bm['r_SOC_0_30_vs_SoilGridsOCS']:.2f}.",pd.DataFrame(rows))
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:42:T(8,'Committed (equilibrium) and realised changes, 0–200 cm, at the time each GWL is reached. SOC fast bound: τ = SOC~0–100~/NPP; slow bound: radiocarbon mean age; SIC: τ = 10^3^ and 10^4^ years.',t)
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:49:    PH=pd.read_csv(R+'ph_sensitivity.csv'); PH=PH[PH.target!='pH']
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:50:    t=PH.groupby(['target','scenario','gwl']).dPg.sum().unstack('gwl').round(1).reset_index(); t['scenario']=t.scenario.map({'A_noPH':'No pH','B_pHdynamic':'pH dynamic','C_pHfixed':'pH fixed'})
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:52:    T(11,'Role of soil pH: change in 0–200 cm stocks from single full-data models (profiles with pH data), mean across climate models.',t)
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:55:    t=pd.DataFrame({'Model':CE.target,'Layer':CE.layer.map(LN),'R² main':[CM_.loc[(a,b),'R2'].round(2) for a,b in zip(CE.target,CE.layer)],'R² + NPP, Ndep':CE.R2.round(2),'R² (log) main':[CM_.loc[(a,b),'R2_log'].round(2) for a,b in zip(CE.target,CE.layer)],'R² (log) + NPP, Ndep':CE.R2_log.round(2)})
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:58:    T(12,'Sensitivity to adding NPP (MUSES 2010) and present-day N deposition as predictors (held constant in projections): random-CV accuracy.',t,note)
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:59:else: out.append('**Supplementary Table 12.** [TODO: NPP/N-deposition predictor sensitivity not finished]\n\n')
+/workspace/topic1_TC/scripts/04_stocks_points.py:3:SIC = 0.12 * CaCO3 equivalent. BD: measured (spline) else XGBoost PTF; CF: measured cfvo else SoilGrids 2.0."""
+/workspace/topic1_TC/scripts/04_stocks_points.py:15:# SoilGrids at points
+/workspace/topic1_TC/scripts/04_stocks_points.py:43:# point climate (10') + elevation + PET/AI + GLiM
+/workspace/topic1_TC/scripts/04_stocks_points.py:49:S['PET']=cov.pet_harg(S.MAT.values,S.DTR.values,S.latitude.values); S['AI']=S.MAP/np.maximum(S.PET,1)
+/workspace/topic1_TC/scripts/08_figures.py:49:ax.scatter(a1.longitude,a1.latitude,s=0.15,c=OI['grey'],lw=0,transform=ccrs.PlateCarree(),rasterized=True,label=f'OC only, pH<6.5 (n={len(a1):,})')
+/workspace/topic1_TC/scripts/05_covariates.py:4:PET: annual Hargreaves from bio1 (mean T), bio2 (mean diurnal range) and latitude-dependent extraterrestrial radiation; AI = MAP/PET.
+/workspace/topic1_TC/scripts/05_covariates.py:5:Stable properties: SoilGrids 2.0 (5 km) clay/sand (depth-weighted), WorldClim elevation, GLiM 0.5° lithology."""
+/workspace/topic1_TC/scripts/05_covariates.py:31:    g['PET']=pet_harg(g['MAT'],g['DTR'],LAT); g['AI']=g['MAP']/np.maximum(g['PET'],1)
+/workspace/topic1_TC/scripts/05_covariates.py:42:    # SoilGrids -> 0.5° average
+/workspace/topic1_TC/scripts/06_model.py:3:Main predictors: climate (MAT, DTR, TSEAS, MAP, PSEAS, AI) + stable properties (SoilGrids clay/sand, elevation, GLiM lithology).
+/workspace/topic1_TC/scripts/06_model.py:4:pH and land cover are deliberately excluded (climate-dependent / scenario-dependent; see Methods)."""
+/workspace/topic1_TC/scripts/v2_06_model.py:14:EXTRA=os.environ.get('EXTRA','').split(',') if os.environ.get('EXTRA') else []   # e.g. npp,ndep_1980_2014 for sensitivity
+/workspace/topic1_TC/scripts/v2_07_analysis.py:103:npp=ST.npp.values/1000  # kg C m-2 yr-1
+/workspace/topic1_TC/scripts/v2_07_analysis.py:105:tau_fast=np.clip(soc100/np.where(npp>0.01,npp,np.nan),5,5000)
+/workspace/topic1_TC/scripts/v2_07_analysis.py:208:v=ST.sgOCS_0_30.values; me=CM['SOC']['0_30'][0]; ok=np.isfinite(v); bm['r_SOC_0_30_vs_SoilGridsOCS']=float(np.corrcoef(np.log1p(v[ok]),np.log1p(me[ok]))[0,1])
+/workspace/topic1_TC/scripts/v2_09_numbers.py:109:# pH sensitivity
+/workspace/topic1_TC/scripts/v2_09_numbers.py:112:    for r in PH.itertuples(): put(f'ph_{r.target}_{r.layer}_{r.scenario}_{GW[r.gwl]}',f"{r.dPg:+.1f}" if r.target!='pH' else f"{r.dPg:+.2f}",'ph_sensitivity.csv')
+/workspace/topic1_TC/scripts/v2_09_numbers.py:113:    for sc in ['A_noPH','B_pHdynamic','C_pHfixed']:
+/workspace/topic1_TC/scripts/v2_09_numbers.py:117:# extra predictors (NPP + N deposition)
+/workspace/topic1_TC/scripts/01_prepare_profiles.py:21:# sensitivity S1: acidic OC-only profiles (every OC layer pH<6.5 measured, no TCEQ)
+/workspace/topic1_TC/scripts/v2_08_figures.py:62:    rows.append(('SOC','SoilGrids 2.0 (0–30 cm only)',[bm['sgOCS_0_30_Pg'],0,0],None,None))
+/workspace/topic1_TC/scripts/v2_08_figures.py:267:    ax.set_xlabel('SoilGrids 2.0 OCS, ln(1 + kg C m$^{-2}$)'); ax.set_title('SOC 0–30 cm vs SoilGrids',pad=2); ax.text(0.03,0.97,f"r = {bm['r_SOC_0_30_vs_SoilGridsOCS']:.2f}",transform=ax.transAxes,va='top',fontsize=5.5,bbox=dict(fc='white',ec='none',alpha=0.8,pad=1)); label(ax,'d',x=-0.15)
+/workspace/topic1_TC/scripts/v2_08_figures.py:304:    lab={'A_noPH':'No pH (reference)','B_pHdynamic':'pH predicted from future climate','C_pHfixed':'pH held at present'}
+/workspace/topic1_TC/scripts/v2_08_figures.py:309:        ax.axhline(0,color='k',lw=0.4); ax.set_xticks(x); ax.set_xticklabels([f'{g_} °C' for g_ in GW]); ax.set_ylabel(f'Δ{t}, 0–200 cm (Pg C)'); ax.set_title(f'{t}: role of soil pH (single full-data fits)',pad=2); label(ax,'ab'[i],x=-0.18)
+/workspace/topic1_TC/scripts/v2_08_figures.py:346:    if 'extra_d_TC_0_200_4' in NJ: ax.plot(GW,[float(NJ[f'extra_d_TC_0_200_{k}'].replace(',','')) for k in ['15','2','3','4']],'--s',ms=2,color=OI['green'],label='+ NPP and N deposition predictors')

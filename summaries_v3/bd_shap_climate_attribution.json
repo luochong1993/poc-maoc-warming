@@ -1,0 +1,54 @@
+{
+ "pools": {
+  "POC": {
+   "with_BD_V1_climate_share": 0.26232354901731014,
+   "with_BD_V1_parts": {
+    "MAT": 0.03383501619100571,
+    "MAP": 0.02886125259101391,
+    "PET / aridity": 0.0958792194724083,
+    "Seasonality / DTR": 0.10374806076288223
+   },
+   "no_BD_V3_climate_share": 0.3714743796736002,
+   "no_BD_V3_parts": {
+    "MAT": 0.07190408557653427,
+    "MAP": 0.029484042897820473,
+    "PET / aridity": 0.1567198932170868,
+    "Seasonality / DTR": 0.11336635798215866
+   },
+   "delta_climate_share_noBD_minus_withBD": 0.10915083065629005,
+   "with_BD_bulk_density_gravel_share": 0.2393684983253479
+  },
+  "MAOC": {
+   "with_BD_V1_climate_share": 0.410584582015872,
+   "with_BD_V1_parts": {
+    "MAT": 0.08695259690284729,
+    "MAP": 0.022147027775645256,
+    "PET / aridity": 0.17707939445972443,
+    "Seasonality / DTR": 0.12440556287765503
+   },
+   "no_BD_V3_climate_share": 0.5087534515187144,
+   "no_BD_V3_parts": {
+    "MAT": 0.12828223407268524,
+    "MAP": 0.01340049784630537,
+    "PET / aridity": 0.2334555834531784,
+    "Seasonality / DTR": 0.1336151361465454
+   },
+   "delta_climate_share_noBD_minus_withBD": 0.09816886950284243,
+   "with_BD_bulk_density_gravel_share": 0.17413464188575745
+  }
+ },
+ "training": {
+  "n": 3012,
+  "corr_BD_SOC": -0.5085794655580238,
+  "corr_BD_MAT": 0.35801521756184734,
+  "corr_BD_POC": -0.46975267915989366,
+  "corr_BD_MAOC": -0.37495196269773373
+ },
+ "grid_domain": {
+  "n": 47808,
+  "corr_BD_SOC_stock": -0.5205299033517189,
+  "corr_BD_MAT": 0.596580577654093,
+  "corr_BD_POC_stock": -0.5615109197337044,
+  "corr_BD_MAOC_stock": -0.4018890390106285
+ }
+}

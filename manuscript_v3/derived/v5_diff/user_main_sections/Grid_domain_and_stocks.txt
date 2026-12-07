@@ -1,0 +1,8 @@
+Grid, domain and stocks
+Projections were performed on a 0.5° global grid. The mineral-soil domain comprises cells meeting the following criteria: SoilGrids 0–30 cm SOC ≤ 120 g kg⁻¹, organic-pixel fraction < 0.5, vegetated land-cover fraction ≥ 10%, water and snow fractions each < 50%, latitude ≥ 60° S and complete predictors. This domain encompasses 47,808 cells covering 110.0 Mkm², excluding 6,110 organic or peat-rich cells (8.4 Mkm²). Consensus land-cover fractions⁵⁹ served as area weights for cropland, forest, grassland, shrubland and tundra budgets, with herbaceous and shrub cover at baseline MAT < 0 °C assigned to tundra and held fixed under warming. Climate zones were defined rule-based: dryland (aridity index < 0.65), tropical humid (MAT ≥ 20 °C), boreal–polar (MAT < 0 °C) and temperate humid (all remaining cells). On the grid, each cell was predicted three times—once per fractionation scheme encoded as a hard one-hot vector—and averaged using the training prevalences πₘ as fixed weights:
+c_l = sum_{m=1}^{3} π_m c_l(x, e_m)   (1)
+so that all projected changes arise solely from climate. For each layer l (0–5, 5–15 and 15–30 cm) of thickness h_l, predicted concentration c_l was converted to carbon stock and summed over layers:
+S_cell = sum_{l=1}^{3} [ c_l ρ_l h_l (1 − v_l / 100) ] / 100   (2)
+where S is stock (kg C m⁻²), c is concentration (g C kg⁻¹), ρ is SoilGrids BD (g cm⁻³, used only here), h is layer thickness (cm) and v is cfvo (%). Global and regional totals (Pg C) were computed as:
+S_Pg = 10⁻⁶ sum_i S_i A_i   (3)
+where A_i is cell or land-cover area (km²). A legacy-like sensitivity domain (29,090 cells, 72.4 Mkm²) replicated the stricter water and snow thresholds of an earlier mask.

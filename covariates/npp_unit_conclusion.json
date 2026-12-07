@@ -1,0 +1,29 @@
+{
+  "dataset": "MUSES 500m global annual NPP 2010",
+  "doi": "10.5281/zenodo.13346415",
+  "zenodo_metadata_unit": "gC/m2/yr",
+  "zenodo_scale": "NPP = DN / 10; GeoTIFF is uint16, 86400 x 36000, sinusoidal",
+  "file_tags_do_not_store_the_scale": true,
+  "land_DN_examples": {
+    "amazon_0_-60_DN": 13850,
+    "congo_1_20_DN": 13967,
+    "germany_51_10_DN": 8505
+  },
+  "grid_0p5_examples_same_cells": {
+    "amazon_approx": 1375.818115234375,
+    "congo_approx": 1424.311767578125,
+    "germany_approx": 834.2640991210938
+  },
+  "interpretation": "Official unit after scale is gC m-2 yr-1. The topic1 0.5\u00b0 npp column matches DN/10 to the precision expected from spatial averaging (Amazon ~1385 vs 1375.8). topic1 v2_07_analysis.py later divides that column by 1000 to obtain kg C m-2 yr-1, which is consistent with a stored unit of g C m-2 yr-1.",
+  "sun_table": {
+    "label_unit": "kg C m-2 yr-1 (Label description sheet)",
+    "value_min_max_median": [
+      6.099999905,
+      1831.599976,
+      516.5
+    ],
+    "label_vs_values": "Values of order 6\u20131800 are physically implausible as kg C m-2 yr-1 and sit on the same numerical scale as g C m-2 yr-1. The label is not overwritten. Even if the intended unit is g C m-2 yr-1, the Sun table NPP is a different product from MUSES 2010 (Stage-1 attribution was MOD17) and must not be mixed with the grid MUSES field.",
+    "n": 3280
+  },
+  "decision": "MUSES official and the 0.5\u00b0 column: g C m-2 yr-1 after DN/10. Sun table unit is not certified (label conflicts with magnitude). Smoke test and main model hold NPP out. Do not convert the Sun column or blend the two sources."
+}

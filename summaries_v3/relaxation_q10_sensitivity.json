@@ -1,0 +1,127 @@
+{
+  "tau0_source": "global MAOC_heavy hierarchical exp(mu) at sm=20 from this script (same operator as pipeline/71)",
+  "tau0_yr": 252.4114392492889,
+  "method": "dS/dt=(S*-S)/tau(t), S* linear 1985\u2192arrival then hold 100 yr; tau(t)=tau0*Q10^(-(T(t)-T1985)/10); T-T1985 linear to (GWL-0.5) \u00b0C. The 0.5 \u00b0C offset is an approximate 1985 warming vs pre-industrial so post-1985 warming is not the full GWL. Q10=1 recovers constant-tau. Because any Q10>1 shortens tau as the climate warms, constant tau is a conservative lower bound on the realized fraction at GWL arrival.",
+  "rows": [
+    {
+      "q10": 1.0,
+      "gwl": 1.5,
+      "arrival_year_median_centre_true": 2028.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 1.0,
+      "frac_at_arrival": 0.08054064825650264,
+      "frac_at_arrival_plus_100yr": 0.38130818181146064
+    },
+    {
+      "q10": 1.0,
+      "gwl": 2.0,
+      "arrival_year_median_centre_true": 2040.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 1.5,
+      "frac_at_arrival": 0.10144876776552891,
+      "frac_at_arrival_plus_100yr": 0.3953769739221874
+    },
+    {
+      "q10": 1.0,
+      "gwl": 3.0,
+      "arrival_year_median_centre_true": 2059.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 2.5,
+      "frac_at_arrival": 0.13325231828100748,
+      "frac_at_arrival_plus_100yr": 0.41677715486108535
+    },
+    {
+      "q10": 1.0,
+      "gwl": 4.0,
+      "arrival_year_median_centre_true": 2072.5,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 3.5,
+      "frac_at_arrival": 0.15492170958479312,
+      "frac_at_arrival_plus_100yr": 0.43135819651274243
+    },
+    {
+      "q10": 1.5,
+      "gwl": 1.5,
+      "arrival_year_median_centre_true": 2028.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 1.0,
+      "frac_at_arrival": 0.08264141406120196,
+      "frac_at_arrival_plus_100yr": 0.39275877761630906
+    },
+    {
+      "q10": 1.5,
+      "gwl": 2.0,
+      "arrival_year_median_centre_true": 2040.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 1.5,
+      "frac_at_arrival": 0.10538876900113092,
+      "frac_at_arrival_plus_100yr": 0.4127988854835929
+    },
+    {
+      "q10": 1.5,
+      "gwl": 3.0,
+      "arrival_year_median_centre_true": 2059.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 2.5,
+      "frac_at_arrival": 0.14179468337145706,
+      "frac_at_arrival_plus_100yr": 0.44642362917911416
+    },
+    {
+      "q10": 1.5,
+      "gwl": 4.0,
+      "arrival_year_median_centre_true": 2072.5,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 3.5,
+      "frac_at_arrival": 0.16877211960196736,
+      "frac_at_arrival_plus_100yr": 0.47346508287740474
+    },
+    {
+      "q10": 2.0,
+      "gwl": 1.5,
+      "arrival_year_median_centre_true": 2028.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 1.0,
+      "frac_at_arrival": 0.08416773959393642,
+      "frac_at_arrival_plus_100yr": 0.4010251795283031
+    },
+    {
+      "q10": 2.0,
+      "gwl": 2.0,
+      "arrival_year_median_centre_true": 2040.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 1.5,
+      "frac_at_arrival": 0.10828276360644373,
+      "frac_at_arrival_plus_100yr": 0.4254647521140752
+    },
+    {
+      "q10": 2.0,
+      "gwl": 3.0,
+      "arrival_year_median_centre_true": 2059.0,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 2.5,
+      "frac_at_arrival": 0.14819860593574774,
+      "frac_at_arrival_plus_100yr": 0.4682278892968993
+    },
+    {
+      "q10": 2.0,
+      "gwl": 4.0,
+      "arrival_year_median_centre_true": 2072.5,
+      "tau0_yr": 252.4114392492889,
+      "gwl_1985_assumed_C": 0.5,
+      "deltaT_at_arrival_C": 3.5,
+      "frac_at_arrival": 0.17935624456682941,
+      "frac_at_arrival_plus_100yr": 0.5047139331032695
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "raw_rows": 3284,
+  "assigned_rows": 3264,
+  "unique_MAOC_indices_assigned": 3264,
+  "shared_key_equality": {
+    "DEPTHtop": 1.0,
+    "DEPTHbotton": 1.0,
+    "Thickness": 1.0,
+    "C\u03b2": 1.0
+  },
+  "method_equality": 0.9987745098039216,
+  "exact_metadata_plus_recovery_5pct_candidate_counts": {
+    "1": 498,
+    "2": 289,
+    "3": 209,
+    "4": 192,
+    "5": 180,
+    "6": 160,
+    "7": 124,
+    "8": 116,
+    "9": 150,
+    "10": 144,
+    "11": 106,
+    "12": 112,
+    "13": 118,
+    "14": 150,
+    "15": 135,
+    "16": 107,
+    "17": 72,
+    "18": 73,
+    "19": 48,
+    "20": 51,
+    "21": 43,
+    "22": 55,
+    "23": 25,
+    "24": 29,
+    "25": 15,
+    "26": 8,
+    "27": 22,
+    "28": 12,
+    "29": 17,
+    "30": 7,
+    "31": 8,
+    "32": 7,
+    "33": 2
+  },
+  "warning": "Mass-balance plausibility is not identity. MAOC table lacks site/publication key; ambiguous pairings need traceability audit before high-quality label.",
+  "candidate_tolerance_sensitivity": {
+    "1e-06": {
+      "no_candidate": 5,
+      "unique_candidate": 3218,
+      "multiple_candidates": 61
+    },
+    "0.001": {
+      "no_candidate": 4,
+      "unique_candidate": 2787,
+      "multiple_candidates": 493
+    },
+    "0.01": {
+      "no_candidate": 3,
+      "unique_candidate": 1241,
+      "multiple_candidates": 2040
+    },
+    "0.05": {
+      "no_candidate": 0,
+      "unique_candidate": 498,
+      "multiple_candidates": 2786
+    }
+  }
+}

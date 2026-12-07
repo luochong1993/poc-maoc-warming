@@ -1,0 +1,4 @@
+These XGB JSON files are a Stage-3 pipeline smoke test only.
+They are not a paper result, not a full model, and must not be reused for figures or numbers.
+Params: {"n_estimators": 80, "max_depth": 3, "learning_rate": 0.08, "subsample": 0.8, "colsample_bytree": 0.8, "min_child_weight": 10, "reg_lambda": 2.0, "reg_alpha": 0.5, "tree_method": "hist", "n_jobs": 4, "random_state": 20261125, "verbosity": 0}
+Folds=2 boots=2 gcm=CanESM5 gwl=2.0 ssp=ssp585

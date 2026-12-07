@@ -1,0 +1,923 @@
+{
+  "sun_missing": {
+    "pH": 0,
+    "NPP": 0,
+    "npp": 0,
+    "clim_PET": 0,
+    "Calyactivity1": 5,
+    "depth_top": 0,
+    "depth_bot": 0,
+    "Publication": 0,
+    "maoc_align_relerr": 0
+  },
+  "depth_ranges": {
+    "depth_top": {
+      "count": 3250.0,
+      "mean": 0.08271076923076923,
+      "std": 1.051245464294509,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 25.58
+    },
+    "depth_bot": {
+      "count": 3250.0,
+      "mean": 13.64041575092308,
+      "std": 7.083694699697089,
+      "min": 1.0,
+      "25%": 10.0,
+      "50%": 10.0,
+      "75%": 20.0,
+      "max": 30.0
+    },
+    "depth_mid": {
+      "count": 3250.0,
+      "mean": 6.861563260076922,
+      "std": 3.621553372752331,
+      "min": 0.5,
+      "25%": 5.0,
+      "50%": 5.0,
+      "75%": 10.0,
+      "max": 26.745
+    }
+  },
+  "depth_intervals": {
+    "(0.0, 10.0)": 1087,
+    "(0.0, 20.0)": 746,
+    "(0.0, 5.0)": 405,
+    "(0.0, 15.0)": 319,
+    "(0.0, 7.5)": 269,
+    "(0.0, 30.0)": 247,
+    "(0.0, 25.0)": 20,
+    "(0.0, 8.0)": 13,
+    "(0.0, 3.0)": 12,
+    "(0.0, 2.5)": 11,
+    "(0.0, 6.0)": 8,
+    "(0.0, 4.0)": 6,
+    "(0.0, 14.0)": 6,
+    "(0.0, 12.0)": 5,
+    "(0.0, 11.0)": 4,
+    "(5.0, 30.0)": 4,
+    "(0.0, 9.0)": 4,
+    "(0.0, 2.0)": 4,
+    "(0.0, 7.0)": 4,
+    "(0.0, 13.0)": 3,
+    "(0.0, 19.0)": 2,
+    "(0.0, 21.0)": 2,
+    "(10.0, 22.0)": 2,
+    "(0.0, 16.0)": 2,
+    "(0.0, 18.0)": 2,
+    "(0.0, 26.0)": 2,
+    "(0.0, 12.5)": 2,
+    "(0.0, 10.4)": 1,
+    "(0.0, 10.25)": 1,
+    "(0.0, 10.28571429)": 1,
+    "(0.0, 6.87)": 1,
+    "(0.0, 7.857142857)": 1,
+    "(0.0, 1.0)": 1,
+    "(0.0, 9.5)": 1,
+    "(0.0, 9.125)": 1,
+    "(0.0, 9.142857143)": 1,
+    "(0.0, 9.111111111)": 1,
+    "(0.0, 8.428571429)": 1,
+    "(0.0, 13.125)": 1,
+    "(0.0, 12.625)": 1,
+    "(0.0, 12.6)": 1,
+    "(0.0, 12.55555556)": 1,
+    "(0.0, 13.55555556)": 1,
+    "(0.0, 13.22222222)": 1,
+    "(0.0, 13.375)": 1,
+    "(0.0, 13.26)": 1,
+    "(0.0, 11.85714286)": 1,
+    "(0.0, 11.71428571)": 1,
+    "(0.0, 12.3)": 1,
+    "(0.0, 12.25)": 1,
+    "(0.0, 11.28571429)": 1,
+    "(0.0, 11.42857143)": 1,
+    "(0.0, 11.14285714)": 1,
+    "(0.0, 10.42857143)": 1,
+    "(0.0, 17.0)": 1,
+    "(0.0, 14.42857143)": 1,
+    "(0.0, 14.55555556)": 1,
+    "(0.0, 14.85714286)": 1,
+    "(0.0, 14.28571429)": 1,
+    "(0.0, 13.625)": 1,
+    "(0.0, 13.83333333)": 1,
+    "(0.0, 14.25)": 1,
+    "(0.0, 28.0)": 1,
+    "(0.0, 27.0)": 1,
+    "(3.0, 17.0)": 1,
+    "(2.0, 12.0)": 1,
+    "(4.0, 20.0)": 1,
+    "(4.1, 8.7)": 1,
+    "(5.0, 10.0)": 1,
+    "(0.0, 25.54)": 1,
+    "(5.0, 20.0)": 1,
+    "(6.3, 27.0)": 1,
+    "(8.5, 17.5)": 1,
+    "(7.0, 20.0)": 1,
+    "(10.0, 20.0)": 1,
+    "(10.0, 30.0)": 1,
+    "(12.58, 14.25)": 1,
+    "(12.67, 16.33)": 1,
+    "(12.75, 15.5)": 1,
+    "(13.33, 16.42)": 1,
+    "(14.67, 17.0)": 1,
+    "(15.33, 17.67)": 1,
+    "(16.75, 18.75)": 1,
+    "(19.17, 21.83)": 1,
+    "(21.08, 22.42)": 1,
+    "(25.58, 27.91)": 1
+  },
+  "methods": {
+    "particle_size": 2458,
+    "particle_size+density": 406,
+    "density": 386
+  },
+  "depth_by_lc": {
+    "cropland": {
+      "rows": 1149,
+      "sites": 601,
+      "min_mid": 1.25,
+      "max_mid": 15.0
+    },
+    "forest": {
+      "rows": 1127,
+      "sites": 585,
+      "min_mid": 1.0,
+      "max_mid": 26.745
+    },
+    "grassland": {
+      "rows": 692,
+      "sites": 606,
+      "min_mid": 0.5,
+      "max_mid": 15.0
+    },
+    "shrubland": {
+      "rows": 261,
+      "sites": 232,
+      "min_mid": 2.5,
+      "max_mid": 15.0
+    },
+    "tundra": {
+      "rows": 21,
+      "sites": 20,
+      "min_mid": 2.5,
+      "max_mid": 17.5
+    }
+  },
+  "lower_layer_by_lc": {
+    "cropland": {
+      "rows": 151,
+      "sites": 66
+    },
+    "forest": {
+      "rows": 37,
+      "sites": 30
+    },
+    "grassland": {
+      "rows": 31,
+      "sites": 31
+    },
+    "shrubland": {
+      "rows": 35,
+      "sites": 35
+    },
+    "tundra": {
+      "rows": 8,
+      "sites": 8
+    }
+  },
+  "unique_pH": 702,
+  "unique_NPP": 1713,
+  "unique_npp": 1235,
+  "unique_CS": 1082,
+  "unique_Calyactivity1": 2,
+  "/workspace/topic1_TC/data/interim/grid_baseline.parquet": {
+    "PET": {
+      "finite": 69951,
+      "median": 832.3251115510798
+    },
+    "AI": {
+      "finite": 69951,
+      "median": 1.0663232279435446
+    }
+  },
+  "/workspace/topic1_TC/data/interim/v2/grid_static_v2.parquet": {
+    "age_0_30": {
+      "finite": 57360,
+      "median": 829.5599975585938
+    },
+    "age_30_100": {
+      "finite": 57360,
+      "median": 4058.271484375
+    },
+    "age_90_100": {
+      "finite": 57360,
+      "median": 6629.9501953125
+    },
+    "npp": {
+      "finite": 216000,
+      "median": 0.0
+    }
+  },
+  "BCC_qc": [
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "centre": 2031.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.50942614050025,
+      "mean_area_weighted_pct_change_MAP": 30.669094694337854,
+      "finite_cells": 64542,
+      "MAP_std": 942.8389282226562,
+      "md5_MAP": "bf0bb56a5e7ee0047481c61cf7c3384d",
+      "min_MAP": 0.0,
+      "max_MAP": 10441.8017578125
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "centre": 2036.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.814818721458195,
+      "mean_area_weighted_pct_change_MAP": 30.50151567229895,
+      "finite_cells": 64542,
+      "MAP_std": 949.7785034179688,
+      "md5_MAP": "c7c30b297b4378721a3d255375b33d65",
+      "min_MAP": 0.0,
+      "max_MAP": 10015.58984375
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "centre": 2044.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.28099405099228,
+      "mean_area_weighted_pct_change_MAP": 31.3335414061021,
+      "finite_cells": 64542,
+      "MAP_std": 936.2291259765625,
+      "md5_MAP": "223cc37139e03a2b2afedba17d76d89f",
+      "min_MAP": 0.0,
+      "max_MAP": 10217.7978515625
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "centre": 2058.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.87210935074163,
+      "mean_area_weighted_pct_change_MAP": 31.489042125983726,
+      "finite_cells": 64542,
+      "MAP_std": 941.5343017578125,
+      "md5_MAP": "30a50a23d428d2d57797c5e89012d1c0",
+      "min_MAP": 0.0,
+      "max_MAP": 9843.3447265625
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "centre": 2066.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.47670818122051,
+      "mean_area_weighted_pct_change_MAP": 32.796413801797556,
+      "finite_cells": 64542,
+      "MAP_std": 932.0480346679688,
+      "md5_MAP": "a893c995b7c8c4c828869ff808c25e74",
+      "min_MAP": 0.0,
+      "max_MAP": 9556.8203125
+    }
+  ],
+  "other_qc_MAP_mean_delta_range": {
+    "min": 0.0006859942441206357,
+    "max": 7.85252011846731
+  },
+  "bcc_raw_tifs": [
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp245_2021-2040.tif",
+      "bytes": 35171504,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 10617.2001953125,
+      "band12_mean_unweighted": 709.677020985335,
+      "band12_sha256": "82cf76459219bd69044257f5c18b9196e7a8ef05b6a41a14d51d67500857b4cb",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    },
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp245_2041-2060.tif",
+      "bytes": 35193672,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 11682.400390625,
+      "band12_mean_unweighted": 714.7984647912124,
+      "band12_sha256": "65e4d4bbfbe0d248d156073e68de54889d27699371196f2dc7014d4c76711771",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    },
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp245_2061-2080.tif",
+      "bytes": 35184419,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 11837.2998046875,
+      "band12_mean_unweighted": 711.2928295581972,
+      "band12_sha256": "e94733e86a1087a1497638d5cb4cbf9c253e9892da563f23342fcbd21117d6fb",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    },
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp245_2081-2100.tif",
+      "bytes": 35191969,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 11609.5,
+      "band12_mean_unweighted": 717.8275763003799,
+      "band12_sha256": "38a2461cc0c4811ae78ccd60a66cf96266c25a8cc91ff959e17edf04edcf760c",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    },
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp585_2021-2040.tif",
+      "bytes": 35155482,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 11330.400390625,
+      "band12_mean_unweighted": 709.769165286488,
+      "band12_sha256": "8776978218c6dc8a3dec3e36a0863e45d2c539242a21966ef3d41ac9912d8854",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    },
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp585_2041-2060.tif",
+      "bytes": 35201921,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 12828.7001953125,
+      "band12_mean_unweighted": 712.5111678628215,
+      "band12_sha256": "3e2bc1e9044642d0f4b274afcd7e962240bcfde22ca9dba81aa078e0b8c8626f",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    },
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp585_2061-2080.tif",
+      "bytes": 35244908,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 13433.900390625,
+      "band12_mean_unweighted": 717.1846420869095,
+      "band12_sha256": "02985900ffcbc75fc9402588da4f3c5440b0bea57dd8036df6c1a86f95d84a35",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    },
+    {
+      "path": "/workspace/topic1_TC/data/v2/cmip6/wc2.1_10m_bioc_BCC-CSM2-MR_ssp585_2081-2100.tif",
+      "bytes": 35253440,
+      "bands": 19,
+      "band12_min": 0.0,
+      "band12_max": 14246.5,
+      "band12_mean_unweighted": 721.6555259440488,
+      "band12_sha256": "89b11a766b5c55b2b9f92e1eb823611defb2fa05bd4badb03e0ed1d150ba42e9",
+      "units": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "descriptions": [
+        "bio01",
+        "bio02",
+        "bio03",
+        "bio04",
+        "bio05",
+        "bio06",
+        "bio07",
+        "bio08",
+        "bio09",
+        "bio10",
+        "bio11",
+        "bio12",
+        "bio13",
+        "bio14",
+        "bio15",
+        "bio16",
+        "bio17",
+        "bio18",
+        "bio19"
+      ]
+    }
+  ],
+  "numbers_keys": [
+    "stage",
+    "seed",
+    "n_splits",
+    "cv",
+    "xgb_params",
+    "predictors_numeric",
+    "predictors_categorical",
+    "poc_maoc_log_transform",
+    "smearing_estimator",
+    "georgiou",
+    "hassink",
+    "analysis_n",
+    "georgiou_stats",
+    "cs_sun_vs_soilgrids",
+    "models",
+    "organic_sensitivity_apply_mineral_model",
+    "grid",
+    "elapsed_s",
+    "sunonly_fPOC_cv",
+    "stage2"
+  ],
+  "old_stage2_elapsed": 499.2,
+  "old_stage2_settings": {
+    "NBOOT": 20,
+    "models_excluded": [
+      "BCC-CSM2-MR"
+    ],
+    "mask": {
+      "n_cells": 29101,
+      "area_Mkm2": 72.40093885963756,
+      "n_organic_excluded": 6470,
+      "organic_area_Mkm2": 8.542760041203357,
+      "note": "Mineral vegetated topsoil 0–30 cm: SoilGrids 0–30 cm SOC <=120 g/kg, vegetated fraction >=0.10, water/snow <0.50, lat>=-60. Climate zones (not WWF biomes; no local ecoregion raster) follow paper 1: dryland AI<0.65, tropical_humid MAT>=20 and AI>=0.65, boreal_polar MAT<0, else temperate_humid. Tundra class: MAT<0 and dominant herb/shrub. Method on the grid: particle_size; depth_mid=15 cm. Capacity held fixed (texture and mineralogy fixed), so Δdeficit = −ΔMAOC."
+    },
+    "aoa": null,
+    "baseline_adj": {
+      "POC_Pg": {
+        "mean": 117.53246398843116,
+        "lo": 100.89667177447136,
+        "hi": 131.52438286496272,
+        "n": 20
+      },
+      "MAOC_Pg": {
+        "mean": 229.6036097690278,
+        "lo": 208.01340044382945,
+        "hi": 250.51607631670726,
+        "n": 20
+      },
+      "deficit_Pg": {
+        "mean": 695.2131857978385,
+        "lo": 674.3007192431397,
+        "hi": 716.8033951090978,
+        "n": 20
+      },
+      "fPOC_mean": {
+        "mean": 0.3115665392241386,
+        "lo": 0.30073774404430964,
+        "hi": 0.3251705712790974,
+        "n": 20
+      },
+      "fPOC_sun_mean": {
+        "mean": 0.3101530641987769,
+        "lo": 0.2827646545570222,
+        "hi": 0.3275444981970036,
+        "n": 20
+      },
+      "sat_mean": {
+        "mean": 0.27822152702480263,
+        "lo": 0.24757505811007488,
+        "hi": 0.3062754489578736,
+        "n": 20
+      },
+      "oversat_area_frac": {
+        "mean": 0.003809917058382929,
+        "lo": 0.0002909146748771484,
+        "hi": 0.011501667557366476,
+        "n": 20
+      },
+      "area_Mkm2": {
+        "mean": 72.40093885963756,
+        "lo": 72.40093885963756,
+        "hi": 72.40093885963756,
+        "n": 20
+      },
+      "aoa_POC_Pg": {
+        "mean": 21.249295068073437,
+        "lo": 18.227910963936772,
+        "hi": 24.131461258310743,
+        "n": 20
+      },
+      "aoa_MAOC_Pg": {
+        "mean": 49.746711864062355,
+        "lo": 43.09775208333839,
+        "hi": 56.1366827340344,
+        "n": 20
+      },
+      "aoa_PM_area_frac": {
+        "mean": 0.2613383699709695,
+        "lo": 0.26133836997096943,
+        "hi": 0.26133836997096943,
+        "n": 20
+      }
+    }
+  },
+  "old_cv": {
+    "POC": {
+      "n": 3250,
+      "sites": 1951,
+      "cv": {
+        "cv_n": 3250,
+        "cv_R2": 0.38605903494484806,
+        "cv_RMSE": 10.946735879378487,
+        "cv_MAE": 5.8190309191628575,
+        "cv_bias": -2.137758738863564,
+        "cv_mean_obs": 11.081806186462462,
+        "cv_mean_pred": 8.944047447598898
+      },
+      "train": {
+        "full_n": 3250,
+        "full_R2": 0.875015727705055,
+        "full_RMSE": 4.939113614248886,
+        "full_MAE": 2.5315475670563634,
+        "full_bias": -0.44874614475516583,
+        "full_mean_obs": 11.081806186462462,
+        "full_mean_pred": 10.633060041707296
+      }
+    },
+    "MAOC": {
+      "n": 3250,
+      "sites": 1951,
+      "cv": {
+        "cv_n": 3250,
+        "cv_R2": 0.5216246694002186,
+        "cv_RMSE": 10.13489184996127,
+        "cv_MAE": 6.129935880501275,
+        "cv_bias": -0.8381951030620467,
+        "cv_mean_obs": 16.409554278854152,
+        "cv_mean_pred": 15.571359175792107
+      },
+      "train": {
+        "full_n": 3250,
+        "full_R2": 0.9024480845130272,
+        "full_RMSE": 4.576701961072959,
+        "full_MAE": 2.616194896211657,
+        "full_bias": -0.4584455556080196,
+        "full_mean_obs": 16.409554278854152,
+        "full_mean_pred": 15.951108723246135
+      }
+    },
+    "fPOC": {
+      "n": 9982,
+      "sites": 2719,
+      "cv": {
+        "cv_n": 9982,
+        "cv_R2": 0.2881925400053489,
+        "cv_RMSE": 0.16496382630973194,
+        "cv_MAE": 0.12512326628429188,
+        "cv_bias": 0.0018210178292510863,
+        "cv_mean_obs": 0.30296058987692703,
+        "cv_mean_pred": 0.3047816077061781
+      },
+      "train": {
+        "full_n": 9982,
+        "full_R2": 0.7012641152400929,
+        "full_RMSE": 0.10686885364703486,
+        "full_MAE": 0.07663211722535904,
+        "full_bias": 6.389408601548713e-05,
+        "full_mean_obs": 0.30296058987692703,
+        "full_mean_pred": 0.3030244839629425
+      }
+    },
+    "POC_incl_organic_sensitivity": {
+      "n": 3257,
+      "sites": 1957,
+      "cv": {
+        "cv_n": 3257,
+        "cv_R2": 0.39373474574826506,
+        "cv_RMSE": 11.126602757213186,
+        "cv_MAE": 5.961064904062836,
+        "cv_bias": -1.8846139869414091,
+        "cv_mean_obs": 11.223080032404974,
+        "cv_mean_pred": 9.338466045463564
+      },
+      "train": {
+        "full_n": 3257,
+        "full_R2": 0.877457730452277,
+        "full_RMSE": 5.002351480327847,
+        "full_MAE": 2.5545189807347737,
+        "full_bias": -0.44917520357387336,
+        "full_mean_obs": 11.223080032404974,
+        "full_mean_pred": 10.7739048288311
+      }
+    },
+    "MAOC_incl_organic_sensitivity": {
+      "n": 3257,
+      "sites": 1957,
+      "cv": {
+        "cv_n": 3257,
+        "cv_R2": 0.5258293885908025,
+        "cv_RMSE": 10.126990630503485,
+        "cv_MAE": 6.092529423014224,
+        "cv_bias": -0.8871155416150529,
+        "cv_mean_obs": 16.47224113962726,
+        "cv_mean_pred": 15.585125598012212
+      },
+      "train": {
+        "full_n": 3257,
+        "full_R2": 0.9040417782023599,
+        "full_RMSE": 4.55569024274539,
+        "full_MAE": 2.6118752566840207,
+        "full_bias": -0.4547739389992947,
+        "full_mean_obs": 16.47224113962726,
+        "full_mean_pred": 16.01746720062797
+      }
+    }
+  }
+}

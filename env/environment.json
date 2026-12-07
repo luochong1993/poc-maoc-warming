@@ -1,0 +1,131 @@
+{
+  "created_local": "2026-11-25T21:26:01",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "executable": "/workspace/topic2_POC_MAOC/revision_2026-11-25/env/venv_py313/bin/python",
+  "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+  "venv": "/workspace/topic2_POC_MAOC/revision_2026-11-25/env/venv_py313",
+  "created_with": "uv venv --python 3.13; uv pip install (not gis-venv, not system pip)",
+  "uv_note": "Independent environment under revision_2026-11-25/env/.venv",
+  "packages": {
+    "numpy": {
+      "import_name": "numpy",
+      "ok": true,
+      "version": "2.5.5"
+    },
+    "pandas": {
+      "import_name": "pandas",
+      "ok": true,
+      "version": "3.1.1"
+    },
+    "scipy": {
+      "import_name": "scipy",
+      "ok": true,
+      "version": "1.16.3"
+    },
+    "matplotlib": {
+      "import_name": "matplotlib",
+      "ok": true,
+      "version": "3.11.2"
+    },
+    "rasterio": {
+      "import_name": "rasterio",
+      "ok": true,
+      "version": "1.5.2"
+    },
+    "scikit-learn": {
+      "import_name": "sklearn",
+      "ok": true,
+      "version": "1.9.1"
+    },
+    "xgboost": {
+      "import_name": "xgboost",
+      "ok": true,
+      "version": "3.4.1"
+    },
+    "shap": {
+      "import_name": "shap",
+      "ok": true,
+      "version": "0.54.1"
+    },
+    "statsmodels": {
+      "import_name": "statsmodels",
+      "ok": true,
+      "version": "0.15.0"
+    },
+    "pygam": {
+      "import_name": "pygam",
+      "ok": true,
+      "version": "0.12.0"
+    },
+    "cartopy": {
+      "import_name": "cartopy",
+      "ok": true,
+      "version": "0.26.0"
+    },
+    "pyshp": {
+      "import_name": "shapefile",
+      "ok": true,
+      "version": "3.1.9"
+    },
+    "python-docx": {
+      "import_name": "docx",
+      "ok": true,
+      "version": "1.2.0"
+    },
+    "pyproj": {
+      "import_name": "pyproj",
+      "ok": true,
+      "version": "3.8.0"
+    },
+    "shapely": {
+      "import_name": "shapely",
+      "ok": true,
+      "version": "2.2.0"
+    },
+    "openpyxl": {
+      "import_name": "openpyxl",
+      "ok": true,
+      "version": "3.1.5"
+    },
+    "pyarrow": {
+      "import_name": "pyarrow",
+      "ok": true,
+      "version": "26.0.1"
+    },
+    "pyyaml": {
+      "import_name": "yaml",
+      "ok": true,
+      "version": "6.0.4"
+    },
+    "lxml": {
+      "import_name": "lxml",
+      "ok": true,
+      "version": "6.1.3"
+    },
+    "pillow": {
+      "import_name": "PIL",
+      "ok": true,
+      "version": "13.0.0"
+    },
+    "pyreadr": {
+      "import_name": "pyreadr",
+      "ok": true,
+      "version": "0.5.9"
+    }
+  },
+  "required_all_ok": true,
+  "failures": [],
+  "lockfile": "/workspace/topic2_POC_MAOC/revision_2026-11-25/env/requirements.lock.txt",
+  "lock_sha256": "8524de624f2e3e585f684dad530602d0908f2c9494e9e4ec4f61fc5892f33e37",
+  "install_log": "/workspace/topic2_POC_MAOC/revision_2026-11-25/env/install_log.txt",
+  "notes": [
+    "Did not upgrade /workspace/gis-venv or the broken shared pip.",
+    "cartopy 0.26.0 imported from a wheel; no system GEOS/PROJ packages were installed.",
+    "pygam and statsmodels both installed.",
+    "pyreadr added to extract official ISRaD Rpkg Hua_2021.rda."
+  ],
+  "previous_executable_lost_in_box_replacement": "/workspace/topic2_POC_MAOC/revision_2026-11-25/env/.venv/bin/python",
+  "rebuilt_local": "2026-11-25T23:35 (UTC+8)",
+  "rebuild_note": "uv venv --python 3.13 env/venv_py313; uv pip install -r env/requirements.lock.txt; uv pip freeze identical to lock (48 lines)"
+}

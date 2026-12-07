@@ -1,0 +1,12 @@
+step,n_remaining,n_excluded_this_step,n_sites_remaining,n_publications_remaining
+raw_xlsx_rows,3284,0,1969,470
+env_poc_soc_pub_row_aligned,3284,0,1969,470
+one_to_one_assigned_keys_method_primary_rel,2836,448,1793,447
+identity_unique_or_same_value_multi,2836,0,1793,447
+method_agree,2836,0,1793,447
+massbalance_relerr_le_1e-3,2836,0,1793,447
+finite_SOC_POC_MAOC_Crecovery,2836,0,1793,447
+SOC_gt_0_POC_ge_0_MAOC_gt_0,2836,0,1793,447
+hq_identity,2836,0,1793,447
+mineral_SOC_le_120_g_kg,2829,7,1787,447
+depth_interval_contained_in_0_30_cm,2829,0,1787,447

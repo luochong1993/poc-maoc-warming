@@ -1,0 +1,198 @@
+{
+  "title": "Stage-3 smoke test (timing and pipeline only)",
+  "generated_local": "2026-11-25T21:44:09",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "SMOKE_NOT_A_RESULT": true,
+  "caps": {
+    "n_folds": 2,
+    "n_boot": 2,
+    "n_gcm": 1,
+    "n_gwl": 1,
+    "gcm": "CanESM5",
+    "ssp": "ssp585",
+    "gwl": 2.0,
+    "xgb_smoke": {
+      "n_estimators": 80,
+      "max_depth": 3,
+      "learning_rate": 0.08,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 10,
+      "reg_lambda": 2.0,
+      "reg_alpha": 0.5,
+      "tree_method": "hist",
+      "n_jobs": 4,
+      "random_state": 20261125,
+      "verbosity": 0
+    }
+  },
+  "sample": {
+    "table": "/workspace/topic2_POC_MAOC/revision_2026-11-25/covariates/training_table_main_exact1e6_complete.csv",
+    "n_rows": 3012,
+    "n_sites": 1786,
+    "n_publications": 432,
+    "n_grid_predictable": 65055
+  },
+  "cv_oof": {
+    "POC_g_kg": {
+      "oof": {
+        "n": 3012,
+        "R2": 0.33935093460364474,
+        "RMSE": 11.5037130578566,
+        "MAE": 6.669526999854132
+      },
+      "folds": [
+        {
+          "n": 1506,
+          "R2": 0.38317928720332584,
+          "RMSE": 10.269157591959766,
+          "MAE": 6.212129745464402,
+          "fold": 0,
+          "n_train": 1506
+        },
+        {
+          "n": 1506,
+          "R2": 0.3065006660371429,
+          "RMSE": 12.618051774600387,
+          "MAE": 7.126924254243862,
+          "fold": 1,
+          "n_train": 1506
+        }
+      ]
+    },
+    "MAOC_g_kg": {
+      "oof": {
+        "n": 3012,
+        "R2": 0.45610864489632075,
+        "RMSE": 10.700271844561879,
+        "MAE": 7.029689020027927
+      },
+      "folds": [
+        {
+          "n": 1506,
+          "R2": 0.45895473091950567,
+          "RMSE": 11.053344819659715,
+          "MAE": 7.197844511864766,
+          "fold": 0,
+          "n_train": 1506
+        },
+        {
+          "n": 1506,
+          "R2": 0.4524917282203663,
+          "RMSE": 10.335144091532982,
+          "MAE": 6.861533528191087,
+          "fold": 1,
+          "n_train": 1506
+        }
+      ]
+    }
+  },
+  "delta0_test": {
+    "POC_g_kg": {
+      "max_abs_delta_kg_m2": 0.0,
+      "n_nonzero_gt_0": 0,
+      "n_nonzero_gt_1e-12": 0,
+      "n_cells": 65055,
+      "pass": true
+    },
+    "MAOC_g_kg": {
+      "max_abs_delta_kg_m2": 0.0,
+      "n_nonzero_gt_0": 0,
+      "n_nonzero_gt_1e-12": 0,
+      "n_cells": 65055,
+      "pass": true
+    }
+  },
+  "delta0_all_pass": true,
+  "timings": [
+    {
+      "step": "load_tables",
+      "wall_s": 0.103,
+      "rss_mb": 386.6,
+      "n_train": 3012,
+      "n_sites": 1786,
+      "n_grid_predictable": 65055
+    },
+    {
+      "step": "cv_2fold_both_pools",
+      "wall_s": 0.255,
+      "rss_mb": 396.8,
+      "cv_oof_POC_RMSE": 11.5037130578566,
+      "cv_oof_MAOC_RMSE": 10.700271844561879
+    },
+    {
+      "step": "paired_bootstrap_2_both_pools",
+      "wall_s": 11.698,
+      "rss_mb": 878.1,
+      "boots": [
+        {
+          "boot": 0,
+          "n_rows": 3092,
+          "n_unique_sites_in_draw": 1141
+        },
+        {
+          "boot": 1,
+          "n_rows": 2920,
+          "n_unique_sites_in_draw": 1145
+        }
+      ]
+    },
+    {
+      "step": "full_fit_both_pools",
+      "wall_s": 0.104,
+      "rss_mb": 878.1
+    },
+    {
+      "step": "delta0_baseline_cloned_as_future",
+      "wall_s": 0.362,
+      "rss_mb": 984.6,
+      "delta0": {
+        "POC_g_kg": {
+          "max_abs_delta_kg_m2": 0.0,
+          "n_nonzero_gt_0": 0,
+          "n_nonzero_gt_1e-12": 0,
+          "n_cells": 65055,
+          "pass": true
+        },
+        "MAOC_g_kg": {
+          "max_abs_delta_kg_m2": 0.0,
+          "n_nonzero_gt_0": 0,
+          "n_nonzero_gt_1e-12": 0,
+          "n_cells": 65055,
+          "pass": true
+        }
+      }
+    },
+    {
+      "step": "one_gcm_interval_predict_full_plus_2boots",
+      "wall_s": 0.412,
+      "rss_mb": 1040.0,
+      "gcm": "CanESM5",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "n_finite_layer_predictions": 1170990,
+      "note": "Timing only. No inventory, no global delta, no realised fraction."
+    },
+    {
+      "step": "write_smoke_outputs",
+      "wall_s": 0.085,
+      "rss_mb": 1040.7
+    }
+  ],
+  "resource": {
+    "peak_tracemalloc_mb": 281.99,
+    "ru_maxrss_mb": 1040.7,
+    "smoke_dir_bytes": 461824,
+    "total_wall_s": 13.446
+  },
+  "outputs_only_under": "/workspace/topic2_POC_MAOC/revision_2026-11-25/pipeline/smoke",
+  "did_not_write": [
+    "legacy figures/",
+    "numbers.json",
+    "manuscript/",
+    "models/",
+    "proj/"
+  ],
+  "interval_operator": "Three-layer interval-mean predictions (0-5, 5-15, 15-30) integrated with layer BD and cfvo; 0-30 bulk is not treated as a 22.5 cm point.",
+  "not_reported": "No global Pg loss, no realised-fraction year, no 14C tau."
+}

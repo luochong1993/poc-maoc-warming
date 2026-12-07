@@ -1,0 +1,52 @@
+# virtualenvs and caches
+.venv/
+venv*/
+env/venv*/
+env/uv_cache/
+env/doc_venv/
+env/qc_cmip6_venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# large raw / projection / ensemble outputs (not shipped)
+sources/
+ensembles/
+ensembles_v3/
+proj_revision/
+proj_revision_v3/
+logs/
+figures_v2/
+figures_v3/
+drive_upload_*/
+manuscript_v2/
+manuscript_v3/output_docs/
+
+# binaries and archives
+*.docx
+*.doc
+*.pdf
+*.tif
+*.tiff
+*.nc
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.zip
+*.tar
+*.gz
+*.png
+*.jpg
+*.jpeg
+
+# credentials
+**/hosts.yml
+**/*token*
+**/*credential*
+id_rsa*
+*.pem

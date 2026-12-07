@@ -1,0 +1,97 @@
+{
+  "generated_local": "2026-11-25T21:51:54",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "definition_main": {
+    "predictable_same_source_features": true,
+    "SOC_0_30_gkg_le": 120.0,
+    "organic_5km_pixel_fraction_0_30_lt": 0.5,
+    "lat_ge": -60,
+    "lc_units": "percent 0-100 (grid_static_v2)",
+    "lc_water_lt_percent": 50,
+    "lc_snow_lt_percent": 50,
+    "veg_frac_ge_percent": 10,
+    "veg_frac": "lc_tree+lc_shrub+lc_herb+lc_crop (EarthEnv-style fractions in grid_static_v2)",
+    "SOC_units": "SoilGrids soc mean 5 km, raw/10 = g/kg; 0-30 cm is 5/10/15 cm thickness-weighted",
+    "why_organic_fraction": "0.5\u00b0 averaging of SOC often pulls peat/mineral mixtures below 120 g/kg (the smoke-test 65055-cell 'predictable' set is not a mineral domain). organic_pixel_frac_0_30 is the thickness-weighted 0.5\u00b0 mean of the 5 km binary (SOC>120 g/kg).",
+    "land_use_policy": "Land-use budgets use fixed baseline lc fractions times cell area, not a dominant-class label times the full cell. Herb+shrub at baseline MAT<0 are treated as tundra for weighting; this classification is frozen under warming.",
+    "not_the_smoke_predictable_set": true
+  },
+  "counts": {
+    "n_predictable_0p5": 65055,
+    "area_predictable_0p5_km2": 145807830.15925863,
+    "n_finite_soc": 65055,
+    "n_soc_0_30_gt_120": 6087,
+    "area_soc_0_30_gt_120_km2": 8324470.122847864,
+    "n_organic_frac_ge_0_50": 2254,
+    "area_organic_frac_ge_0_50_km2": 3447004.28338822,
+    "n_mineral_mean_only": 58968,
+    "area_mineral_mean_only_km2": 137483360.0364108,
+    "n_mineral_main": 58945,
+    "area_mineral_main_km2": 137452335.9892276,
+    "n_domain_main": 47808,
+    "area_domain_main_km2": 110000634.18945299,
+    "area_domain_main_Mkm2": 110.000634189453,
+    "veg_fraction_weighted_area_domain_km2": 93073370.18157104,
+    "n_organic_or_peatish_excluded_from_mineral": 6110,
+    "area_organic_or_peatish_km2": 8355494.1700310595,
+    "domain_legacy_like_veg0p10pct_water0p5pct": {
+      "n": 29090,
+      "area_km2": 72387043.19702905,
+      "area_Mkm2": 72.38704319702906,
+      "veg_weighted_area_km2": 60969593.785321966
+    },
+    "domain_strict_water_veg10_water0p5": {
+      "n": 27836,
+      "area_km2": 69009687.33887808,
+      "area_Mkm2": 69.00968733887808,
+      "veg_weighted_area_km2": 60847662.10048282
+    },
+    "domain_main_veg10_water50": {
+      "n": 47808,
+      "area_km2": 110000634.18945299,
+      "area_Mkm2": 110.000634189453,
+      "veg_weighted_area_km2": 93073370.18157105
+    }
+  },
+  "soc_0_30_gkg_on_predictable": {
+    "min": 0.564954400062561,
+    "p50": 28.85890007019043,
+    "p95": 142.45619201660156,
+    "max": 403.37408447265625
+  },
+  "organic_frac_on_predictable": {
+    "min": 0.0,
+    "p50": 0.0,
+    "p95": 0.46472519636154175,
+    "max": 1.0
+  },
+  "legacy_comparison": {
+    "n_legacy": 29101,
+    "n_ours": 47808,
+    "n_intersection": 27836,
+    "n_legacy_only": 1265,
+    "n_ours_only": 19972,
+    "legacy_area_km2": 72400938.85963756
+  },
+  "by_lat_zone_domain": {
+    "tropical": {
+      "n": 14095,
+      "area_km2": 42511514.792059794,
+      "veg_area_km2": 38760991.38806619
+    },
+    "temperate": {
+      "n": 17787,
+      "area_km2": 43439497.35441864,
+      "veg_area_km2": 35084734.69473091
+    },
+    "boreal_polar": {
+      "n": 15926,
+      "area_km2": 24049622.04297455,
+      "veg_area_km2": 19227644.09877394
+    }
+  },
+  "paths": {
+    "domain_grid": "/workspace/topic2_POC_MAOC/revision_2026-11-25/covariates/domain_mask_0p5.parquet"
+  },
+  "elapsed_s": 3.027981
+}

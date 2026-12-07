@@ -1,0 +1,1352 @@
+[
+  {
+    "path": "01_build_tables.py",
+    "bytes": 14897,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:41.730985+08:00",
+    "sha256": "1f4d26b7fb0c64865809a8c3ee8a0810ddbd2d46b49b6c1199449ca4d698e17e"
+  },
+  {
+    "path": "02_fit_models.py",
+    "bytes": 11999,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:30.989973+08:00",
+    "sha256": "cd98b8c5a37aa069cbb095b2dbb8803dc802447b6a47412a59f7f2a116d9f9c2"
+  },
+  {
+    "path": "03_project_gwl.py",
+    "bytes": 37788,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:25.653226+08:00",
+    "sha256": "2925a32e8ff2e333bd3d23069483d95b7188262bd37b17a500acfaa4124f10ea"
+  },
+  {
+    "path": "03b_aoa_repair_and_extras.py",
+    "bytes": 13683,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:41.302955+08:00",
+    "sha256": "3e5575745d8f692d76f4962ed4d9f8776b3f80acb4591810e4b55f9fca10e0d7"
+  },
+  {
+    "path": "04_figures.py",
+    "bytes": 33622,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:22.226794+08:00",
+    "sha256": "43e68123fb1953a077bf95f5ec8db9ca45ab871562cd5ea65b4b7b8c115705cf"
+  },
+  {
+    "path": "04_figures_v1_backup.py",
+    "bytes": 41588,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:28.607959+08:00",
+    "sha256": "510b286947220968511ea52ee9ba61981413e733683fe5b8f89a150525639b56"
+  },
+  {
+    "path": "05_si_extras.py",
+    "bytes": 12612,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:17.241756+08:00",
+    "sha256": "3114857cc45b77072a75097098ecbd8e97c5216d84fd3a000d6b9d03fc7d228e"
+  },
+  {
+    "path": "06_si_figures.py",
+    "bytes": 34242,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:09.750801+08:00",
+    "sha256": "18ab281d08eab10a0ec07faa2cff9955de625ea892acbf16c9dcf57470f9c0b5"
+  },
+  {
+    "path": "06_si_figures_v1_backup.py",
+    "bytes": 14161,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:33.250372+08:00",
+    "sha256": "5a8eae6e4f356623d9f4e4776d3561095b1217ff1022ca1b2a727a265daab093"
+  },
+  {
+    "path": "07_figure_extras.py",
+    "bytes": 16051,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:22.570618+08:00",
+    "sha256": "4469903df85de1ee70b36aa5a7f1669fe36f6db47f925b199b14b117e8a6bb5c"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/04_figures.py",
+    "bytes": 29891,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:57.225323+08:00",
+    "sha256": "ed7cc59e7148a12ae3f5a81e2e8f40eb9daa4e2982ca963783d936cfdf65acb9"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/06_si_figures.py",
+    "bytes": 17961,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:42.719051+08:00",
+    "sha256": "214fb2366130322296dba7b17429a9e5cc1d3d23b4deaccea293d10700e4b99c"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/abstract.md",
+    "bytes": 929,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.624772+08:00",
+    "sha256": "b267bb7f1dae8c43ae2c0cd47cf4a9eafb05aa43dcf2ed9d21c26112ac9d55be"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/discussion.md",
+    "bytes": 8972,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:24.541046+08:00",
+    "sha256": "26a825c84a35ac1dad0e5d3f020b086291d0264252dfc4ac40a2058c18b2565c"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/intro.md",
+    "bytes": 5418,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:07.158659+08:00",
+    "sha256": "168713286ba9ced88ec784b6ec87f62e2a2cc259df9b60a9ee135aa8bb1ee5ad"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/legends.md",
+    "bytes": 6663,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:50.514683+08:00",
+    "sha256": "8f03c458d7515127e68c817c9799c91972ca349fe9aedb85166b9fe6c816df5a"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/methods.md",
+    "bytes": 11498,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:07.512001+08:00",
+    "sha256": "b96c3db591526dbf5204e043c0865a3408208b515ceff765552e16beeee784ec"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/results.md",
+    "bytes": 9550,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:45.375398+08:00",
+    "sha256": "7a1e2390eae07c183d5dc6744a67fbf0519ace939d4135ddb98366ac52074f61"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/si_legends.md",
+    "bytes": 4679,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:27.444412+08:00",
+    "sha256": "5410167d3f87731a2c0621523b38e9592137bfd9d0194531226e4ec8dec7304c"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/si_notes.md",
+    "bytes": 6659,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:18.632849+08:00",
+    "sha256": "33b3b49b67d1a065c73646718cbb3aa86f9373c5a4c9c1205e1329ab350a6f02"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/si_tables.md",
+    "bytes": 6482,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:45.711332+08:00",
+    "sha256": "775c4a57c7d8091b3bd799304f768155de079bb314913e0a7eb5513aeaaba34f"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/manuscript_parts/title.md",
+    "bytes": 94,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:16.054584+08:00",
+    "sha256": "36306c2abdfd02ff7095b6e9543fbc15c0efa057c683600f00170d79e3cb23ec"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_fig01_data_baseline.png",
+    "bytes": 464195,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:50.822866+08:00",
+    "sha256": "8f9cecf652109e5a5a3cb90ea85ca5c6bfdfce800634a17f0d256b222e131567"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_fig02_controls_saturation.png",
+    "bytes": 328987,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:51.247101+08:00",
+    "sha256": "90d43327a3c161a2f1bf71f3ebe6c4b1fd7bfc75a9c80a61bf8f682f3af6d21b"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_fig03_delta_poc_maoc.png",
+    "bytes": 466018,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:46.983291+08:00",
+    "sha256": "8440aaa8445ec561ec465f67b10352d49e560af308530d09cf1806d7fded39f6"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_fig04_deficit.png",
+    "bytes": 462348,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:50.774838+08:00",
+    "sha256": "8f8697ba44fd7f9041816d368e9fa22831074e460c9383af997233445a38060f"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_fig05_fpoc_threshold.png",
+    "bytes": 315999,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:35.509709+08:00",
+    "sha256": "65d887d6fa3e22d0d98eed2db4ad01d6e6f3f1a92c27151e2dab0a3001d85624"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_figS1_cv_shap.png",
+    "bytes": 237193,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:01.518116+08:00",
+    "sha256": "0788dc9ca96ad146b8fa22198cbc58d800f7c30c2aba116c1a6433ab1ed02a43"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_figS2_gcm_spread.png",
+    "bytes": 64339,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:35.489714+08:00",
+    "sha256": "65cba09341540527ba6dc8e4823bf5d70558d4e9325cbb3706d8de50067147f0"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_figS3_ssp245.png",
+    "bytes": 35897,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:00.910031+08:00",
+    "sha256": "055c1e73c248e8985a0555635463affb0ec7341259cfd709201f02efae8f557b"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_figS4_cs_aoa.png",
+    "bytes": 60303,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:57.349377+08:00",
+    "sha256": "a05283906102d9e9a334f5ac060feb460d0f9ac8e42f9ed7c46c78bd64759afa"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_figS5_organic.png",
+    "bytes": 42679,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.224827+08:00",
+    "sha256": "aa55e51d19194b2abcc07f04768cd8d2c2c8d51cf42d75888365869f768b7931"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_figS6_realised.png",
+    "bytes": 97261,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:02.462238+08:00",
+    "sha256": "0a6f9fc90186c03f529f46e46c54affd8b267acfa924a21e215737dffc88bc4f"
+  },
+  {
+    "path": "_backup_figures_2026-11-16/previews/preview_figS7_all_gwl_maps.png",
+    "bytes": 638762,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:02.328677+08:00",
+    "sha256": "b43fcf4840742ae41bc2b5f912612c4b30046ff3eb1ae2cca96324aa8c64ba27"
+  },
+  {
+    "path": "data/build_stats.json",
+    "bytes": 5773,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:22.948774+08:00",
+    "sha256": "236c95fcf234043dfc5903dc1d544c188992debd4d89d518e53737c7c5cb730b"
+  },
+  {
+    "path": "data/fpoc_analysis.csv",
+    "bytes": 4887065,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:12.903340+08:00",
+    "sha256": "e5ad59f8ca219d4bc4342a517bff7d1b299f7d35df85d917824f69f8a849d3e8"
+  },
+  {
+    "path": "data/grid_silt_cs_0p5.parquet",
+    "bytes": 6070478,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:24.793088+08:00",
+    "sha256": "fdd3d19bf57e68ce79be0969615657c144c833305467b6a06b2c2423cede03e0"
+  },
+  {
+    "path": "data/liu_with_covariates.csv",
+    "bytes": 7214368,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:52.142184+08:00",
+    "sha256": "96901ad68a116016a3754f3bb103f63741cd37c8c7f726e2ed5f011bd74591d9"
+  },
+  {
+    "path": "data/sun_mineral_analysis.csv",
+    "bytes": 3746404,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:50.014385+08:00",
+    "sha256": "8e286beacd04fac2e9bdda9a8d1b9cde7d89fdd6849622c8dda5f5152a039c99"
+  },
+  {
+    "path": "data/sun_organic_sensitivity.csv",
+    "bytes": 9022,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:17.557545+08:00",
+    "sha256": "31a7abe3bc36454a5da0b36625d59501b6e074a2bb134e5ec834d0cea1ceeea7"
+  },
+  {
+    "path": "data/sun_with_covariates.csv",
+    "bytes": 3756714,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:24.065881+08:00",
+    "sha256": "472eeca374b4361f1c1e235ef49e79db20e3849e437e2e8c2b3ec13eccc1e4bc"
+  },
+  {
+    "path": "figures/fig01_data_baseline.pdf",
+    "bytes": 247846,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:13.803233+08:00",
+    "sha256": "d35eb33279338a1f16502b4169f92cb28a8820560bc15eb89ceecd574f209604"
+  },
+  {
+    "path": "figures/fig01_data_baseline.png",
+    "bytes": 1673771,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:57.917294+08:00",
+    "sha256": "a28a08051923bc4ec394c6ccfc4dc0696eb995a7f3a2ddd0e36175d29cf1ecc2"
+  },
+  {
+    "path": "figures/fig01_data_baseline.svg",
+    "bytes": 604681,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:31.073983+08:00",
+    "sha256": "cdd155acc16a2bda577c55bd24d36e841187eb0eea555e27d7c1b7b4133f9e5a"
+  },
+  {
+    "path": "figures/fig02_controls_saturation.pdf",
+    "bytes": 180447,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:01.338092+08:00",
+    "sha256": "06ec3605897fad936850a37e4c9049db357627d54fe60461fefb78f7f81e2558"
+  },
+  {
+    "path": "figures/fig02_controls_saturation.png",
+    "bytes": 1689339,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.420800+08:00",
+    "sha256": "aacce832b453860c57d37b890725597897fa1ca679de87ecd0835f8172b6d964"
+  },
+  {
+    "path": "figures/fig02_controls_saturation.svg",
+    "bytes": 425348,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:09.842805+08:00",
+    "sha256": "18e4a25686e57f602c53e4e81b10fd87a05e0cb6b28d4a38c6c462c0bdefc99e"
+  },
+  {
+    "path": "figures/fig03_delta_poc_maoc.pdf",
+    "bytes": 256588,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:25.277166+08:00",
+    "sha256": "feee778fcb895740fdd659df9503b14e8ad69225a4a708354e74f275b1465f50"
+  },
+  {
+    "path": "figures/fig03_delta_poc_maoc.png",
+    "bytes": 1955932,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:07.172044+08:00",
+    "sha256": "b8e32d58ef5ea77694da429f7f2578ced4c820c16129a237c58fcaaf935598be"
+  },
+  {
+    "path": "figures/fig03_delta_poc_maoc.svg",
+    "bytes": 631001,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:59.213748+08:00",
+    "sha256": "02eaf42bfb90a1b0c388429f5a9db0c008264cedccee873d762ca47b1a872794"
+  },
+  {
+    "path": "figures/fig04_deficit.pdf",
+    "bytes": 43952,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:16.726110+08:00",
+    "sha256": "3004f3a089129672c14909454ab1a11529739705d61bb8022ca623ba015c44ee"
+  },
+  {
+    "path": "figures/fig04_deficit.png",
+    "bytes": 313735,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:51.758247+08:00",
+    "sha256": "8b1b533c2bdb8f4dfb022d3273d029ae80fd11de54f81ea15d12a99f7d4ec785"
+  },
+  {
+    "path": "figures/fig04_deficit.svg",
+    "bytes": 58128,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:23.006395+08:00",
+    "sha256": "497aba8ea94a9cd73beca9271f4f77bf4ca73c7cc97348f2312fe7a96b2406fd"
+  },
+  {
+    "path": "figures/fig05_fpoc_threshold.pdf",
+    "bytes": 149971,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:24.200990+08:00",
+    "sha256": "fc87a0c77734c6d4bc6a1c7de66e69d6f417ddeee5483bfddb996144ed15792d"
+  },
+  {
+    "path": "figures/fig05_fpoc_threshold.png",
+    "bytes": 1145151,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:38.872826+08:00",
+    "sha256": "679d3215d7539df2e66e6e1bbd7aae5182c098c889bb2e62f085f8b688321990"
+  },
+  {
+    "path": "figures/fig05_fpoc_threshold.svg",
+    "bytes": 335756,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:21.547154+08:00",
+    "sha256": "417de9c4ae3dc17da9e3a6f2c7785b3f30ad9dd2d4250050c0a05ae7f706f87d"
+  },
+  {
+    "path": "figures/oof_MAOC_Sun_mineral.png",
+    "bytes": 125974,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:47.463313+08:00",
+    "sha256": "861f3378c5aa1e3f45684f549b629c87538d7b8625c7bfda777006a8341b7d6c"
+  },
+  {
+    "path": "figures/oof_MAOC_incl_organic.png",
+    "bytes": 126149,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:50.718421+08:00",
+    "sha256": "88c18a39e8e7d07992adbbdd8bbe312b87f660f85d9c6bd3054e03383beb4eb2"
+  },
+  {
+    "path": "figures/oof_POC_Sun_mineral.png",
+    "bytes": 107765,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:07.060058+08:00",
+    "sha256": "be1c4abb6ba47994fde5c6e68cc1f7ba2e8b948d843b364b8ba114b9074770a5"
+  },
+  {
+    "path": "figures/oof_POC_incl_organic.png",
+    "bytes": 110498,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:01.658135+08:00",
+    "sha256": "08080d53927d8d94d60ff15a0c1c98c3a98923527b887606ae9434ad88ff3f73"
+  },
+  {
+    "path": "figures/oof_fPOC_merged.png",
+    "bytes": 234231,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:30.265882+08:00",
+    "sha256": "a5a53a8442dd33f82742c1d5927e8678b1e7abe33c7f225b4cb5e0d4c310bd62"
+  },
+  {
+    "path": "figures/preview_fig01_data_baseline.png",
+    "bytes": 447832,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:23.304836+08:00",
+    "sha256": "245fc54f3aa5201545d313ccb85b24ba631810a4a42fe6937eff54cd965e0884"
+  },
+  {
+    "path": "figures/preview_fig02_controls_saturation.png",
+    "bytes": 435716,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:34.505996+08:00",
+    "sha256": "5d9d2b5f5f99fd5f3af16cf3cb7af25988c29066a6fae6fac0e060941d086a76"
+  },
+  {
+    "path": "figures/preview_fig03_delta_poc_maoc.png",
+    "bytes": 518848,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:57.853303+08:00",
+    "sha256": "a241cd49a6f3ef6f477b04ffdaf4e099bffed79788f753fcb623d5445b4d0abc"
+  },
+  {
+    "path": "figures/preview_fig04_deficit.png",
+    "bytes": 83398,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:11.957912+08:00",
+    "sha256": "2d5390bacd8a824df5020769b8fc402702997d92468988c729513d63f0cfe409"
+  },
+  {
+    "path": "figures/preview_fig05_fpoc_threshold.png",
+    "bytes": 338960,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:23.352844+08:00",
+    "sha256": "246734e5378a3b139718a92d5f40277a3b19188a84adc62c787c368c5e21ff05"
+  },
+  {
+    "path": "figures/shap_MAOC_Sun_mineral.pdf",
+    "bytes": 16291,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:17.833361+08:00",
+    "sha256": "322edf382ca6f8d17792eff71fa22d88e0801a0e60d5200c9b188b138554a8c9"
+  },
+  {
+    "path": "figures/shap_MAOC_Sun_mineral.png",
+    "bytes": 76804,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:37.902690+08:00",
+    "sha256": "e2527b9cd759bb18df274e12bc274a7958cc1d9fe0431069c8d410160d7f25c6"
+  },
+  {
+    "path": "figures/shap_MAOC_incl_organic.pdf",
+    "bytes": 16305,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:31.810071+08:00",
+    "sha256": "a841f6c61da2335dfd9e641531bf5539ad20088d3cf05c8428a9c0ab97dfb766"
+  },
+  {
+    "path": "figures/shap_MAOC_incl_organic.png",
+    "bytes": 77232,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:40.562902+08:00",
+    "sha256": "3bbb7abe16ae3434554f0e376b7e561b09bde077b944a198e3b679183d94fe00"
+  },
+  {
+    "path": "figures/shap_POC_Sun_mineral.pdf",
+    "bytes": 16313,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:23.790014+08:00",
+    "sha256": "4b01e97e2e93498e033217ebc3516ecfac2a36ab81f46dd04cccf691712cf6e6"
+  },
+  {
+    "path": "figures/shap_POC_Sun_mineral.png",
+    "bytes": 77056,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:51.667320+08:00",
+    "sha256": "920fd7ae4b35cc2d872450390236bcb33c010f878852bb516df080f63e93fd56"
+  },
+  {
+    "path": "figures/shap_POC_incl_organic.pdf",
+    "bytes": 16453,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:55.489655+08:00",
+    "sha256": "996f46a907130cf38447e6fb3af28744a3e6502e01ae3db8b1685a0803e96242"
+  },
+  {
+    "path": "figures/shap_POC_incl_organic.png",
+    "bytes": 76572,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:46.291220+08:00",
+    "sha256": "7bd0e58a19632b16200095ae4a928946675f6da336d92cd768fb8df7e3b97245"
+  },
+  {
+    "path": "figures/shap_fPOC_merged.pdf",
+    "bytes": 18261,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:57.169310+08:00",
+    "sha256": "ed6c0521154f0d7cb9360853df7507655a43177424bff41021fec1cc32dd5b09"
+  },
+  {
+    "path": "figures/shap_fPOC_merged.png",
+    "bytes": 75876,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:11.555502+08:00",
+    "sha256": "e30696ded1cc5dcd64bf6eb1f236f5ee1e8f028e446dc1494876cd912ca179f4"
+  },
+  {
+    "path": "figures/si/figS1_cv_shap.pdf",
+    "bytes": 179718,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:11.746110+08:00",
+    "sha256": "2c3e4572cfd1f4efd5e6fd643cbd811dbc630c98cd9dac365bea0964f1466d71"
+  },
+  {
+    "path": "figures/si/figS1_cv_shap.png",
+    "bytes": 3415792,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:12.589353+08:00",
+    "sha256": "2ef082b9f96f6903c13982ee65001bf03b68abf257ec9a02f321c49dcbfd4375"
+  },
+  {
+    "path": "figures/si/figS1_cv_shap.svg",
+    "bytes": 268499,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:53.079982+08:00",
+    "sha256": "c457773edc0fce13445f795b819b7a13ded7664b615d57bf624eb7871b62dbf6"
+  },
+  {
+    "path": "figures/si/figS2_gcm_spread.pdf",
+    "bytes": 44853,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:14.231182+08:00",
+    "sha256": "d53d474fc5d1e6c21c9b1125e2f1691757357f64281bd70636c7ff5e5b9ef581"
+  },
+  {
+    "path": "figures/si/figS2_gcm_spread.png",
+    "bytes": 619483,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:47.475313+08:00",
+    "sha256": "86321b2971d1532d1293225ec7d7b8c0341bbda27597ba5cd3977843258b1b91"
+  },
+  {
+    "path": "figures/si/figS2_gcm_spread.svg",
+    "bytes": 66516,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:38.868827+08:00",
+    "sha256": "679c8f287ff05d9ec89dffdfec36c2e329ce6727e801c27b9235b4374f16edf7"
+  },
+  {
+    "path": "figures/si/figS3_ssp245.pdf",
+    "bytes": 41377,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:08.867831+08:00",
+    "sha256": "c280f1e2ad4374559448ddd21cda80095397e36ad1890d9423c3b7a5179bd561"
+  },
+  {
+    "path": "figures/si/figS3_ssp245.png",
+    "bytes": 198144,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:41.110942+08:00",
+    "sha256": "3de85c652ea248df59366c316f7126bd8248ebc4f6f5b1404cee1946f40a9cc9"
+  },
+  {
+    "path": "figures/si/figS3_ssp245.svg",
+    "bytes": 39761,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.216828+08:00",
+    "sha256": "b163f6081a9f70302695a1305a3f1dba12678c0439a874bd4be2833017fed5b8"
+  },
+  {
+    "path": "figures/si/figS4_cs_aoa.pdf",
+    "bytes": 38468,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:02.420664+08:00",
+    "sha256": "ad27469744b1f2381ada34e114983c03f8ed6a3ff30d40e4acb9b1b38861368d"
+  },
+  {
+    "path": "figures/si/figS4_cs_aoa.png",
+    "bytes": 222081,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:57.185314+08:00",
+    "sha256": "ed72627e0c3affc102393eeb4a3da4fb7810b5750d4c62a1a3cfaa5a0a157e88"
+  },
+  {
+    "path": "figures/si/figS4_cs_aoa.svg",
+    "bytes": 21327,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:00.828882+08:00",
+    "sha256": "b08b9f7843a9e640cf07ec1e7af1b2dc6021f9855caa0abcb0aa557c88308cfe"
+  },
+  {
+    "path": "figures/si/figS4_cs_sensitivity.pdf",
+    "bytes": 58108,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:35.938512+08:00",
+    "sha256": "d7b4fc5306207d5ba537e3e3373bafd1209d738d7bf75c0b4f8859ac435c3f36"
+  },
+  {
+    "path": "figures/si/figS4_cs_sensitivity.png",
+    "bytes": 737163,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:52.110189+08:00",
+    "sha256": "8bdc033e26d185b880e5a8a8d15c1a97c8c8c5e59aa5bc41600ec2267047c3fe"
+  },
+  {
+    "path": "figures/si/figS4_cs_sensitivity.svg",
+    "bytes": 62116,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:08.391891+08:00",
+    "sha256": "c15d092e36b4c04c061328b71fa135e7f18ee893301c048d50ccf704bb037871"
+  },
+  {
+    "path": "figures/si/figS5_aoa.pdf",
+    "bytes": 219925,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:46.163250+08:00",
+    "sha256": "7ff7fad0cfabaaca561bfc19c1b7ed1292ca069b5d989024aff421d2fbedc716"
+  },
+  {
+    "path": "figures/si/figS5_aoa.png",
+    "bytes": 1216252,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:50.486461+08:00",
+    "sha256": "882f31bf5f4a99d3c9f7d22023692917753d07986a75b289adbefae59e64a629"
+  },
+  {
+    "path": "figures/si/figS5_aoa.svg",
+    "bytes": 522312,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:56.209059+08:00",
+    "sha256": "eab64fdde1a1058ac03b88ed52a8e0563ecbcc96b04b7878fcc72fab9e1343e2"
+  },
+  {
+    "path": "figures/si/figS5_organic.pdf",
+    "bytes": 36881,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:09.087804+08:00",
+    "sha256": "c3a34730fdcfbcc1371fc311d9393774171a654c162cf14dd7be58fc2493f6f5"
+  },
+  {
+    "path": "figures/si/figS5_organic.png",
+    "bytes": 164274,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:46.243254+08:00",
+    "sha256": "8060ef1f980174d1e286a8fd58c0c3a3ce7be097139522e15ef16295127e470c"
+  },
+  {
+    "path": "figures/si/figS5_organic.svg",
+    "bytes": 18342,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:22.886456+08:00",
+    "sha256": "4928a342e3907b3018d6b5945f143758d351ca78e2947ae5ed4c78443e9a9667"
+  },
+  {
+    "path": "figures/si/figS6_organic.pdf",
+    "bytes": 88792,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:45.179436+08:00",
+    "sha256": "766bc97822547efb3100907b7e28a21550ba052b25a3c560d0aef784c29ca59c"
+  },
+  {
+    "path": "figures/si/figS6_organic.png",
+    "bytes": 481809,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:55.400820+08:00",
+    "sha256": "e8274b3f7396be3c85b3adcea481ada1c7d8d75896a33cde5e4c28cc8f6b4f0b"
+  },
+  {
+    "path": "figures/si/figS6_organic.svg",
+    "bytes": 152260,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:51.507236+08:00",
+    "sha256": "9199326701b68532099765f5a84affe7e09747f0d1b2a72eca19877c571721e0"
+  },
+  {
+    "path": "figures/si/figS6_realised.pdf",
+    "bytes": 38048,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:40.220503+08:00",
+    "sha256": "707d1dd9cdf42d6973820de61716d948f423ca293e1ec427f9f5ab72a17b58d5"
+  },
+  {
+    "path": "figures/si/figS6_realised.png",
+    "bytes": 341418,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:53.103991+08:00",
+    "sha256": "c47695b8c12a917178e8878ce400d9e1d90b762bf7477d94001014cee3ca20af"
+  },
+  {
+    "path": "figures/si/figS6_realised.svg",
+    "bytes": 23446,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:40.504437+08:00",
+    "sha256": "7105050752008d7db2fc1ceb80221a157d963df7bde99c4bba8489e5824368f7"
+  },
+  {
+    "path": "figures/si/figS7_all_gwl_maps.pdf",
+    "bytes": 647833,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:17.899772+08:00",
+    "sha256": "f19e42f9f68fdfc8f4a343f2af48efe30b3338c611b0310a958f51ad3005e6d1"
+  },
+  {
+    "path": "figures/si/figS7_all_gwl_maps.png",
+    "bytes": 3260812,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:46.983088+08:00",
+    "sha256": "7e10561d6b5fa9266225a8d7d620f6fe5f2aaf955325691805c7f6ece3abe9fc"
+  },
+  {
+    "path": "figures/si/figS7_all_gwl_maps.svg",
+    "bytes": 1828686,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:34.917876+08:00",
+    "sha256": "646748c842363e36842e5de296172d3c7fe626800f88df6864ff9bc4b12a6445"
+  },
+  {
+    "path": "figures/si/figS7_realised.pdf",
+    "bytes": 40723,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:11.350480+08:00",
+    "sha256": "2ba38902ba74aaa93dac4b2023df4acfb62640f199d310173d572e7fdfacc661"
+  },
+  {
+    "path": "figures/si/figS7_realised.png",
+    "bytes": 384746,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:34.994420+08:00",
+    "sha256": "dbc3c550d12e86395f1cb833ca6a937ca0941a0fa7769d57bc94105256564b46"
+  },
+  {
+    "path": "figures/si/figS7_realised.svg",
+    "bytes": 32285,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:29.343684+08:00",
+    "sha256": "5271cca11b97d9919e766b8e48e2a584932ee18117dbd39ebdd65276a3517a9f"
+  },
+  {
+    "path": "figures/si/figS8_all_gwl_maps.pdf",
+    "bytes": 490897,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:46.247254+08:00",
+    "sha256": "80661eb6ba15122b3f7b138ee006480434ebe230812df8a7f647b76586b1c361"
+  },
+  {
+    "path": "figures/si/figS8_all_gwl_maps.png",
+    "bytes": 2445072,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:30.341892+08:00",
+    "sha256": "a5bd28a56f9c77464c04de462150e4bf9da586455721e5874a844ed0c21ae90d"
+  },
+  {
+    "path": "figures/si/figS8_all_gwl_maps.svg",
+    "bytes": 1364178,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:09.694798+08:00",
+    "sha256": "187942f641dc88c9a65abcf9164f42fdc16cd407aa335207cb48cb32197e23ce"
+  },
+  {
+    "path": "figures/si/figS9_sign_agreement.pdf",
+    "bytes": 331047,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:23.052792+08:00",
+    "sha256": "23b2a79c0db9c75e1ec96ed10ba6eaa1b6793f2a73d25dd1198af13163c7d382"
+  },
+  {
+    "path": "figures/si/figS9_sign_agreement.png",
+    "bytes": 1361054,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.760754+08:00",
+    "sha256": "ab8f39798c6ad7e8cf061a246faff1ba76838beea87e4f1b026bfbc52f493e88"
+  },
+  {
+    "path": "figures/si/figS9_sign_agreement.svg",
+    "bytes": 879839,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:18.239846+08:00",
+    "sha256": "f47044f748d4fefb2ff1e1afc8bacce10f1e011ace9497c35011b803ff0a57b0"
+  },
+  {
+    "path": "figures/si/preview_figS1_cv_shap.png",
+    "bytes": 747592,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:29.089728+08:00",
+    "sha256": "c94c3cb20fa011172518edf676b6ad5155de865d576844b7c3cbf73b129498d9"
+  },
+  {
+    "path": "figures/si/preview_figS2_gcm_spread.png",
+    "bytes": 162569,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:28.252094+08:00",
+    "sha256": "55def24178517165599c9d42cf03f52ce24fc3942c318057b3281796875a0cb9"
+  },
+  {
+    "path": "figures/si/preview_figS3_ssp245.png",
+    "bytes": 60525,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:39.144759+08:00",
+    "sha256": "68385761a8a0d5c7e84fd14ed3ec0c9bf156ba55367fec8bea7fdc728b8db404"
+  },
+  {
+    "path": "figures/si/preview_figS4_cs_aoa.png",
+    "bytes": 60303,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:57.345378+08:00",
+    "sha256": "a05283906102d9e9a334f5ac060feb460d0f9ac8e42f9ed7c46c78bd64759afa"
+  },
+  {
+    "path": "figures/si/preview_figS4_cs_sensitivity.png",
+    "bytes": 181600,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:55.784938+08:00",
+    "sha256": "e96ec2eb939180af08d2c73a04bcc22c0ce6be9415e9c392d96b879ec3661af0"
+  },
+  {
+    "path": "figures/si/preview_figS5_aoa.png",
+    "bytes": 294089,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:12.135432+08:00",
+    "sha256": "cff2a295175e68f4d2d2271b2d2132c68b8fcb01fa12b93d42cbc258dff9dab4"
+  },
+  {
+    "path": "figures/si/preview_figS5_organic.png",
+    "bytes": 42679,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.220828+08:00",
+    "sha256": "aa55e51d19194b2abcc07f04768cd8d2c2c8d51cf42d75888365869f768b7931"
+  },
+  {
+    "path": "figures/si/preview_figS6_organic.png",
+    "bytes": 115038,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:40.636407+08:00",
+    "sha256": "6b4eacf7729ba97377623f1467a9405067d0e4b9be2bf497d8554607efd24a3b"
+  },
+  {
+    "path": "figures/si/preview_figS6_realised.png",
+    "bytes": 97261,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:02.462238+08:00",
+    "sha256": "0a6f9fc90186c03f529f46e46c54affd8b267acfa924a21e215737dffc88bc4f"
+  },
+  {
+    "path": "figures/si/preview_figS7_all_gwl_maps.png",
+    "bytes": 638762,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:02.320678+08:00",
+    "sha256": "b43fcf4840742ae41bc2b5f912612c4b30046ff3eb1ae2cca96324aa8c64ba27"
+  },
+  {
+    "path": "figures/si/preview_figS7_realised.png",
+    "bytes": 114322,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:47.303305+08:00",
+    "sha256": "8597630e50988278a3bfb9ff4aed9b4ce9d9bfdefa019b0a1171f76bca1d0501"
+  },
+  {
+    "path": "figures/si/preview_figS8_all_gwl_maps.png",
+    "bytes": 479550,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:10.130818+08:00",
+    "sha256": "1a2ddebd9612d1677160ea65d974924b8b7059f89904dc815659ce2b467438cd"
+  },
+  {
+    "path": "figures/si/preview_figS9_sign_agreement.png",
+    "bytes": 283983,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:02.780616+08:00",
+    "sha256": "b53e0bb44d2f8d206a763d865a33700529f4d4e57c3984fffb215e6bdd387e43"
+  },
+  {
+    "path": "inventory_continent_counts.csv",
+    "bytes": 636,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:52.030202+08:00",
+    "sha256": "8bbf1109a6d6cd363a174fe1e354d424cc994f731c26259d24b44e38fe7c74f4"
+  },
+  {
+    "path": "inventory_notes.md",
+    "bytes": 19327,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:14.055203+08:00",
+    "sha256": "d456cad1d62ae896e7443f9b224285e1ccf93564718ffe1407ddecb1cf3292f5"
+  },
+  {
+    "path": "inventory_stats.json",
+    "bytes": 70734,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:40.816365+08:00",
+    "sha256": "71a1ce3df56d74d58efc1516ef929eba4c264928fc4585ce07aae8a82515c6ac"
+  },
+  {
+    "path": "inventory_stats.py",
+    "bytes": 45578,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:34.745926+08:00",
+    "sha256": "641ef8e61aeb4a9f7e382dd8a676bd336794877eac710321b5ebcdd7d37d855c"
+  },
+  {
+    "path": "inventory_stats_digest.txt",
+    "bytes": 2197,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:21.811012+08:00",
+    "sha256": "42a7a37064e757558c8bd55054a08ed872f652155d1cba76547f887019e2e9fa"
+  },
+  {
+    "path": "inventory_table_counts.csv",
+    "bytes": 132,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:17.447671+08:00",
+    "sha256": "f002eb1e96fc0c3390d2aae4ad2feadeb4c3605fc80f94f8633cf04c7f1529f0"
+  },
+  {
+    "path": "manuscript/.main_abs_path.md",
+    "bytes": 62014,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:23.190305+08:00",
+    "sha256": "49df7ebc07db86aed9038c12a6037ca72f2c104cb49f709494c8f62de79aa542"
+  },
+  {
+    "path": "manuscript/.si_abs_path.md",
+    "bytes": 25467,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:33.018442+08:00",
+    "sha256": "59dcde2ee655fba082260abcbb5b0d5dc912e9677c21b6c586a4f8f7e8e3e7cb"
+  },
+  {
+    "path": "manuscript/08_build_docs.py",
+    "bytes": 14201,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:25.229159+08:00",
+    "sha256": "fedb2d0aa8330699a815feddc5499ce7adfb87ba33d805877f720d4191d24c0b"
+  },
+  {
+    "path": "manuscript/Main_text.docx",
+    "bytes": 6260137,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:58.429593+08:00",
+    "sha256": "011356dd60024356564491a373a1bed7a337a609a4db3459d1fa4d8c84bf9259"
+  },
+  {
+    "path": "manuscript/Main_text.md",
+    "bytes": 61894,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:50.382479+08:00",
+    "sha256": "87f7c94fb89dfa5f8cbc1fa666bb58b95e6b9ed21a384eb1fdbf270af1a99b13"
+  },
+  {
+    "path": "manuscript/NCC_revision_note.md",
+    "bytes": 15075,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:57.185314+08:00",
+    "sha256": "ed7437c9474473e1aa8550398424b3617428b71ca3dbaf58df8614974c3dcb76"
+  },
+  {
+    "path": "manuscript/Supplementary_Information.docx",
+    "bytes": 10072840,
+    "mtime_Asia_Shanghai": "2026-11-21T16:29:12.193105+08:00",
+    "sha256": "13949e6c82a2ed86ba11e84ecf40c4403c0cf90d83b6b7b3f3650dc646a64b88"
+  },
+  {
+    "path": "manuscript/Supplementary_Information.md",
+    "bytes": 25251,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:42.631045+08:00",
+    "sha256": "20f5ad4b290b443b24fcf7c0d5ab339c873ce5cf112a0b8511d0ea52f5dd0fb1"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/08_build_docs.py",
+    "bytes": 7587,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:44.495574+08:00",
+    "sha256": "750c0615515ce1ebf549c79db9aeb3fee36b01a4d72317053855740ef6abab34"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/Main_text.md",
+    "bytes": 45079,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:34.426019+08:00",
+    "sha256": "5d77e82ec0485b73858c0fc9c805e60c9d60ddf2e6e14547009f5df0c4c6e997"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/Supplementary_Information.md",
+    "bytes": 21600,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:36.466562+08:00",
+    "sha256": "d8cff4aa3d6ed330234546d041cff95271dc4ae1f2f9930fd82c4a7a3d21ec96"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/build_report.json",
+    "bytes": 1405,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:40.352473+08:00",
+    "sha256": "6ae5e9df834306f10e2311a4db34dd47917ef5549fbed9fea2b3f2cf515f9cc7"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/flatten.py",
+    "bytes": 12928,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:29.403662+08:00",
+    "sha256": "587ed1f5d0ee0cd9a60e1f86a3c4cd8bce7ccda294c4456f9c35eb940870893f"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/md2docx.py",
+    "bytes": 4234,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:01.478111+08:00",
+    "sha256": "07571a739f47b18b6baa5f1c3f5cecd76aa2ee4bb5260ed08a67c5f721016934"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/abstract.md",
+    "bytes": 954,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:29.399664+08:00",
+    "sha256": "529af1e4f705342c2092eb8006b446eba5d1c3750c87757bd5021afc24e7f0f8"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/availability.md",
+    "bytes": 1018,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:55.980998+08:00",
+    "sha256": "e9e34643f0ca55ce958fdb65fd0d52a759ce9323c2cb50c28df7a0d0f883f41f"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/discussion.md",
+    "bytes": 8089,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:13.131313+08:00",
+    "sha256": "d20b1bf783a78cb0852915377c0e69e459f7c2f834fbac74780cef53d686cd07"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/intro.md",
+    "bytes": 4143,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:34.501997+08:00",
+    "sha256": "63b4a8ab155786ac928df6f62f314b7e5b1eb0828fda523e2983dd852248350f"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/legends.md",
+    "bytes": 6459,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:51.914221+08:00",
+    "sha256": "9615ef031b1c376d1637b1743e6f7a88653bb10c701669389ba918cd927536df"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/methods.md",
+    "bytes": 9302,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:14.271177+08:00",
+    "sha256": "d5680c2fbc76d93801d34cdf3c55ec187837b8e7175e77f3f4f2221b50cca6de"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/results.md",
+    "bytes": 9374,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.588777+08:00",
+    "sha256": "ab0effdfd60d4fb81724bfe71f3440f424e1db20a0e4464103fc4bd44646274f"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/si_legends.md",
+    "bytes": 4679,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:27.440414+08:00",
+    "sha256": "5410167d3f87731a2c0621523b38e9592137bfd9d0194531226e4ec8dec7304c"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/si_notes.md",
+    "bytes": 6529,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:17.409644+08:00",
+    "sha256": "3127b01ec7dd6022df1487ef1be8643b37c7c89132e00bf84b6318645f2d7a5e"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/si_tables.md",
+    "bytes": 6409,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:23.022387+08:00",
+    "sha256": "4986067790b8b7f7388027511143c8d54fc9e0865b5d3827b786201e2266fe2d"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/parts/title.md",
+    "bytes": 121,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:15.842740+08:00",
+    "sha256": "35a5a995b28a740503585fd31bf555442c9062667a6fdf1647352637cb293742"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/placeholders.json",
+    "bytes": 7858,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:45.431387+08:00",
+    "sha256": "76ee58e9c5a59e0ae11fa9e654c1b9eedc7aad3f52ad64446fa4f5929a05df10"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/refs/crossref_raw.json",
+    "bytes": 7905,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:22.574616+08:00",
+    "sha256": "4475e6335b5adf108aab3448967ae6105fc70e9c2d2c4d15d4bcf66882b639a3"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/refs/refs.json",
+    "bytes": 6093,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:57.441364+08:00",
+    "sha256": "a0d2ccf48b97cf7fdad79b997bad3dbe14ed3e24640fb235ffd29e225c403576"
+  },
+  {
+    "path": "manuscript/_backup_natgeosci_2026-11-16/refs/verify_report.json",
+    "bytes": 410,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:55.668902+08:00",
+    "sha256": "e8f572dd401f5aade743a8f0c4a8c466338e2d14e82f9cad024059faaa125e7a"
+  },
+  {
+    "path": "manuscript/build_report.json",
+    "bytes": 6239,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:12.379403+08:00",
+    "sha256": "d0861d39eb2178cdbf49ffb425879be084a0061e74e16ecbb5c4a0e7acf66db0"
+  },
+  {
+    "path": "manuscript/flatten.py",
+    "bytes": 14030,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:35.802499+08:00",
+    "sha256": "ddcc3370e65495106afbcceff9a4e8a266634d02da3da5368fc1ecd0444d7e70"
+  },
+  {
+    "path": "manuscript/md2docx.py",
+    "bytes": 22382,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:37.818683+08:00",
+    "sha256": "e1ecfaaaea40ae56bb22eef10c65ce832e50f4ad32317e4934f56b1c26e96da3"
+  },
+  {
+    "path": "manuscript/parts/abstract.md",
+    "bytes": 929,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:01.616773+08:00",
+    "sha256": "b267bb7f1dae8c43ae2c0cd47cf4a9eafb05aa43dcf2ed9d21c26112ac9d55be"
+  },
+  {
+    "path": "manuscript/parts/availability.md",
+    "bytes": 1018,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:55.948988+08:00",
+    "sha256": "e9e34643f0ca55ce958fdb65fd0d52a759ce9323c2cb50c28df7a0d0f883f41f"
+  },
+  {
+    "path": "manuscript/parts/discussion.md",
+    "bytes": 8972,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:19.748163+08:00",
+    "sha256": "f9a64d1d1458db6335fd264681762a63ad98d26a792babcd341741a3496f54e4"
+  },
+  {
+    "path": "manuscript/parts/intro.md",
+    "bytes": 5418,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:07.130658+08:00",
+    "sha256": "168713286ba9ced88ec784b6ec87f62e2a2cc259df9b60a9ee135aa8bb1ee5ad"
+  },
+  {
+    "path": "manuscript/parts/legends.md",
+    "bytes": 8362,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:29.113731+08:00",
+    "sha256": "c97b83a9041dede37fe7f2e38dcaac498290d4759cc0411ddc6889a0d8fd3a83"
+  },
+  {
+    "path": "manuscript/parts/methods.md",
+    "bytes": 11498,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:07.500003+08:00",
+    "sha256": "b96c3db591526dbf5204e043c0865a3408208b515ceff765552e16beeee784ec"
+  },
+  {
+    "path": "manuscript/parts/results.md",
+    "bytes": 9722,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:52.258165+08:00",
+    "sha256": "8c342b91b0bbd80e84571fa4553cf9b6c21ea16c39aed0f835120f8d8cd55434"
+  },
+  {
+    "path": "manuscript/parts/si_legends.md",
+    "bytes": 8158,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:50.382479+08:00",
+    "sha256": "92b88ee6c5a049a4168c968d0767c5f630f555f2205d8d5ae3339da167a4165a"
+  },
+  {
+    "path": "manuscript/parts/si_notes.md",
+    "bytes": 6671,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:29.675563+08:00",
+    "sha256": "531c8c837c452c823a73ce8d46034a2fbf215bb8748b8786580099237ec480ca"
+  },
+  {
+    "path": "manuscript/parts/si_tables.md",
+    "bytes": 6482,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:45.687336+08:00",
+    "sha256": "775c4a57c7d8091b3bd799304f768155de079bb314913e0a7eb5513aeaaba34f"
+  },
+  {
+    "path": "manuscript/parts/title.md",
+    "bytes": 94,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:16.050587+08:00",
+    "sha256": "36306c2abdfd02ff7095b6e9543fbc15c0efa057c683600f00170d79e3cb23ec"
+  },
+  {
+    "path": "manuscript/placeholders.json",
+    "bytes": 8175,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:19.212053+08:00",
+    "sha256": "f7eecc9b617966b7c7dbc0c8c7a04e6145418ef4d117e6abfadb0640d462d4cd"
+  },
+  {
+    "path": "manuscript/refs/crossref_raw.json",
+    "bytes": 42039,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:30.653931+08:00",
+    "sha256": "a65b24a1504be69d0620439edb8218be7eff1bffc9ef0cdf548bca65bd4d4b22"
+  },
+  {
+    "path": "manuscript/refs/refs.json",
+    "bytes": 18068,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:36.714585+08:00",
+    "sha256": "d9842f205e9f1c0dcf607e3c527d2dfa6c7eb977b1ec993c235e06cb6cf88ef9"
+  },
+  {
+    "path": "manuscript/refs/verify_refs.py",
+    "bytes": 15803,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:50.810406+08:00",
+    "sha256": "93adc0f7b43bed579c6241990cf277c1ddad214ec85fb6dcee4108a1afffd95a"
+  },
+  {
+    "path": "manuscript/refs/verify_report.json",
+    "bytes": 2427,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:51.747362+08:00",
+    "sha256": "9256a345d10bb335657a086070ec70d882a9478e7b19ec98c9c0d6106ad36032"
+  },
+  {
+    "path": "models/cv_digest.txt",
+    "bytes": 194,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:35.426462+08:00",
+    "sha256": "dd0ff2d37367ea8ac83f48273074689ef1a579c42756112b83e367f770caad26"
+  },
+  {
+    "path": "models/oof_MAOC_Sun_mineral.csv",
+    "bytes": 344862,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:28.671934+08:00",
+    "sha256": "56d88ede2739b2185685328c60ee757b5b04e8ed377c4fc1ddab1037d31cec22"
+  },
+  {
+    "path": "models/oof_MAOC_incl_organic.csv",
+    "bytes": 345599,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:02.576643+08:00",
+    "sha256": "adb38f5e653389fe4f84337b84b704ac1df1ec67bd8910001c36a0c391069bd9"
+  },
+  {
+    "path": "models/oof_POC_Sun_mineral.csv",
+    "bytes": 344389,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:27.856248+08:00",
+    "sha256": "54f381439e7fffb8cf594c2a9465ef3a42b329359b6497dac840274cda91214d"
+  },
+  {
+    "path": "models/oof_POC_incl_organic.csv",
+    "bytes": 345252,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:50.694790+08:00",
+    "sha256": "8f4cc8d0dbe37820722b2af1fba7b107e112a773e4dde0ed741406caa4e57b9a"
+  },
+  {
+    "path": "models/oof_fPOC_Sun_only.csv",
+    "bytes": 191202,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:17.801382+08:00",
+    "sha256": "3225f56112f5b81ba991713394e94330f61b0e8592de9712efd90c20bc06fc9d"
+  },
+  {
+    "path": "models/oof_fPOC_merged.csv",
+    "bytes": 1273318,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:12.107435+08:00",
+    "sha256": "e420aea0ecf57034865140a0396724575470992f4075778155d503c7d7082768"
+  },
+  {
+    "path": "models/organic_mineral_model_predictions.csv",
+    "bytes": 668,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:46.199251+08:00",
+    "sha256": "80250271b59c8fbb0d5741d6f8904a98053827c0dbed86fb8efd6c91b6946997"
+  },
+  {
+    "path": "models/shap_MAOC_Sun_mineral.csv",
+    "bytes": 457,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:24.073877+08:00",
+    "sha256": "4bb325dd743c7a45fd33e9ad81c8beea586e43f28619013dc3cb91f5dea968fa"
+  },
+  {
+    "path": "models/shap_MAOC_incl_organic.csv",
+    "bytes": 455,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:01.790154+08:00",
+    "sha256": "085d89f718149d5e81a49f541947b38151d736820bd2005a03aa2264fb6ec068"
+  },
+  {
+    "path": "models/shap_POC_Sun_mineral.csv",
+    "bytes": 448,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:11.807472+08:00",
+    "sha256": "e39a3707488f96626a1a64097925c8f6e9b6c6f0dd303d75ec67074d49b102bf"
+  },
+  {
+    "path": "models/shap_POC_incl_organic.csv",
+    "bytes": 451,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:46.007274+08:00",
+    "sha256": "77e272946650765f03c7f1ef3d34f97376d5f0ab2358e9b7cf6e6c3672b23014"
+  },
+  {
+    "path": "models/shap_beeswarm_MAOC_Sun_mineral.npz",
+    "bytes": 190687,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:45.783318+08:00",
+    "sha256": "7779c85205200950edf120e876f617aca12892cf15d23a7f36d9b9152768e27f"
+  },
+  {
+    "path": "models/shap_beeswarm_POC_Sun_mineral.npz",
+    "bytes": 191270,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:22.094862+08:00",
+    "sha256": "439370c19db16b2b82f61e98f9550f0774c82ef287883b9a3c89d585e65033d6"
+  },
+  {
+    "path": "models/shap_beeswarm_fPOC_merged.npz",
+    "bytes": 289075,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:10.426830+08:00",
+    "sha256": "1b54e8e5eed7f194918ea16c5b194a2cb657c33365761f183770dcece6e949b9"
+  },
+  {
+    "path": "models/shap_fPOC_merged.csv",
+    "bytes": 521,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:18.396999+08:00",
+    "sha256": "3ae71088a531cd0b93ac56366c501fbd8ee1dd41feaada38dfa93c7772697cee"
+  },
+  {
+    "path": "models/xgb_MAOC_Sun_mineral.json",
+    "bytes": 2387865,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:25.069133+08:00",
+    "sha256": "fe822742305c592a597aa221dc74165ef5e20f2f3eb3a0089157a54e5adc4415"
+  },
+  {
+    "path": "models/xgb_MAOC_Sun_mineral_meta.json",
+    "bytes": 976,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:27.832257+08:00",
+    "sha256": "54e08bcce9136e843b5b0dcbaa87cb9a73ad9237d3531c3f886e25b5852421f8"
+  },
+  {
+    "path": "models/xgb_MAOC_incl_organic.json",
+    "bytes": 2426465,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:01.626131+08:00",
+    "sha256": "07db24f1b14e1a1e4427f8d3774fd373a485352a16226c505e459a047ea012ac"
+  },
+  {
+    "path": "models/xgb_MAOC_incl_organic_meta.json",
+    "bytes": 977,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:37.898690+08:00",
+    "sha256": "e24e66b58b5d85e82d818c1af702fbbc3d17ef375e6d659cc3d33b5812017542"
+  },
+  {
+    "path": "models/xgb_POC_Sun_mineral.json",
+    "bytes": 2531009,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:56.369102+08:00",
+    "sha256": "eb234f0a54acd1032afdda01509a3fde172c6bd8ce0dd434c6a01ceec1dc050a"
+  },
+  {
+    "path": "models/xgb_POC_Sun_mineral_meta.json",
+    "bytes": 974,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:35.597684+08:00",
+    "sha256": "660798712c79be59bda5a00b73787dd0affccb088cb75e12732a78373f17e5f4"
+  },
+  {
+    "path": "models/xgb_POC_incl_organic.json",
+    "bytes": 2561195,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:12.393525+08:00",
+    "sha256": "2e6ec1adc9ec9e9f237bb1a652f4138b164dfc9f39c20559d855a0fc30e30d82"
+  },
+  {
+    "path": "models/xgb_POC_incl_organic_meta.json",
+    "bytes": 975,
+    "mtime_Asia_Shanghai": "2026-11-21T16:24:55.756929+08:00",
+    "sha256": "e94bc578430d1ce82ae269accfee2c703910c7c7913e5cf3cf5d810460ea4ec6"
+  },
+  {
+    "path": "models/xgb_fPOC_Sun_only.json",
+    "bytes": 2404792,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:18.523907+08:00",
+    "sha256": "f5151f10bffcd6578e5c032db9a1fa6f1bfe95f92835dd3cc019f8ff2e8f5fa7"
+  },
+  {
+    "path": "models/xgb_fPOC_Sun_only_meta.json",
+    "bytes": 960,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:10.938805+08:00",
+    "sha256": "1c8c6e2c22630522d9233d02c9588e0ab3fd8eb53336f1daf451aece3ad7599e"
+  },
+  {
+    "path": "models/xgb_fPOC_merged.json",
+    "bytes": 2851152,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:46.379261+08:00",
+    "sha256": "80c626c4534b46f985befa3c0f902f8324e300e82f50a7989ac182d36acbc3a8"
+  },
+  {
+    "path": "models/xgb_fPOC_merged_meta.json",
+    "bytes": 1052,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:14.231182+08:00",
+    "sha256": "d5473e77edbad8839e95629c7f9058c7a3204e251fa1b9b36c557c496432fb57"
+  },
+  {
+    "path": "numbers.json",
+    "bytes": 262238,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:47.007083+08:00",
+    "sha256": "7e4a8e1a84a3f37f77ba62f1d24213d0fd363f6945d2bc9e06da9e766c476e23"
+  },
+  {
+    "path": "proj/figure_extras.json",
+    "bytes": 41728,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:46.163244+08:00",
+    "sha256": "7b7bd1868eea7a0bddd02934a76bc9a2c30d9a0df3ebd8560226d42d88cfa455"
+  },
+  {
+    "path": "proj/grid_cells_masked.parquet",
+    "bytes": 1101808,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:18.556897+08:00",
+    "sha256": "3b03416a7c9aad92d62888e8d861e01a88a9e8800bbc777b9f607a588f124589"
+  },
+  {
+    "path": "proj/member_budgets.parquet",
+    "bytes": 3469279,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:24.092972+08:00",
+    "sha256": "fc58dd8920e0f35855a8bce42855f55108efd613915cd79ad7294f6c045fb232"
+  },
+  {
+    "path": "proj/organic_grid_mask.npz",
+    "bytes": 258752,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:36.850597+08:00",
+    "sha256": "d9c3078a4991e256cf099a541b685fc39dc0c7983e9850245b3aaafc22292a06"
+  },
+  {
+    "path": "proj/proj_maps.npz",
+    "bytes": 9761511,
+    "mtime_Asia_Shanghai": "2026-11-21T16:29:07.636853+08:00",
+    "sha256": "4ab8da4c990155296909eaf5738e8e4bf6dbb536a4c0697651623e4c7847dda8"
+  },
+  {
+    "path": "proj/realised_by_gcm_ssp585.csv",
+    "bytes": 8449,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:19.840182+08:00",
+    "sha256": "f9f60fbac624ed8e8b1200c0a8438840d1de9ba4e6d025523579d470b6b40155"
+  },
+  {
+    "path": "proj/stage2_digest.txt",
+    "bytes": 2513,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:19.724158+08:00",
+    "sha256": "f998556d5102a411715628c6149d9e9b8445d76fe20b8a1a755a23761ac00321"
+  },
+  {
+    "path": "proj/stage2_summaries.json",
+    "bytes": 106643,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:06.718630+08:00",
+    "sha256": "14f629f554a6cf2a5d049b89af020a6d3e9a6f669bcb05889a160a770f5f07eb"
+  },
+  {
+    "path": "proj/stage3_extras.json",
+    "bytes": 42842,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:46.431263+08:00",
+    "sha256": "813bc8f16a716489e8e38f382f0a651088ecbc32f15ba5f82cc76e0f8664d9ad"
+  },
+  {
+    "path": "refs/georgiou2022.pdf",
+    "bytes": 1574903,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:24.513674+08:00",
+    "sha256": "4cc6b5933c2f0e628f391ca59f6fed65252014504ac4d20c37b7e0a119478fcb"
+  },
+  {
+    "path": "refs/georgiou2022.txt",
+    "bytes": 133067,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:10.606826+08:00",
+    "sha256": "1be16dffdc3483bec1bffe8cabf6fef2a60c8657cd297634297f7f53aec59c0b"
+  },
+  {
+    "path": "refs/georgiou2022_equation.md",
+    "bytes": 3521,
+    "mtime_Asia_Shanghai": "2026-11-21T16:26:40.826921+08:00",
+    "sha256": "3caccd80ee0198743fbf0b67c11531bd3b2eeda9aca9cad7d241e6282ecbb2aa"
+  },
+  {
+    "path": "refs/georgiou2022_si.pdf",
+    "bytes": 30726714,
+    "mtime_Asia_Shanghai": "2026-11-21T16:29:07.888868+08:00",
+    "sha256": "98062036711a681d3e9d029d2eb6915237a23b2d101702ffcd67e465ab7cc3c2"
+  },
+  {
+    "path": "stage1_results.md",
+    "bytes": 4117,
+    "mtime_Asia_Shanghai": "2026-11-21T16:25:33.230378+08:00",
+    "sha256": "5a7b36e6c4d94a488a142fd94a20efebcfe07c2db88e6f347908da305a144a88"
+  }
+]

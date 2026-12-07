@@ -1,0 +1,63 @@
+{
+ "method": "Within each bootstrap\u00d7GCM member, stock-weighted fPOC = POC/(POC+MAOC) from clim_* zone Pg columns in boot_globals; \u0394fPOC = fut\u2212base; contrast = boreal_polar \u2212 temperate_humid (percentage points). Main ensemble: SSP5-8.5, no BCC.",
+ "rows": [
+  {
+   "ssp": "ssp585",
+   "gwl": 2.0,
+   "n_gcm": 15,
+   "n_members": 3000,
+   "dfPOC_stock_boreal_polar_pp_bootxGCM95": [
+    -3.616284152547612,
+    -1.5996209481640322,
+    0.5487877473633221
+   ],
+   "dfPOC_stock_temperate_humid_pp_bootxGCM95": [
+    -0.8188517623403396,
+    0.4380663997056139,
+    1.3395335669714519
+   ],
+   "dfPOC_stock_global_pp_bootxGCM95": [
+    -1.6825860032870792,
+    -0.7015718381897157,
+    0.18442901045375146
+   ],
+   "paired_dfPOC_stock_boreal_minus_temperate_humid_pp_bootxGCM95": [
+    -4.455266151000217,
+    -2.021894815843775,
+    0.6275262425618382
+   ],
+   "paired_excludes_zero": false,
+   "fraction_members_paired_neg": 0.9373333333333334,
+   "fraction_members_paired_pos": 0.06266666666666666
+  },
+  {
+   "ssp": "ssp585",
+   "gwl": 4.0,
+   "n_gcm": 12,
+   "n_members": 2400,
+   "dfPOC_stock_boreal_polar_pp_bootxGCM95": [
+    -7.642364066799313,
+    -3.5645221338277437,
+    0.5502877803395305
+   ],
+   "dfPOC_stock_temperate_humid_pp_bootxGCM95": [
+    -0.9030779327102809,
+    0.739332144940924,
+    2.080590220310603
+   ],
+   "dfPOC_stock_global_pp_bootxGCM95": [
+    -3.2341792527640085,
+    -1.2891698574096666,
+    0.5854431614647445
+   ],
+   "paired_dfPOC_stock_boreal_minus_temperate_humid_pp_bootxGCM95": [
+    -8.600306319544899,
+    -4.323992707219257,
+    0.06429375768119719
+   ],
+   "paired_excludes_zero": false,
+   "fraction_members_paired_neg": 0.9729166666666667,
+   "fraction_members_paired_pos": 0.027083333333333334
+  }
+ ]
+}

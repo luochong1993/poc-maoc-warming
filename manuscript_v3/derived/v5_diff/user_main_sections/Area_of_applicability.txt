@@ -1,0 +1,6 @@
+Area of applicability
+The AOA²⁹ was computed in a reduced space of 12 continuous predictors, retaining CS as the sole texture axis (climate, elevation, pH, cfvo and CS; BD excluded). Predictors were standardized using training means and standard deviations, and each variable j was weighted by w_j, its share of the arithmetic mean of the mean absolute SHAP values from the full POC and MAOC models (defining a single shared AOA mask). Cell dissimilarity is the weighted Euclidean distance to the nearest training site s:
+d_NN(i) = min_s [ sum_j w_j (z_{ij} − z_{sj})² ]^(1/2)   (8)
+and the AOA is defined as:
+AOA = { i : d_NN(i) ≤ Q_0.95(d_NN^LOSO) }   (9)
+where the threshold (0.32) is the 95th percentile of leave-one-site-out (LOSO) training distances. The mask was computed once at baseline and held fixed so that inside- and outside-AOA budgets are paired on a constant spatial support. Climatic novelty at 4 °C (SSP5-8.5) was assessed separately by recomputing d_NN for each GCM using the baseline weights, standardization and threshold; shifts in AOA area are not counted as carbon changes.

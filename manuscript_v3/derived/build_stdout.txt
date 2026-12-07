@@ -1,0 +1,20 @@
+{
+ "words": {
+  "abstract": 147,
+  "intro": 454,
+  "results": 1672,
+  "discussion": 706,
+  "methods": 1822,
+  "legends": 556,
+  "IRD": 2832,
+  "si_notes": 1498
+ },
+ "n_refs_main": 77,
+ "n_refs_si": 19,
+ "missing": [],
+ "todos": [
+  "[TODO: repository URL and DOI]"
+ ],
+ "n_keys_used": 816
+}
+eqs ['method', 'stock', 'pg', 'fpoc_area', 'fpoc_stock', 'smear', 'boot', 'di', 'aoa', 'cap', 'deficit', 'ddef', 'c14', 'hier', 'relax', 'frac', 'q10']

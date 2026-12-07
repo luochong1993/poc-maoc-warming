@@ -1,0 +1,71 @@
+{
+  "updated_local": "2026-11-25T21:32:42",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "AI_on_PET_gt_1mm": {
+    "n": 67602,
+    "max_abs_diff": 0.0,
+    "max_abs_relerr": 0.0,
+    "note": "AI equals MAP/PET exactly on cells with PET>1 mm/yr. The large max relative error in the first pass is confined to PET==0 cells."
+  },
+  "PET_eq_0": {
+    "n": 2315,
+    "AI_equals_MAP_on_those_cells": true,
+    "note": "When PET==0, baseline AI is not MAP/PET (undefined). In this table those AI values equal MAP (mm/yr scale). Do not use AI on PET==0 cells as an aridity index."
+  },
+  "sun_NPP_unit_inconsistency": {
+    "label_unit": "kg C m-2 yr-1",
+    "table_min_max_median": [
+      6.099999905,
+      1831.599976,
+      516.5
+    ],
+    "note": "Values in the range 6\u20131831 are physically implausible as kg C m-2 yr-1 and are consistent with a g C m-2 yr-1 scale. The label is not overwritten here. MUSES 0.5\u00b0 npp as stored is also on a ~0\u20131762 scale (median 0 includes ocean zeros). Do not convert or mix until the MUSES raster unit is re-read from the official file."
+  },
+  "bcc_member_inventory": {
+    "BCC-CSM2-MR": {
+      "n": 5,
+      "members": [
+        [
+          "1.5",
+          "ssp245"
+        ],
+        [
+          "1.5",
+          "ssp585"
+        ],
+        [
+          "2.0",
+          "ssp245"
+        ],
+        [
+          "2.0",
+          "ssp585"
+        ],
+        [
+          "3.0",
+          "ssp585"
+        ]
+      ]
+    },
+    "n_parquet_files_all_models": 104,
+    "n_members_by_gcm": {
+      "ACCESS-CM2": 7,
+      "ACCESS-ESM1-5": 6,
+      "BCC-CSM2-MR": 5,
+      "CMCC-ESM2": 7,
+      "CNRM-CM6-1": 7,
+      "CNRM-ESM2-1": 7,
+      "CanESM5": 8,
+      "EC-Earth3-Veg-LR": 7,
+      "GISS-E2-1-G": 7,
+      "HadGEM3-GC31-LL": 7,
+      "INM-CM5-0": 5,
+      "IPSL-CM6A-LR": 7,
+      "MIROC6": 5,
+      "MPI-ESM1-2-HR": 5,
+      "MRI-ESM2-0": 6,
+      "UKESM1-0-LL": 8
+    },
+    "note": "BCC has fewer GWL/SSP parquet members than some other models in this cache; that is reported as a file inventory, not as an invented exclusion cause."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "method": "\\hat{c}_{l} = \\sum_{m=1}^{3} \\pi_{m}\\,\\hat{c}_{l}\\bigl(\\mathbf{x}, \\mathbf{e}_{m}\\bigr)",
+  "stock": "S_{\\mathrm{cell}} = \\sum_{l=1}^{3} \\frac{c_{l}\\,\\rho_{l}\\,h_{l}\\,(1-v_{l}/100)}{100}",
+  "pg": "S_{\\mathrm{Pg}} = 10^{-6}\\sum_{i} S_{i}\\,A_{i}",
+  "fpoc_area": "f_{\\mathrm{area}} = \\frac{\\sum_{i} A_{i}\\,\\mathrm{POC}_{i}/(\\mathrm{POC}_{i}+\\mathrm{MAOC}_{i})}{\\sum_{i} A_{i}}",
+  "fpoc_stock": "f_{\\mathrm{stock}} = \\frac{\\sum_{i} A_{i}\\,\\mathrm{POC}_{i}}{\\sum_{i} A_{i}\\,(\\mathrm{POC}_{i}+\\mathrm{MAOC}_{i})}",
+  "smear": "\\hat{c} = \\exp(\\hat{\\mu})\\,\\frac{1}{n}\\sum_{j=1}^{n}\\exp(e_{j})",
+  "boot": "\\Delta S_{g,b} = S_{b}\\bigl(\\mathbf{x}^{\\mathrm{fut}}_{g}\\bigr) - S_{b}\\bigl(\\mathbf{x}^{\\mathrm{base}}\\bigr)",
+  "di": "d_{\\mathrm{NN}}(i) = \\min_{s}\\Bigl[\\sum_{j} w_{j}\\,\\bigl(z_{ij} - z_{sj}\\bigr)^{2}\\Bigr]^{1/2}",
+  "aoa": "\\mathrm{AOA} = \\{\\, i : d_{\\mathrm{NN}}(i) \\le Q_{0.95}\\bigl(d^{\\mathrm{LOSO}}_{\\mathrm{NN}}\\bigr) \\}",
+  "cap": "\\mathrm{MOC}_{\\max} = \\beta_{k}\\,\\mathrm{CS}",
+  "deficit": "D = \\mathrm{MOC}_{\\max} - \\mathrm{MAOC},\\qquad s = \\mathrm{MAOC}/\\mathrm{MOC}_{\\max}",
+  "ddef": "\\Delta D = -\\Delta \\mathrm{MAOC}",
+  "c14": "\\frac{dF'}{dt} = k\\,F'_{\\mathrm{atm}}(t) - (k+\\lambda)\\,F'",
+  "hier": "\\log\\tau_{i} \\sim \\mathcal{N}\\bigl(\\mu + u_{s(i)},\\,\\sigma_{w}^{2}\\bigr),\\quad u_{s} \\sim \\mathcal{N}(0,\\sigma_{b}^{2}),\\quad \\Delta^{14}\\mathrm{C}_{i} \\sim \\mathcal{N}\\bigl(\\Delta^{14}\\mathrm{C}(\\tau_{i}),\\,\\sigma_{m}^{2}\\bigr)",
+  "relax": "\\frac{dS}{dt} = \\frac{S^{*}(t) - S(t)}{\\tau}",
+  "frac": "\\phi(t) = \\frac{S(t) - S_{0}}{S^{*}(t_{\\mathrm{arr}}) - S_{0}}",
+  "q10": "\\tau(t) = \\tau_{0}\\,Q_{10}^{-\\Delta T(t)/10}"
+}

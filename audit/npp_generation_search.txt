@@ -1,0 +1,9 @@
+/workspace/topic1_TC/scripts/v2_chain.sh:19:step extra "env NBOOT=3 TAG=extra EXTRA=npp,ndep_1980_2014 python3 v2_06_model.py"
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:42:T(8,'Committed (equilibrium) and realised changes, 0–200 cm, at the time each GWL is reached. SOC fast bound: τ = SOC~0–100~/NPP; slow bound: radiocarbon mean age; SIC: τ = 10^3^ and 10^4^ years.',t)
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:58:    T(12,'Sensitivity to adding NPP (MUSES 2010) and present-day N deposition as predictors (held constant in projections): random-CV accuracy.',t,note)
+/workspace/topic1_TC/scripts/v2_06_model.py:14:EXTRA=os.environ.get('EXTRA','').split(',') if os.environ.get('EXTRA') else []   # e.g. npp,ndep_1980_2014 for sensitivity
+/workspace/topic1_TC/scripts/v2_chain.sh:19:step extra "env NBOOT=3 TAG=extra EXTRA=npp,ndep_1980_2014 python3 v2_06_model.py"
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:42:T(8,'Committed (equilibrium) and realised changes, 0–200 cm, at the time each GWL is reached. SOC fast bound: τ = SOC~0–100~/NPP; slow bound: radiocarbon mean age; SIC: τ = 10^3^ and 10^4^ years.',t)
+/workspace/topic1_TC/scripts/v2_09b_si_tables.py:58:    T(12,'Sensitivity to adding NPP (MUSES 2010) and present-day N deposition as predictors (held constant in projections): random-CV accuracy.',t,note)
+/workspace/topic1_TC/scripts/v2_06_model.py:14:EXTRA=os.environ.get('EXTRA','').split(',') if os.environ.get('EXTRA') else []   # e.g. npp,ndep_1980_2014 for sensitivity
+/workspace/topic1_TC/data/results/v2/step_extra.log:1:grid cells 65168 climates 105 features ['MAT', 'DTR', 'TSEAS', 'MAP', 'PSEAS', 'AI', 'elev', 'clay', 'sand', 'lith_carbonate', 'lith_mixed_sed', 'lith_siliciclastic', 'lith_unconsolidated', 'lith_evaporite', 'lith_volcanic', 'lith_plutonic', 'lith_metamorphic', 'lc_tree', 'lc_shrub', 'lc_herb', 'lc_crop', 'lc_wetland', 'lc_barren', 'npp', 'ndep_1980_2014']

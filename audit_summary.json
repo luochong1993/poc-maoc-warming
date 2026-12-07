@@ -1,0 +1,97 @@
+{
+  "created_Asia_Shanghai": "2026-11-25T21:18:18.362702+08:00",
+  "status": "STAGE3_SMOKE_PASSED_STOP_BEFORE_FULL_TRAINING",
+  "production_models_trained": 0,
+  "tau_fits": 0,
+  "legacy_files_modified": 0,
+  "external_messages_or_uploads": 0,
+  "six_modules": [
+    {
+      "id": 1,
+      "priority": "P0",
+      "module": "consistent_fPOC",
+      "feasibility": "feasible_after_Sun_identity_QA",
+      "main_gap": "strict linkage/quality gate and paired bootstrap/dual weights",
+      "incremental_disk_GB": "0.1-0.4",
+      "runtime_estimate": "table_QA_5-30min; pilot_CV_10-60min"
+    },
+    {
+      "id": 2,
+      "priority": "P0",
+      "module": "fraction_14C_transient",
+      "feasibility": "conditional; independently stratified global tau not established",
+      "main_gap": "boreal sparse, pool mapping, C weights, bomb multimodality, turnover_vs_relaxation",
+      "incremental_disk_GB": "<1 with regional streaming",
+      "runtime_estimate": "pair_QA_0.5-3h; calibration_2-12h_or_more"
+    },
+    {
+      "id": 3,
+      "priority": "P0",
+      "module": "covariates_depth_productivity",
+      "feasibility": "baseline_conditional; future_CO2_separated_NPP_not_ready",
+      "main_gap": "pH_TLS_download_failed; deep_support; uniform_NPP_baseline; no_verified_fixed_CO2_future",
+      "incremental_disk_GB": "0.1-0.5_covariates; 2-6_projection_streamed; future_extra_1-10+_not_authorized",
+      "runtime_estimate": "covariates_5-30min; global_projection_0.5-3h_initial_estimate"
+    },
+    {
+      "id": 4,
+      "priority": "P1",
+      "module": "regularized_spatial_validation_bootstrap",
+      "feasibility": "technically_feasible_after_environment_restore",
+      "main_gap": "nested_spatial_folds_and_paired_draws; no_guaranteed_skill_gain",
+      "incremental_disk_GB": "0.1-1",
+      "runtime_estimate": "CV_0.5-4h; bootstrap_fits_10-60min_plus_projections"
+    },
+    {
+      "id": 5,
+      "priority": "P1",
+      "module": "AOA_GAM_extrapolation",
+      "feasibility": "feasible_but_old_AOA_deltas_invalid_for_fixed_domain_claim",
+      "main_gap": "fixed_common_support; stock_AOA_recalibration; GAM_tail_behavior",
+      "incremental_disk_GB": "0.1-1",
+      "runtime_estimate": "AOA_1-15min; benchmark_0.5-3h_plus_projection"
+    },
+    {
+      "id": 6,
+      "priority": "P2",
+      "module": "standalone_methods_QC_manuscript",
+      "feasibility": "text_hygiene_feasible; BCC_error_cause_not_yet_proven",
+      "main_gap": "BCC_raw_monthly_QC; author_metadata; NCC_3000_and_150_limits",
+      "incremental_disk_GB": "<0.5",
+      "runtime_estimate": "QC_0.5-2h; figures_and_manuscript_0.5-1day+"
+    }
+  ],
+  "source_text_status": "message_level_literal_ellipsis_in_ReadTranscript; missing_six_item_requirements_recovered_from_SearchTranscripts; not_byte_complete_original",
+  "environment_status": "locked revision venv; all required packages imported",
+  "figures_repaired": false,
+  "text_cleanups_in_independent_copies": true,
+  "next_action": "restore_isolated_environment_then_Sun_identity_and_same_source_covariates_QA; no_full_rerun_until_parent_resume",
+  "stage2": {
+    "status": "STOP_AT_DIAGNOSTICS",
+    "completed_local": "2026-11-25T21:33:30",
+    "timezone": "Asia/Shanghai (UTC+8)",
+    "environment_ok": true,
+    "gate_B_primary_hq_mineral_0_30": 2829,
+    "gate_B_exact_1e-6_hq_mineral_0_30": 3272,
+    "pH_download_checksums_ok": true,
+    "ISRaD_official_pin": "v2.9.8 DOI 10.5281/zenodo.17860507; compiled v 2.9.9.2025-08-14",
+    "boreal_paired_studies": 4,
+    "smoke_test_run": false,
+    "legacy_hashes_unchanged": true,
+    "report": "/workspace/topic2_POC_MAOC/revision_2026-11-25/STAGE2_REPORT.md",
+    "next_stop": "Parent/user must choose the HQ identity rule (1e-3 ambiguity-aware vs exact 1e-6), accept the 15-30 cm support downgrade and the 14C hierarchical/no-timing downgrade, then authorize a written smoke test in the revision venv only."
+  },
+  "stage3": {
+    "completed_local": "2026-11-25T21:45:23",
+    "timezone": "Asia/Shanghai (UTC+8)",
+    "main_sample": "exact 1e-6 mineral 0-30; 3272 identity / 3012 complete features",
+    "npp_in_main": false,
+    "smoke_passed": true,
+    "delta0_pass": true,
+    "smoke_wall_s": 13.446,
+    "smoke_rss_mb": 1040.7,
+    "legacy_hashes_unchanged": true,
+    "report": "/workspace/topic2_POC_MAOC/revision_2026-11-25/STAGE3_REPORT.md",
+    "next_stop": "Optimize paired bootstrap indexing, then formal training/projection in the revision venv only, still without independent 15-30 models, regional tau, mixed-source covariates, or NPP in the main model."
+  }
+}

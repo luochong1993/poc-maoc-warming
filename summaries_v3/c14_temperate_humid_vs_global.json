@@ -1,0 +1,158 @@
+{
+  "join": {
+    "climate_source": "WorldClim baseline fields on the 0.5\u00b0 domain mask; nearest cell",
+    "dist_deg_p50_p95_max": [
+      0.19415574000570213,
+      0.32494405503101825,
+      0.33991118548507476
+    ],
+    "zone_rule": "U.climate_zone: dryland if AI<0.65; tropical_humid if MAT>=20 and AI>=0.65; boreal_polar if MAT<0; else temperate_humid"
+  },
+  "counts_MAOC_heavy": [
+    {
+      "climate_zone": "boreal_polar",
+      "n_obs": 4,
+      "n_studies": 2,
+      "n_sites": 2,
+      "MAT_median": -2.3954997261365256,
+      "AI_median": 1.3725849427479064
+    },
+    {
+      "climate_zone": "dryland",
+      "n_obs": 133,
+      "n_studies": 11,
+      "n_sites": 40,
+      "MAT_median": 16.187460793389214,
+      "AI_median": 0.36728548640984804
+    },
+    {
+      "climate_zone": "temperate_humid",
+      "n_obs": 283,
+      "n_studies": 28,
+      "n_sites": 69,
+      "MAT_median": 8.715863386789957,
+      "AI_median": 1.1165629964631307
+    },
+    {
+      "climate_zone": "tropical_humid",
+      "n_obs": 94,
+      "n_studies": 9,
+      "n_sites": 14,
+      "MAT_median": 25.438604990641277,
+      "AI_median": 1.2267002180090885
+    }
+  ],
+  "fits_sm20": {
+    "global": {
+      "n_obs": 514,
+      "n_studies": 44,
+      "n_sites": 125,
+      "sample_year_range": [
+        1947,
+        2019
+      ],
+      "mu_logtau_median": 5.531060451546901,
+      "tau_median_exp_mu_yr": 252.4114392492889,
+      "exp_mu_95": [
+        196.67693061500646,
+        321.8891693241467
+      ],
+      "sigma_within_95": [
+        0.6626374627749504,
+        0.7111485186786397,
+        0.7596595745823289
+      ],
+      "sigma_between_study_95": [
+        0.5067756216114857,
+        0.6731316474767863,
+        0.9598433064366287
+      ],
+      "frac_obs_multimodal_likelihood": 1.0,
+      "sm": 20.0
+    },
+    "temperate_humid": {
+      "n_obs": 283,
+      "n_studies": 28,
+      "n_sites": 69,
+      "sample_year_range": [
+        1959,
+        2019
+      ],
+      "mu_logtau_median": 5.696266217260576,
+      "tau_median_exp_mu_yr": 297.75357570871375,
+      "exp_mu_95": [
+        234.74004039106288,
+        375.41852090965926
+      ],
+      "sigma_within_95": [
+        0.5645165965171312,
+        0.6726631924473083,
+        0.7578230483117059
+      ],
+      "sigma_between_study_95": [
+        0.2820969123843373,
+        0.46048689958678557,
+        0.7098231680747601
+      ],
+      "frac_obs_multimodal_likelihood": 1.0,
+      "sm": 20.0
+    },
+    "tropical_humid": {
+      "n_obs": 94,
+      "n_studies": 9,
+      "n_sites": 14,
+      "sample_year_range": [
+        1988,
+        2018
+      ],
+      "mu_logtau_median": 3.6393353123010765,
+      "tau_median_exp_mu_yr": 38.06652596290636,
+      "exp_mu_95": [
+        3.688711267910673,
+        185.21615339996094
+      ],
+      "sigma_within_95": [
+        0.7708973358094489,
+        1.0371628504946102,
+        1.5040011370157838
+      ],
+      "sigma_between_study_95": [
+        1.1504762706667444,
+        2.1212347654535693,
+        2.9510669000158942
+      ],
+      "frac_obs_multimodal_likelihood": 1.0,
+      "sm": 20.0
+    },
+    "dryland": {
+      "n_obs": 133,
+      "n_studies": 11,
+      "n_sites": 40,
+      "sample_year_range": [
+        1947,
+        2015
+      ],
+      "mu_logtau_median": 5.053100030119319,
+      "tau_median_exp_mu_yr": 156.50688930340385,
+      "exp_mu_95": [
+        13.616002425521684,
+        400.97022532208723
+      ],
+      "sigma_within_95": [
+        0.6398441560129646,
+        0.756058969389467,
+        0.9381246466235565
+      ],
+      "sigma_between_study_95": [
+        0.5822502096581565,
+        1.5377837279364317,
+        2.9277219727357404
+      ],
+      "frac_obs_multimodal_likelihood": 1.0,
+      "sm": 20.0
+    }
+  },
+  "adequacy_note": "Temperate-humid MAOC has enough studies/sites for the same hierarchical single-pool fit as the global model. Boreal-polar MAOC has too few observations for a separate tau (a field-wide observational gap, not only a model limitation).",
+  "temperate_humid_over_global_exp_mu": 1.1796358223473526,
+  "intervals_overlap": true
+}

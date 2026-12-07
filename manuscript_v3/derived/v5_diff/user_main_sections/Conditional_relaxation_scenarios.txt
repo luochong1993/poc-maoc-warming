@@ -1,0 +1,8 @@
+Conditional relaxation scenarios
+For each ensemble member, committed stock S*(t) ramps linearly from zero in 1985 through that member's changes at its GWL window-centre years and remains constant at the target GWL after arrival. Realized stock S(t) relaxes towards S*(t) as:
+dS/dt = [ S*(t) − S(t) ] / τ   (15)
+integrated with Δt = 0.1 years (maximum difference from Δt = 0.01 years: <10⁻⁴). Accounting for inter-site heterogeneity, the aggregate trajectory is the expectation of the single-pool response over log(τ) ~ N(μ, σ_w² + σ_b²), assuming τ is independent of cell-level committed change. Pairing bootstrap replicate b with posterior draw b (σₘ = 20‰) yields the realized fraction:
+φ(t) = [ S(t) − S_0 ] / [ S*(t_arr) − S_0 ]   (16)
+jointly propagating bootstrap, GCM and τ uncertainty. Arrival times correspond to 20-year window centres rather than first-crossing years, and overshoot pathways were not considered. A single-τ variant (τ = exp(μ)) is provided in the Supplementary Information. To test the constant-τ assumption, turnover was allowed to accelerate with warming:
+τ(t) = τ_0 × Q₁₀^(−ΔT(t)/10)   (17)
+with τ_0 drawn from the same population distribution, ΔT(t) rising linearly from 1985 to (GWL − 0.5) °C at arrival (accounting for ~0.5 °C of warming by 1985), and Q₁₀ = 1, 1.5 and 2 evaluated on the same integrator (Supplementary Note 5; Q₁₀ = 1 recovers the main-text constant-τ results). MAOC trajectories use the heavy-fraction posterior; POC trajectories use the free plus occluded light-fraction posterior (with unspecified light fractions as a variant) and are treated strictly as sensitivity bounds because POC turnover is not identifiable.

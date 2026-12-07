@@ -1,0 +1,16 @@
+{
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "rasterio": "1.5.1",
+  "xgboost": "NOT INSTALLED",
+  "shap": "NOT INSTALLED",
+  "scikit-learn": "NOT INSTALLED",
+  "scipy": "1.18.1",
+  "statsmodels": "NOT INSTALLED",
+  "pygam": "NOT INSTALLED",
+  "cartopy": "NOT INSTALLED",
+  "pyshp": "NOT INSTALLED",
+  "python-docx": "NOT INSTALLED",
+  "lxml": "6.1.3",
+  "pip": "26.2.1"
+}

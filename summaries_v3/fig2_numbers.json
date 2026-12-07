@@ -1,0 +1,76 @@
+{
+ "obs_n_HM": 2361,
+ "obs_frac_above_cap_HM": 0.05929690808979246,
+ "obs_sat_median_HM": 0.2975376196990424,
+ "obs_sat_p25_HM": 0.1684140551371052,
+ "obs_sat_p75_HM": 0.5290334302325581,
+ "obs_frac_above_cap_betaCI90_HM": [
+  0.045743329097839895,
+  0.07920372723422278
+ ],
+ "obs_n_LM": 646,
+ "obs_frac_above_cap_LM": 0.14396284829721362,
+ "obs_sat_median_LM": 0.43625917645552226,
+ "obs_sat_p25_LM": 0.28089253065445347,
+ "obs_sat_p75_LM": 0.7106845102293494,
+ "obs_frac_above_cap_betaCI90_LM": [
+  0.11609907120743033,
+  0.17027863777089783
+ ],
+ "grid_sat_areamedian_HM": 0.20064810208021536,
+ "grid_frac_area_above_cap_HM": 3.1801127809922337e-05,
+ "grid_sat_areamedian_LM": 0.40656965024541997,
+ "grid_frac_area_above_cap_LM": 0.00520095783227594,
+ "shap_rank_POC_g_kg": [
+  "Land cover",
+  "Depth",
+  "PET / aridity",
+  "Seasonality / DTR",
+  "Texture (clay, silt, sand, CS)",
+  "pH",
+  "MAT",
+  "MAP",
+  "Coarse fragments",
+  "Elevation",
+  "Method"
+ ],
+ "shap_share_POC_g_kg": {
+  "MAT": 0.07190408557653427,
+  "MAP": 0.029484042897820473,
+  "PET / aridity": 0.1567198932170868,
+  "Seasonality / DTR": 0.11336635798215866,
+  "Elevation": 0.01668243296444416,
+  "pH": 0.08646052330732346,
+  "Texture (clay, silt, sand, CS)": 0.10390382260084152,
+  "Coarse fragments": 0.017960119992494583,
+  "Depth": 0.17524179816246033,
+  "Land cover": 0.22206811606884003,
+  "Method": 0.006208717357367277
+ },
+ "shap_rank_MAOC_g_kg": [
+  "PET / aridity",
+  "Texture (clay, silt, sand, CS)",
+  "Seasonality / DTR",
+  "MAT",
+  "Depth",
+  "Land cover",
+  "pH",
+  "Method",
+  "Coarse fragments",
+  "Elevation",
+  "MAP"
+ ],
+ "shap_share_MAOC_g_kg": {
+  "MAT": 0.12828223407268524,
+  "MAP": 0.01340049784630537,
+  "PET / aridity": 0.2334555834531784,
+  "Seasonality / DTR": 0.1336151361465454,
+  "Elevation": 0.03141796961426735,
+  "pH": 0.06440364569425583,
+  "Texture (clay, silt, sand, CS)": 0.15362043678760529,
+  "Coarse fragments": 0.03500797972083092,
+  "Depth": 0.09311994910240173,
+  "Land cover": 0.07793477177619934,
+  "Method": 0.03574182838201523
+ }
+}

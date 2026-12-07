@@ -1,0 +1,8 @@
+Mineral capacity, saturation and deficit
+Mineral classes were derived from the topsoil clay-mineral map of Ito and Wagai⁵², where p_HM is the proportion of 2:1 phyllosilicates (illite/mica, smectite, vermiculite and chlorite) relative to those minerals plus kaolinite and gibbsite; cells with p_HM ≥ 0.5 were classified as HM. Treated as a fixed baseline stratifier rather than a predictor, this classification matches the site mineral labels in Sun et al.¹⁷ (which were extracted from the same map) at 100% of 1,781 classified sites. Following Georgiou et al.²¹, protective capacity is:
+MOC_max = β_k × CS   (10)
+with β_HM = 0.86 ± 0.09 and β_LM = 0.48 ± 0.06 g C kg⁻¹ per % CS (90% intervals), integrated over the same three soil layers as equation (2). Saturation deficit (D) and saturation (s) are:
+D = MOC_max − MAOC,   s = MAOC / MOC_max   (11)
+and, under fixed texture and mineralogy:
+ΔD = −ΔMAOC   (12)
+A Hassink-type capacity relation⁷³ was not substituted because it is defined for the <20 µm fraction, which is not interchangeable with the nominal <63 µm fraction used here and by Georgiou et al.²¹.

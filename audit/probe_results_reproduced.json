@@ -1,0 +1,785 @@
+{
+  "sun_rows": 3250,
+  "sun_sites": 1951,
+  "depth_support": {
+    "0-5": {
+      "rows": 744,
+      "sites": 524
+    },
+    "5-15": {
+      "rows": 2244,
+      "sites": 1279
+    },
+    "15-30": {
+      "rows": 262,
+      "sites": 163
+    }
+  },
+  "missing": {
+    "pH": 0,
+    "NPP": 0,
+    "npp": 0,
+    "clim_PET": 0,
+    "Calyactivity1": 5,
+    "depth_top": 0,
+    "depth_bot": 0
+  },
+  "climate_qc": [
+    {
+      "gcm": "ACCESS-CM2",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.053838792983022
+    },
+    {
+      "gcm": "ACCESS-ESM1-5",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.5253327732136501
+    },
+    {
+      "gcm": "CMCC-ESM2",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 0.31533297388892656
+    },
+    {
+      "gcm": "CNRM-CM6-1",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.095933093667024
+    },
+    {
+      "gcm": "EC-Earth3-Veg-LR",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.1165805982239947
+    },
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.6538804124378803
+    },
+    {
+      "gcm": "MRI-ESM2-0",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.319689620387444
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.860034693606184
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.50942614050025
+    },
+    {
+      "gcm": "CNRM-ESM2-1",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.61304321184066
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.6716105062418283
+    },
+    {
+      "gcm": "GISS-E2-1-G",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.899648231964135
+    },
+    {
+      "gcm": "HadGEM3-GC31-LL",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.6060733594723384
+    },
+    {
+      "gcm": "INM-CM5-0",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.9538425865027316
+    },
+    {
+      "gcm": "MIROC6",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.311925978049989
+    },
+    {
+      "gcm": "MPI-ESM1-2-HR",
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 0.9920436200591576
+    },
+    {
+      "gcm": "ACCESS-CM2",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.274547558133346
+    },
+    {
+      "gcm": "ACCESS-ESM1-5",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.6049412360606086
+    },
+    {
+      "gcm": "CMCC-ESM2",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.055131605028481
+    },
+    {
+      "gcm": "CNRM-CM6-1",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.7391125660036755
+    },
+    {
+      "gcm": "EC-Earth3-Veg-LR",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.375563651293212
+    },
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.6564737011647068
+    },
+    {
+      "gcm": "MRI-ESM2-0",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.052546597737881
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.725711137924103
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.814818721458195
+    },
+    {
+      "gcm": "CNRM-ESM2-1",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.087797333165331
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.2176353982668484
+    },
+    {
+      "gcm": "GISS-E2-1-G",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.4625405516168755
+    },
+    {
+      "gcm": "HadGEM3-GC31-LL",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.2474941406075644
+    },
+    {
+      "gcm": "INM-CM5-0",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.222499283868352
+    },
+    {
+      "gcm": "MIROC6",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.3991819345715593
+    },
+    {
+      "gcm": "MPI-ESM1-2-HR",
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.868398314942521
+    },
+    {
+      "gcm": "ACCESS-CM2",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.92113145577926
+    },
+    {
+      "gcm": "ACCESS-ESM1-5",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.3396358639859995
+    },
+    {
+      "gcm": "CMCC-ESM2",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.6419432511151522
+    },
+    {
+      "gcm": "CNRM-CM6-1",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.5466005923145296
+    },
+    {
+      "gcm": "EC-Earth3-Veg-LR",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.333042592583403
+    },
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.4276772956943304
+    },
+    {
+      "gcm": "MRI-ESM2-0",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.4696728696496084
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.321613941816559
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.28099405099228
+    },
+    {
+      "gcm": "CNRM-ESM2-1",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.094824778409744
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.5644290763464204
+    },
+    {
+      "gcm": "GISS-E2-1-G",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.2732545858943576
+    },
+    {
+      "gcm": "HadGEM3-GC31-LL",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.2210208930004036
+    },
+    {
+      "gcm": "INM-CM5-0",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 5.029974282310179
+    },
+    {
+      "gcm": "MIROC6",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.004355853438523
+    },
+    {
+      "gcm": "MPI-ESM1-2-HR",
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.2639424610646932
+    },
+    {
+      "gcm": "ACCESS-CM2",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 5.270514608501897
+    },
+    {
+      "gcm": "ACCESS-ESM1-5",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.3347004330114487
+    },
+    {
+      "gcm": "CMCC-ESM2",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.345538975327699
+    },
+    {
+      "gcm": "CNRM-CM6-1",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.338109992902848
+    },
+    {
+      "gcm": "EC-Earth3-Veg-LR",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 5.107588538979235
+    },
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.299049960474364
+    },
+    {
+      "gcm": "MRI-ESM2-0",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.595986314299026
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.330989108655147
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.87210935074163
+    },
+    {
+      "gcm": "CNRM-ESM2-1",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.643026569859086
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.9936727778009598
+    },
+    {
+      "gcm": "GISS-E2-1-G",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.7591798263156821
+    },
+    {
+      "gcm": "HadGEM3-GC31-LL",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.839319937836682
+    },
+    {
+      "gcm": "INM-CM5-0",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.640707559072776
+    },
+    {
+      "gcm": "MIROC6",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.4882004590259363
+    },
+    {
+      "gcm": "MPI-ESM1-2-HR",
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 1.6520354951067073
+    },
+    {
+      "gcm": "ACCESS-CM2",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 5.974354421401262
+    },
+    {
+      "gcm": "ACCESS-ESM1-5",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 0.4460566810909228
+    },
+    {
+      "gcm": "CMCC-ESM2",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.415845323385991
+    },
+    {
+      "gcm": "CNRM-CM6-1",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.204670404207044
+    },
+    {
+      "gcm": "EC-Earth3-Veg-LR",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 6.221715708385078
+    },
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.370134820168813
+    },
+    {
+      "gcm": "MRI-ESM2-0",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.789132977619957
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.6815549533230296
+    },
+    {
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 35.47670818122051
+    },
+    {
+      "gcm": "CNRM-ESM2-1",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.7298072993535936
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 5.487315843192819
+    },
+    {
+      "gcm": "GISS-E2-1-G",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.258530624232402
+    },
+    {
+      "gcm": "HadGEM3-GC31-LL",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.329121385250522
+    },
+    {
+      "gcm": "INM-CM5-0",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 7.3499528554003435
+    },
+    {
+      "gcm": "MIROC6",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.366134082164375
+    },
+    {
+      "gcm": "MPI-ESM1-2-HR",
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.438743447512226
+    },
+    {
+      "gcm": "ACCESS-CM2",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 7.559008344637719
+    },
+    {
+      "gcm": "CMCC-ESM2",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.094102607493522
+    },
+    {
+      "gcm": "CNRM-CM6-1",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.040454204350773
+    },
+    {
+      "gcm": "EC-Earth3-Veg-LR",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 6.792437126883777
+    },
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.7150604144717825
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.269326711552646
+    },
+    {
+      "gcm": "CNRM-ESM2-1",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.6639861931045514
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 5.173095280373752
+    },
+    {
+      "gcm": "GISS-E2-1-G",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.692207726272011
+    },
+    {
+      "gcm": "HadGEM3-GC31-LL",
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.491197754227615
+    },
+    {
+      "gcm": "ACCESS-CM2",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 7.191652543900995
+    },
+    {
+      "gcm": "ACCESS-ESM1-5",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 0.0006859942441206357
+    },
+    {
+      "gcm": "CMCC-ESM2",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.571284036055401
+    },
+    {
+      "gcm": "CNRM-CM6-1",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.7992878726844204
+    },
+    {
+      "gcm": "EC-Earth3-Veg-LR",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 7.85252011846731
+    },
+    {
+      "gcm": "IPSL-CM6A-LR",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.3243046582575495
+    },
+    {
+      "gcm": "MRI-ESM2-0",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 3.4334236710603427
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.076837309443193
+    },
+    {
+      "gcm": "CNRM-ESM2-1",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.643888407418872
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 7.216486244409137
+    },
+    {
+      "gcm": "GISS-E2-1-G",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 2.3048064271832924
+    },
+    {
+      "gcm": "HadGEM3-GC31-LL",
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 4.023851803548961
+    },
+    {
+      "gcm": "UKESM1-0-LL",
+      "ssp": "ssp245",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 5.244388558524582
+    },
+    {
+      "gcm": "CanESM5",
+      "ssp": "ssp245",
+      "gwl": 4.0,
+      "ratio_of_area_weighted_mean_MAP_pct": 7.535899084369979
+    }
+  ],
+  "alignment": {
+    "assigned": 3264,
+    "unique_assigned": 3264,
+    "method_equal": 0.9987745098039216,
+    "tolerance_sensitivity": {
+      "1e-06": {
+        "none": 5,
+        "unique": 3218,
+        "multiple": 61
+      },
+      "0.001": {
+        "none": 4,
+        "unique": 2787,
+        "multiple": 493
+      },
+      "0.01": {
+        "none": 3,
+        "unique": 1241,
+        "multiple": 2040
+      },
+      "0.05": {
+        "none": 0,
+        "unique": 498,
+        "multiple": 2786
+      }
+    }
+  },
+  "israd": {
+    "status": "UNVALIDATED eligibility; NOT fitted tau",
+    "rows_total": 8677,
+    "candidate_rows": 1236,
+    "profiles": 297,
+    "studies": 48,
+    "zone_pool": [
+      {
+        "zone": "boreal_polar",
+        "pool": "MAOC_proxy",
+        "rows": 5,
+        "profiles": 4,
+        "studies": 3
+      },
+      {
+        "zone": "boreal_polar",
+        "pool": "fPOC_proxy",
+        "rows": 10,
+        "profiles": 7,
+        "studies": 4
+      },
+      {
+        "zone": "boreal_polar",
+        "pool": "oPOC_proxy",
+        "rows": 2,
+        "profiles": 1,
+        "studies": 1
+      },
+      {
+        "zone": "dryland",
+        "pool": "MAOC_proxy",
+        "rows": 114,
+        "profiles": 58,
+        "studies": 11
+      },
+      {
+        "zone": "dryland",
+        "pool": "fPOC_proxy",
+        "rows": 89,
+        "profiles": 58,
+        "studies": 12
+      },
+      {
+        "zone": "dryland",
+        "pool": "oPOC_proxy",
+        "rows": 39,
+        "profiles": 16,
+        "studies": 4
+      },
+      {
+        "zone": "temperate_humid",
+        "pool": "MAOC_proxy",
+        "rows": 331,
+        "profiles": 160,
+        "studies": 27
+      },
+      {
+        "zone": "temperate_humid",
+        "pool": "fPOC_proxy",
+        "rows": 280,
+        "profiles": 126,
+        "studies": 26
+      },
+      {
+        "zone": "temperate_humid",
+        "pool": "oPOC_proxy",
+        "rows": 163,
+        "profiles": 86,
+        "studies": 13
+      },
+      {
+        "zone": "tropical_humid",
+        "pool": "MAOC_proxy",
+        "rows": 103,
+        "profiles": 67,
+        "studies": 9
+      },
+      {
+        "zone": "tropical_humid",
+        "pool": "fPOC_proxy",
+        "rows": 54,
+        "profiles": 48,
+        "studies": 7
+      },
+      {
+        "zone": "tropical_humid",
+        "pool": "oPOC_proxy",
+        "rows": 46,
+        "profiles": 42,
+        "studies": 5
+      }
+    ],
+    "pairing_by_layer_name_only_upper_bound": {
+      "anyPOC_and_MAOC": 372,
+      "all3": 226
+    },
+    "pairing_by_layer_and_sample_year_still_requires_sequence_validation": {
+      "anyPOC_and_MAOC": 372,
+      "all3": 226
+    },
+    "years": [
+      1949.0,
+      2022.0
+    ]
+  }
+}

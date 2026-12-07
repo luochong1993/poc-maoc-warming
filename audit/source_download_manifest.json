@@ -1,0 +1,182 @@
+[
+  {
+    "path": "sources/Brunmayr2024_webfetch.txt",
+    "bytes": 100780,
+    "sha256": "dcd4e6b447582161e0ac72bfd07cc4842f41f71ae92f8f612e5a6a804115f4f9"
+  },
+  {
+    "path": "sources/Hassink1997_publisher_webfetch.txt",
+    "bytes": 21176,
+    "sha256": "c3d548ec03d4d91692ad48fa07f552201c0a35b2ab5b10235a69a22e1709624a"
+  },
+  {
+    "path": "sources/Heckman2022_gcb16023.pdf",
+    "bytes": 1668368,
+    "sha256": "e54df02ed63d70948373e127b355df1199a4713885c4c99835b19b968cea0a35"
+  },
+  {
+    "path": "sources/Heckman2022_gcb16023.txt",
+    "bytes": 159633,
+    "sha256": "354595f74a34561ae4e96a7502805ed483dc377eed6e5b2be30652a4dfe5990e"
+  },
+  {
+    "path": "sources/ISIMIP_protocol2026_webfetch.txt",
+    "bytes": 100685,
+    "sha256": "780998d6d211504cddf2d1ac0318d1951f0ef7311e1641dcd581cd7fd93ef1e2"
+  },
+  {
+    "path": "sources/ISRaD_database_files.zip",
+    "bytes": 26693117,
+    "sha256": "d37558b9aeded060619a80763cc9a29c7f15717a2aba20b434ffcca4d0a45df1"
+  },
+  {
+    "path": "sources/ISRaD_v2_2026_webfetch.txt",
+    "bytes": 100444,
+    "sha256": "574df7e0b41c4d6b44875b9e846e9867baa4da8b02e7933b2c46a95ad6c99f16"
+  },
+  {
+    "path": "sources/israd_database_page.html",
+    "bytes": 255293,
+    "sha256": "844b1db04b1c664f5afe28b36abcdb03ae60ec3dbbe6b5cff2ae745e4237aaa5"
+  },
+  {
+    "path": "sources/israd_probe/ISRaD_data_flat_fraction_v 2.9.9.2025-08-14.csv",
+    "bytes": 14850315,
+    "sha256": "f2a74f8f82196bec63e41cad281563cc10c6e77d01f2b04467c58c6ce78c3be9"
+  },
+  {
+    "path": "sources/israd_probe/ISRaD_extra_flat_fraction_v 2.9.9.2025-08-14.csv",
+    "bytes": 21546036,
+    "sha256": "ab8383f15e2a6240a93ea4469580df759edf70bc0d79f9e983b6e8b3ed6948b1"
+  },
+  {
+    "path": "sources/original_user_messages.json",
+    "bytes": 23878,
+    "sha256": "7e1225cf775cd813c8bbafe118d2c08775d46e0e3ff2322dc61b75c9db0ca858"
+  },
+  {
+    "path": "sources/original_user_messages.md",
+    "bytes": 22819,
+    "sha256": "047664eaaa262f8335600065c057d83dba1256e825fac77e9e37c62c56b38fb7"
+  },
+  {
+    "path": "sources/soilgrids_ph/checksum.sha256.txt",
+    "bytes": 564,
+    "sha256": "d62b9c4c6f509687640c2d4312d071c7e3b1444590f5734734fc9371f51b7a3e"
+  },
+  {
+    "path": "sources/transcript_around1088_raw.txt",
+    "bytes": 42224,
+    "sha256": "c1c491170e5f3bb37e3e9bfe22aa50a87ca973c2254066caa6b20c8a2e8c83e0"
+  },
+  {
+    "path": "sources/transcript_search/01M89CMCKHJQSDBCQ5CE0YEZZ5.txt",
+    "bytes": 10022,
+    "sha256": "2f838f98d7eb5b05bf7bfedab3edc85a2b6c6387bb44136607c8b9df93c62fc8"
+  },
+  {
+    "path": "sources/transcript_search/01M89CMPGRFTD0G67Z2MMVX6Z1.txt",
+    "bytes": 2104,
+    "sha256": "5eba7b02fde2a9cb8bf581e5cb3ab1ee3264d3d97b865cafd2f5167a0e501488"
+  },
+  {
+    "path": "sources/transcript_search/01M89CMPH426K4PD6KSZC4XXBE.txt",
+    "bytes": 1618,
+    "sha256": "5516d72d04f6a9a017a66896361797b5a7ab0bba77bb12df97cfca48bdac2e91"
+  },
+  {
+    "path": "sources/transcript_search/01M89CNEKH5AG85SQFXN8MPHBT.txt",
+    "bytes": 1069,
+    "sha256": "bf1007696d10fc605b0e1145790eee354d1602fc02ec64436e3b7a6e19c0f812"
+  },
+  {
+    "path": "sources/transcript_search/01M89CNEKJ15RVTYB9KSW5RHR4.txt",
+    "bytes": 973,
+    "sha256": "d54704e2de3eb87d1e62413a2c15e85bbf6778d27e2a51399c0c4c5cfe5060b9"
+  },
+  {
+    "path": "sources/transcript_search/01M89CNEKKPXNJN2BBRDS0E742.txt",
+    "bytes": 1076,
+    "sha256": "7a69f15a8f9ad7a2769cdb694353ba59f2efdcd84fe394063c6f1f15ef822732"
+  },
+  {
+    "path": "sources/transcript_search/01M89CNEKMQW74TC82RF6MVE4G.txt",
+    "bytes": 1653,
+    "sha256": "b1adb9e9aea98afbae56986d56730aaba1fc022587eaaab5fea495d98a3cd118"
+  },
+  {
+    "path": "sources/transcript_search/01M89CNEKNFZSTVP5KFJTSW9MX.txt",
+    "bytes": 1729,
+    "sha256": "89ea6f5b0376f564cffd5b97d0db3736340887ff3e6fc9b18e8d39ab315cc35e"
+  },
+  {
+    "path": "sources/transcript_search/01M89CR22C677FZ03QCJTCPPGQ.txt",
+    "bytes": 888,
+    "sha256": "1bb41b2611da47fbd3e7916c8b256bc227ecd75ca2a85672cd35d23cf499cfed"
+  },
+  {
+    "path": "sources/transcript_search/01M89CR22DEZT3G7RS83NZ5T00.txt",
+    "bytes": 1070,
+    "sha256": "4c8cb977e5205d7352d05be1ac40e26139d57a2373eb3df8bda26bff79250cca"
+  },
+  {
+    "path": "sources/transcript_search/01M89CR22EFD0FHJ29E53CBWWS.txt",
+    "bytes": 294,
+    "sha256": "8c25bbb3396c6a4f3339bdc6ad3c235498e22af642f618662c5c1067c696f2c2"
+  },
+  {
+    "path": "sources/transcript_search/01M89CR22FSQ7SGG63N6TJAYHD.txt",
+    "bytes": 1058,
+    "sha256": "6950302eed41757de4100c34be2c1f3c4c38a1ecba3e18d70752c153232230e1"
+  },
+  {
+    "path": "sources/transcript_search/01M89CR22G2Y4B647E5NRQ5CYJ.txt",
+    "bytes": 1142,
+    "sha256": "e2e64c8499129171da506efea350a84d079a3329cd4dbbbb49ac5c1b7d2976e0"
+  },
+  {
+    "path": "sources/transcript_search/01M89CR241S5S7G0NVXET2G751.txt",
+    "bytes": 934,
+    "sha256": "86b6972038a58a6fe3ac72c78e623956dd6c65c7cdc804ee3d181be102772d32"
+  },
+  {
+    "path": "sources/transcript_search/01M89D3Y5ZFDZBS3YF8TN4DQQ6.txt",
+    "bytes": 1051,
+    "sha256": "c59bea324903db7623d29098ef83b5d3bed5fd90277653a5f186cf16f6307fd9"
+  },
+  {
+    "path": "sources/transcript_search/01M89D3Y60XMSZ3E72BZ8X1M4Y.txt",
+    "bytes": 1780,
+    "sha256": "516476ebee7b54fffb121462d6462b3cd7486420d91577f7742c1f2ce3fac701"
+  },
+  {
+    "path": "sources/transcript_search/01M89D4BDAWPJV00PTD87N7GSZ.txt",
+    "bytes": 1100,
+    "sha256": "bd84ecc9cc5dae79b4373eaab149d834894dcaf9081349bbdbbccf4123f04acb"
+  },
+  {
+    "path": "sources/transcript_search/01M89D4BDC419ETQV2MG85K0M0.txt",
+    "bytes": 1065,
+    "sha256": "de7fa9e6f6644d27e31f0d89728dab16192a3d4fa8af30a43357e9c55493cf3d"
+  },
+  {
+    "path": "sources/transcript_search/01M89D4BDD2E36XXQRH2GRJ9H2.txt",
+    "bytes": 1603,
+    "sha256": "9877cc00ebcd9eb316f8cbec953a08b2c288331c5b55b46b9c9bb59223695000"
+  },
+  {
+    "path": "sources/transcript_search/all_excerpts.txt",
+    "bytes": 26063,
+    "sha256": "3e434a44f9450e0d05e88822f56333ff1db139af7869d97ecbac92a2e21cf3e5"
+  },
+  {
+    "path": "sources/user_t60_original_as_returned.json",
+    "bytes": 8682,
+    "sha256": "15a4b9986f825bebec2c7bcba8955ff1ebdf5a5032e05749b742ca737e6152d8"
+  },
+  {
+    "path": "sources/user_t60_original_as_returned.md",
+    "bytes": 8438,
+    "sha256": "ee58e593d0ad490c68d0f08a2d41f8a8421e5277c1b73c4224411d73d5807080"
+  }
+]

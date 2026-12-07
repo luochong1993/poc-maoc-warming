@@ -1,0 +1,3870 @@
+{
+  "data/fpoc_analysis.csv": {
+    "shape": [
+      9982,
+      43
+    ],
+    "columns": {
+      "source": "str",
+      "lat": "float64",
+      "lon": "float64",
+      "site_id": "str",
+      "landcover": "str",
+      "method": "str",
+      "depth_top": "float64",
+      "depth_bot": "float64",
+      "depth_mid": "float64",
+      "depth_known": "bool",
+      "year": "float64",
+      "POC": "float64",
+      "MAOC": "float64",
+      "fPOC": "float64",
+      "POC_unit": "str",
+      "CS_use": "float64",
+      "CS_source": "str",
+      "organic_soc120": "bool",
+      "in_model_grid": "bool",
+      "dup_with_sun_strict": "bool",
+      "clim_MAT": "float64",
+      "clim_DTR": "float64",
+      "clim_TSEAS": "float64",
+      "clim_MAP": "float64",
+      "clim_PSEAS": "float64",
+      "clim_PET": "float64",
+      "clim_AI": "float64",
+      "elev": "float64",
+      "glim": "float64",
+      "sg_clay_0_30": "float64",
+      "sg_silt_0_30": "float64",
+      "sg_sand_0_30": "float64",
+      "sg_cs_0_30": "float64",
+      "sg_cfvo_0_30": "float64",
+      "lc_tree": "float64",
+      "lc_shrub": "float64",
+      "lc_herb": "float64",
+      "lc_crop": "float64",
+      "lc_wetland": "float64",
+      "lc_urban": "float64",
+      "lc_snow": "float64",
+      "lc_barren": "float64",
+      "lc_water": "float64"
+    },
+    "missing": {
+      "source": 0,
+      "lat": 0,
+      "lon": 0,
+      "site_id": 0,
+      "landcover": 0,
+      "method": 0,
+      "depth_top": 0,
+      "depth_bot": 0,
+      "depth_mid": 0,
+      "depth_known": 0,
+      "year": 3250,
+      "POC": 0,
+      "MAOC": 0,
+      "fPOC": 0,
+      "POC_unit": 0,
+      "CS_use": 0,
+      "CS_source": 0,
+      "organic_soc120": 0,
+      "in_model_grid": 0,
+      "dup_with_sun_strict": 0,
+      "clim_MAT": 0,
+      "clim_DTR": 0,
+      "clim_TSEAS": 0,
+      "clim_MAP": 0,
+      "clim_PSEAS": 0,
+      "clim_PET": 0,
+      "clim_AI": 0,
+      "elev": 0,
+      "glim": 0,
+      "sg_clay_0_30": 0,
+      "sg_silt_0_30": 0,
+      "sg_sand_0_30": 0,
+      "sg_cs_0_30": 0,
+      "sg_cfvo_0_30": 0,
+      "lc_tree": 0,
+      "lc_shrub": 0,
+      "lc_herb": 0,
+      "lc_crop": 0,
+      "lc_wetland": 0,
+      "lc_urban": 0,
+      "lc_snow": 0,
+      "lc_barren": 0,
+      "lc_water": 0
+    }
+  },
+  "data/grid_silt_cs_0p5.parquet": {
+    "shape": [
+      216000,
+      17
+    ],
+    "columns": {
+      "lon": "float64",
+      "lat": "float64",
+      "sg_silt_0_30": "float32",
+      "sg_silt_30_100": "float32",
+      "sg_silt_100_200": "float32",
+      "sg_cs_0_30": "float32",
+      "sg_clay_0_30": "float32",
+      "sg_sand_0_30": "float32",
+      "sg_cfvo_0_30": "float32",
+      "sg_cs_30_100": "float32",
+      "sg_clay_30_100": "float32",
+      "sg_sand_30_100": "float32",
+      "sg_cfvo_30_100": "float32",
+      "sg_cs_100_200": "float32",
+      "sg_clay_100_200": "float32",
+      "sg_sand_100_200": "float32",
+      "sg_cfvo_100_200": "float32"
+    },
+    "missing": {
+      "lon": 0,
+      "lat": 0,
+      "sg_silt_0_30": 149101,
+      "sg_silt_30_100": 149101,
+      "sg_silt_100_200": 149101,
+      "sg_cs_0_30": 149101,
+      "sg_clay_0_30": 149101,
+      "sg_sand_0_30": 149101,
+      "sg_cfvo_0_30": 149104,
+      "sg_cs_30_100": 149101,
+      "sg_clay_30_100": 149101,
+      "sg_sand_30_100": 149101,
+      "sg_cfvo_30_100": 149104,
+      "sg_cs_100_200": 149101,
+      "sg_clay_100_200": 149101,
+      "sg_sand_100_200": 149101,
+      "sg_cfvo_100_200": 149104
+    }
+  },
+  "data/liu_with_covariates.csv": {
+    "shape": [
+      6961,
+      75
+    ],
+    "columns": {
+      "lat": "float64",
+      "lon": "float64",
+      "year": "int64",
+      "SOC": "float64",
+      "POC": "float64",
+      "MAOC": "float64",
+      "Ratio": "float64",
+      "LandCover": "str",
+      "source": "str",
+      "unit": "str",
+      "depth_cm": "str",
+      "frac_method": "str",
+      "flag_nonpos": "bool",
+      "fPOC": "float64",
+      "sum_dev": "float64",
+      "flag_sum": "bool",
+      "ratio": "float64",
+      "flag_ratio": "bool",
+      "dup_exact": "bool",
+      "MAT": "float64",
+      "MAP": "float64",
+      "clim_MAT": "float64",
+      "clim_DTR": "float64",
+      "clim_TSEAS": "float64",
+      "clim_MAP": "float64",
+      "clim_PSEAS": "float64",
+      "clim_PET": "float64",
+      "clim_AI": "float64",
+      "elev": "float64",
+      "glim": "float64",
+      "sg_clay_0_30": "float64",
+      "sg_sand_0_30": "float64",
+      "sg_cfvo_0_30": "float64",
+      "lc_tree": "float64",
+      "lc_shrub": "float64",
+      "lc_herb": "float64",
+      "lc_crop": "float64",
+      "lc_wetland": "float64",
+      "lc_urban": "float64",
+      "lc_snow": "float64",
+      "lc_barren": "float64",
+      "lc_water": "float64",
+      "ndep_1980_2014": "float64",
+      "npp": "float64",
+      "sgSOC_0_30": "float64",
+      "sgOCS_0_30": "float64",
+      "age_0_30": "float64",
+      "sg_silt_0_30": "float64",
+      "sg_silt_30_100": "float64",
+      "sg_silt_100_200": "float64",
+      "sg_cs_0_30": "float64",
+      "sg_cs_30_100": "float64",
+      "sg_clay_30_100": "float64",
+      "sg_sand_30_100": "float64",
+      "sg_cfvo_30_100": "float64",
+      "sg_cs_100_200": "float64",
+      "sg_clay_100_200": "float64",
+      "sg_sand_100_200": "float64",
+      "sg_cfvo_100_200": "float64",
+      "grid_idx": "int64",
+      "in_0p5_grid": "bool",
+      "landcover": "str",
+      "site_id": "str",
+      "method": "str",
+      "depth_top": "float64",
+      "depth_bot": "float64",
+      "depth_mid": "float64",
+      "depth_known": "bool",
+      "POC_unit": "str",
+      "CS_use": "float64",
+      "CS_source": "str",
+      "organic_soc120": "bool",
+      "in_model_grid": "bool",
+      "_k": "str",
+      "dup_with_sun_strict": "bool"
+    },
+    "missing": {
+      "lat": 0,
+      "lon": 0,
+      "year": 0,
+      "SOC": 0,
+      "POC": 0,
+      "MAOC": 0,
+      "Ratio": 0,
+      "LandCover": 0,
+      "source": 0,
+      "unit": 0,
+      "depth_cm": 0,
+      "frac_method": 0,
+      "flag_nonpos": 0,
+      "fPOC": 0,
+      "sum_dev": 0,
+      "flag_sum": 0,
+      "ratio": 0,
+      "flag_ratio": 0,
+      "dup_exact": 0,
+      "MAT": 0,
+      "MAP": 0,
+      "clim_MAT": 0,
+      "clim_DTR": 0,
+      "clim_TSEAS": 0,
+      "clim_MAP": 0,
+      "clim_PSEAS": 0,
+      "clim_PET": 0,
+      "clim_AI": 0,
+      "elev": 0,
+      "glim": 0,
+      "sg_clay_0_30": 0,
+      "sg_sand_0_30": 0,
+      "sg_cfvo_0_30": 0,
+      "lc_tree": 0,
+      "lc_shrub": 0,
+      "lc_herb": 0,
+      "lc_crop": 0,
+      "lc_wetland": 0,
+      "lc_urban": 0,
+      "lc_snow": 0,
+      "lc_barren": 0,
+      "lc_water": 0,
+      "ndep_1980_2014": 0,
+      "npp": 0,
+      "sgSOC_0_30": 0,
+      "sgOCS_0_30": 0,
+      "age_0_30": 40,
+      "sg_silt_0_30": 0,
+      "sg_silt_30_100": 0,
+      "sg_silt_100_200": 0,
+      "sg_cs_0_30": 0,
+      "sg_cs_30_100": 0,
+      "sg_clay_30_100": 0,
+      "sg_sand_30_100": 0,
+      "sg_cfvo_30_100": 0,
+      "sg_cs_100_200": 0,
+      "sg_clay_100_200": 0,
+      "sg_sand_100_200": 0,
+      "sg_cfvo_100_200": 0,
+      "grid_idx": 0,
+      "in_0p5_grid": 0,
+      "landcover": 0,
+      "site_id": 0,
+      "method": 0,
+      "depth_top": 0,
+      "depth_bot": 0,
+      "depth_mid": 0,
+      "depth_known": 0,
+      "POC_unit": 0,
+      "CS_use": 0,
+      "CS_source": 0,
+      "organic_soc120": 0,
+      "in_model_grid": 0,
+      "_k": 0,
+      "dup_with_sun_strict": 0
+    }
+  },
+  "data/sun_mineral_analysis.csv": {
+    "shape": [
+      3250,
+      95
+    ],
+    "columns": {
+      "NO": "int64",
+      "Latitude": "float64",
+      "Longitude": "float64",
+      "Vegetation": "str",
+      "Elevation": "float64",
+      "AI": "float64",
+      "MAP": "float64",
+      "MAT": "float64",
+      "pH": "float64",
+      "NPP": "float64",
+      "CEC": "float64",
+      "N_deposition": "float64",
+      "TSeasonality": "float64",
+      "PSeasonality": "float64",
+      "LAI": "float64",
+      "TP": "float64",
+      "Bulk.density": "float64",
+      "CS": "float64",
+      "Calyactivity1": "str",
+      "ET": "float64",
+      "depth_top": "float64",
+      "depth_bot": "float64",
+      "Thickness": "float64",
+      "POC": "float64",
+      "POCstock": "float64",
+      "POCstock30": "float64",
+      "fPOC": "float64",
+      "method": "str",
+      "SOC": "float64",
+      "SOCstock": "float64",
+      "C recovery": "float64",
+      "Publication": "str",
+      "MAOC": "float64",
+      "MAOC_hat": "float64",
+      "maoc_align_relerr": "float64",
+      "fPOC_pm": "float64",
+      "ratio": "float64",
+      "depth_mid": "float64",
+      "MAT_wc10": "float64",
+      "MAP_wc10": "float64",
+      "TS": "float64",
+      "PS": "float64",
+      "clim_MAT": "float64",
+      "clim_DTR": "float64",
+      "clim_TSEAS": "float64",
+      "clim_MAP": "float64",
+      "clim_PSEAS": "float64",
+      "clim_PET": "float64",
+      "clim_AI": "float64",
+      "elev": "float64",
+      "glim": "float64",
+      "sg_clay_0_30": "float64",
+      "sg_sand_0_30": "float64",
+      "sg_cfvo_0_30": "float64",
+      "lc_tree": "float64",
+      "lc_shrub": "float64",
+      "lc_herb": "float64",
+      "lc_crop": "float64",
+      "lc_wetland": "float64",
+      "lc_urban": "float64",
+      "lc_snow": "float64",
+      "lc_barren": "float64",
+      "lc_water": "float64",
+      "ndep_1980_2014": "float64",
+      "npp": "float64",
+      "sgSOC_0_30": "float64",
+      "sgOCS_0_30": "float64",
+      "age_0_30": "float64",
+      "sg_silt_0_30": "float64",
+      "sg_silt_30_100": "float64",
+      "sg_silt_100_200": "float64",
+      "sg_cs_0_30": "float64",
+      "sg_cs_30_100": "float64",
+      "sg_clay_30_100": "float64",
+      "sg_sand_30_100": "float64",
+      "sg_cfvo_30_100": "float64",
+      "sg_cs_100_200": "float64",
+      "sg_clay_100_200": "float64",
+      "sg_sand_100_200": "float64",
+      "sg_cfvo_100_200": "float64",
+      "grid_idx": "int64",
+      "in_0p5_grid": "bool",
+      "source": "str",
+      "landcover": "str",
+      "site_id": "str",
+      "organic_soc120": "bool",
+      "POC_unit": "str",
+      "georgiou_beta": "float64",
+      "MOCmax_g_kg": "float64",
+      "MAOC_deficit_g_kg": "float64",
+      "MAOC_saturation": "float64",
+      "MAOC_oversaturated": "bool",
+      "CS_source": "str",
+      "CS_use": "float64",
+      "in_model_grid": "bool"
+    },
+    "missing": {
+      "NO": 0,
+      "Latitude": 0,
+      "Longitude": 0,
+      "Vegetation": 0,
+      "Elevation": 0,
+      "AI": 0,
+      "MAP": 0,
+      "MAT": 0,
+      "pH": 0,
+      "NPP": 0,
+      "CEC": 0,
+      "N_deposition": 0,
+      "TSeasonality": 0,
+      "PSeasonality": 0,
+      "LAI": 0,
+      "TP": 1,
+      "Bulk.density": 0,
+      "CS": 0,
+      "Calyactivity1": 5,
+      "ET": 0,
+      "depth_top": 0,
+      "depth_bot": 0,
+      "Thickness": 0,
+      "POC": 0,
+      "POCstock": 0,
+      "POCstock30": 0,
+      "fPOC": 0,
+      "method": 0,
+      "SOC": 0,
+      "SOCstock": 0,
+      "C recovery": 0,
+      "Publication": 0,
+      "MAOC": 0,
+      "MAOC_hat": 0,
+      "maoc_align_relerr": 0,
+      "fPOC_pm": 0,
+      "ratio": 0,
+      "depth_mid": 0,
+      "MAT_wc10": 5,
+      "MAP_wc10": 5,
+      "TS": 5,
+      "PS": 5,
+      "clim_MAT": 0,
+      "clim_DTR": 0,
+      "clim_TSEAS": 0,
+      "clim_MAP": 0,
+      "clim_PSEAS": 0,
+      "clim_PET": 0,
+      "clim_AI": 0,
+      "elev": 0,
+      "glim": 0,
+      "sg_clay_0_30": 0,
+      "sg_sand_0_30": 0,
+      "sg_cfvo_0_30": 0,
+      "lc_tree": 0,
+      "lc_shrub": 0,
+      "lc_herb": 0,
+      "lc_crop": 0,
+      "lc_wetland": 0,
+      "lc_urban": 0,
+      "lc_snow": 0,
+      "lc_barren": 0,
+      "lc_water": 0,
+      "ndep_1980_2014": 0,
+      "npp": 0,
+      "sgSOC_0_30": 0,
+      "sgOCS_0_30": 0,
+      "age_0_30": 88,
+      "sg_silt_0_30": 0,
+      "sg_silt_30_100": 0,
+      "sg_silt_100_200": 0,
+      "sg_cs_0_30": 0,
+      "sg_cs_30_100": 0,
+      "sg_clay_30_100": 0,
+      "sg_sand_30_100": 0,
+      "sg_cfvo_30_100": 0,
+      "sg_cs_100_200": 0,
+      "sg_clay_100_200": 0,
+      "sg_sand_100_200": 0,
+      "sg_cfvo_100_200": 0,
+      "grid_idx": 0,
+      "in_0p5_grid": 0,
+      "source": 0,
+      "landcover": 0,
+      "site_id": 0,
+      "organic_soc120": 0,
+      "POC_unit": 0,
+      "georgiou_beta": 5,
+      "MOCmax_g_kg": 5,
+      "MAOC_deficit_g_kg": 5,
+      "MAOC_saturation": 5,
+      "MAOC_oversaturated": 0,
+      "CS_source": 0,
+      "CS_use": 0,
+      "in_model_grid": 0
+    }
+  },
+  "data/sun_organic_sensitivity.csv": {
+    "shape": [
+      7,
+      95
+    ],
+    "columns": {
+      "NO": "int64",
+      "Latitude": "float64",
+      "Longitude": "float64",
+      "Vegetation": "str",
+      "Elevation": "float64",
+      "AI": "float64",
+      "MAP": "float64",
+      "MAT": "float64",
+      "pH": "float64",
+      "NPP": "float64",
+      "CEC": "float64",
+      "N_deposition": "float64",
+      "TSeasonality": "float64",
+      "PSeasonality": "float64",
+      "LAI": "float64",
+      "TP": "float64",
+      "Bulk.density": "float64",
+      "CS": "float64",
+      "Calyactivity1": "str",
+      "ET": "float64",
+      "depth_top": "float64",
+      "depth_bot": "float64",
+      "Thickness": "float64",
+      "POC": "float64",
+      "POCstock": "float64",
+      "POCstock30": "float64",
+      "fPOC": "float64",
+      "method": "str",
+      "SOC": "float64",
+      "SOCstock": "float64",
+      "C recovery": "float64",
+      "Publication": "str",
+      "MAOC": "float64",
+      "MAOC_hat": "float64",
+      "maoc_align_relerr": "float64",
+      "fPOC_pm": "float64",
+      "ratio": "float64",
+      "depth_mid": "float64",
+      "MAT_wc10": "float64",
+      "MAP_wc10": "float64",
+      "TS": "float64",
+      "PS": "float64",
+      "clim_MAT": "float64",
+      "clim_DTR": "float64",
+      "clim_TSEAS": "float64",
+      "clim_MAP": "float64",
+      "clim_PSEAS": "float64",
+      "clim_PET": "float64",
+      "clim_AI": "float64",
+      "elev": "float64",
+      "glim": "float64",
+      "sg_clay_0_30": "float64",
+      "sg_sand_0_30": "float64",
+      "sg_cfvo_0_30": "float64",
+      "lc_tree": "float64",
+      "lc_shrub": "float64",
+      "lc_herb": "float64",
+      "lc_crop": "float64",
+      "lc_wetland": "float64",
+      "lc_urban": "float64",
+      "lc_snow": "float64",
+      "lc_barren": "float64",
+      "lc_water": "float64",
+      "ndep_1980_2014": "float64",
+      "npp": "float64",
+      "sgSOC_0_30": "float64",
+      "sgOCS_0_30": "float64",
+      "age_0_30": "float64",
+      "sg_silt_0_30": "float64",
+      "sg_silt_30_100": "float64",
+      "sg_silt_100_200": "float64",
+      "sg_cs_0_30": "float64",
+      "sg_cs_30_100": "float64",
+      "sg_clay_30_100": "float64",
+      "sg_sand_30_100": "float64",
+      "sg_cfvo_30_100": "float64",
+      "sg_cs_100_200": "float64",
+      "sg_clay_100_200": "float64",
+      "sg_sand_100_200": "float64",
+      "sg_cfvo_100_200": "float64",
+      "grid_idx": "int64",
+      "in_0p5_grid": "bool",
+      "source": "str",
+      "landcover": "str",
+      "site_id": "str",
+      "organic_soc120": "bool",
+      "POC_unit": "str",
+      "georgiou_beta": "float64",
+      "MOCmax_g_kg": "float64",
+      "MAOC_deficit_g_kg": "float64",
+      "MAOC_saturation": "float64",
+      "MAOC_oversaturated": "bool",
+      "CS_source": "str",
+      "CS_use": "float64",
+      "in_model_grid": "bool"
+    },
+    "missing": {
+      "NO": 0,
+      "Latitude": 0,
+      "Longitude": 0,
+      "Vegetation": 0,
+      "Elevation": 0,
+      "AI": 0,
+      "MAP": 0,
+      "MAT": 0,
+      "pH": 0,
+      "NPP": 0,
+      "CEC": 0,
+      "N_deposition": 0,
+      "TSeasonality": 0,
+      "PSeasonality": 0,
+      "LAI": 0,
+      "TP": 1,
+      "Bulk.density": 0,
+      "CS": 0,
+      "Calyactivity1": 0,
+      "ET": 0,
+      "depth_top": 0,
+      "depth_bot": 0,
+      "Thickness": 0,
+      "POC": 0,
+      "POCstock": 0,
+      "POCstock30": 0,
+      "fPOC": 0,
+      "method": 0,
+      "SOC": 0,
+      "SOCstock": 0,
+      "C recovery": 0,
+      "Publication": 0,
+      "MAOC": 0,
+      "MAOC_hat": 0,
+      "maoc_align_relerr": 0,
+      "fPOC_pm": 0,
+      "ratio": 0,
+      "depth_mid": 0,
+      "MAT_wc10": 0,
+      "MAP_wc10": 0,
+      "TS": 0,
+      "PS": 0,
+      "clim_MAT": 0,
+      "clim_DTR": 0,
+      "clim_TSEAS": 0,
+      "clim_MAP": 0,
+      "clim_PSEAS": 0,
+      "clim_PET": 0,
+      "clim_AI": 0,
+      "elev": 0,
+      "glim": 0,
+      "sg_clay_0_30": 0,
+      "sg_sand_0_30": 0,
+      "sg_cfvo_0_30": 0,
+      "lc_tree": 0,
+      "lc_shrub": 0,
+      "lc_herb": 0,
+      "lc_crop": 0,
+      "lc_wetland": 0,
+      "lc_urban": 0,
+      "lc_snow": 0,
+      "lc_barren": 0,
+      "lc_water": 0,
+      "ndep_1980_2014": 0,
+      "npp": 0,
+      "sgSOC_0_30": 0,
+      "sgOCS_0_30": 0,
+      "age_0_30": 3,
+      "sg_silt_0_30": 0,
+      "sg_silt_30_100": 0,
+      "sg_silt_100_200": 0,
+      "sg_cs_0_30": 0,
+      "sg_cs_30_100": 0,
+      "sg_clay_30_100": 0,
+      "sg_sand_30_100": 0,
+      "sg_cfvo_30_100": 0,
+      "sg_cs_100_200": 0,
+      "sg_clay_100_200": 0,
+      "sg_sand_100_200": 0,
+      "sg_cfvo_100_200": 0,
+      "grid_idx": 0,
+      "in_0p5_grid": 0,
+      "source": 0,
+      "landcover": 0,
+      "site_id": 0,
+      "organic_soc120": 0,
+      "POC_unit": 0,
+      "georgiou_beta": 0,
+      "MOCmax_g_kg": 0,
+      "MAOC_deficit_g_kg": 0,
+      "MAOC_saturation": 0,
+      "MAOC_oversaturated": 0,
+      "CS_source": 0,
+      "CS_use": 0,
+      "in_model_grid": 0
+    }
+  },
+  "data/sun_with_covariates.csv": {
+    "shape": [
+      3261,
+      95
+    ],
+    "columns": {
+      "NO": "int64",
+      "Latitude": "float64",
+      "Longitude": "float64",
+      "Vegetation": "str",
+      "Elevation": "float64",
+      "AI": "float64",
+      "MAP": "float64",
+      "MAT": "float64",
+      "pH": "float64",
+      "NPP": "float64",
+      "CEC": "float64",
+      "N_deposition": "float64",
+      "TSeasonality": "float64",
+      "PSeasonality": "float64",
+      "LAI": "float64",
+      "TP": "float64",
+      "Bulk.density": "float64",
+      "CS": "float64",
+      "Calyactivity1": "str",
+      "ET": "float64",
+      "depth_top": "float64",
+      "depth_bot": "float64",
+      "Thickness": "float64",
+      "POC": "float64",
+      "POCstock": "float64",
+      "POCstock30": "float64",
+      "fPOC": "float64",
+      "method": "str",
+      "SOC": "float64",
+      "SOCstock": "float64",
+      "C recovery": "float64",
+      "Publication": "str",
+      "MAOC": "float64",
+      "MAOC_hat": "float64",
+      "maoc_align_relerr": "float64",
+      "fPOC_pm": "float64",
+      "ratio": "float64",
+      "depth_mid": "float64",
+      "MAT_wc10": "float64",
+      "MAP_wc10": "float64",
+      "TS": "float64",
+      "PS": "float64",
+      "clim_MAT": "float64",
+      "clim_DTR": "float64",
+      "clim_TSEAS": "float64",
+      "clim_MAP": "float64",
+      "clim_PSEAS": "float64",
+      "clim_PET": "float64",
+      "clim_AI": "float64",
+      "elev": "float64",
+      "glim": "float64",
+      "sg_clay_0_30": "float64",
+      "sg_sand_0_30": "float64",
+      "sg_cfvo_0_30": "float64",
+      "lc_tree": "float64",
+      "lc_shrub": "float64",
+      "lc_herb": "float64",
+      "lc_crop": "float64",
+      "lc_wetland": "float64",
+      "lc_urban": "float64",
+      "lc_snow": "float64",
+      "lc_barren": "float64",
+      "lc_water": "float64",
+      "ndep_1980_2014": "float64",
+      "npp": "float64",
+      "sgSOC_0_30": "float64",
+      "sgOCS_0_30": "float64",
+      "age_0_30": "float64",
+      "sg_silt_0_30": "float64",
+      "sg_silt_30_100": "float64",
+      "sg_silt_100_200": "float64",
+      "sg_cs_0_30": "float64",
+      "sg_cs_30_100": "float64",
+      "sg_clay_30_100": "float64",
+      "sg_sand_30_100": "float64",
+      "sg_cfvo_30_100": "float64",
+      "sg_cs_100_200": "float64",
+      "sg_clay_100_200": "float64",
+      "sg_sand_100_200": "float64",
+      "sg_cfvo_100_200": "float64",
+      "grid_idx": "int64",
+      "in_0p5_grid": "bool",
+      "source": "str",
+      "landcover": "str",
+      "site_id": "str",
+      "organic_soc120": "bool",
+      "POC_unit": "str",
+      "georgiou_beta": "float64",
+      "MOCmax_g_kg": "float64",
+      "MAOC_deficit_g_kg": "float64",
+      "MAOC_saturation": "float64",
+      "MAOC_oversaturated": "bool",
+      "CS_source": "str",
+      "CS_use": "float64",
+      "in_model_grid": "bool"
+    },
+    "missing": {
+      "NO": 0,
+      "Latitude": 0,
+      "Longitude": 0,
+      "Vegetation": 0,
+      "Elevation": 0,
+      "AI": 0,
+      "MAP": 0,
+      "MAT": 0,
+      "pH": 0,
+      "NPP": 4,
+      "CEC": 4,
+      "N_deposition": 0,
+      "TSeasonality": 4,
+      "PSeasonality": 4,
+      "LAI": 4,
+      "TP": 6,
+      "Bulk.density": 0,
+      "CS": 0,
+      "Calyactivity1": 9,
+      "ET": 0,
+      "depth_top": 0,
+      "depth_bot": 0,
+      "Thickness": 0,
+      "POC": 0,
+      "POCstock": 0,
+      "POCstock30": 0,
+      "fPOC": 0,
+      "method": 0,
+      "SOC": 0,
+      "SOCstock": 0,
+      "C recovery": 0,
+      "Publication": 0,
+      "MAOC": 0,
+      "MAOC_hat": 0,
+      "maoc_align_relerr": 0,
+      "fPOC_pm": 0,
+      "ratio": 0,
+      "depth_mid": 0,
+      "MAT_wc10": 5,
+      "MAP_wc10": 5,
+      "TS": 5,
+      "PS": 5,
+      "clim_MAT": 4,
+      "clim_DTR": 4,
+      "clim_TSEAS": 4,
+      "clim_MAP": 4,
+      "clim_PSEAS": 4,
+      "clim_PET": 4,
+      "clim_AI": 4,
+      "elev": 4,
+      "glim": 4,
+      "sg_clay_0_30": 4,
+      "sg_sand_0_30": 4,
+      "sg_cfvo_0_30": 4,
+      "lc_tree": 4,
+      "lc_shrub": 4,
+      "lc_herb": 4,
+      "lc_crop": 4,
+      "lc_wetland": 4,
+      "lc_urban": 4,
+      "lc_snow": 4,
+      "lc_barren": 4,
+      "lc_water": 4,
+      "ndep_1980_2014": 4,
+      "npp": 4,
+      "sgSOC_0_30": 4,
+      "sgOCS_0_30": 4,
+      "age_0_30": 95,
+      "sg_silt_0_30": 4,
+      "sg_silt_30_100": 4,
+      "sg_silt_100_200": 4,
+      "sg_cs_0_30": 4,
+      "sg_cs_30_100": 4,
+      "sg_clay_30_100": 4,
+      "sg_sand_30_100": 4,
+      "sg_cfvo_30_100": 4,
+      "sg_cs_100_200": 4,
+      "sg_clay_100_200": 4,
+      "sg_sand_100_200": 4,
+      "sg_cfvo_100_200": 4,
+      "grid_idx": 0,
+      "in_0p5_grid": 0,
+      "source": 0,
+      "landcover": 0,
+      "site_id": 0,
+      "organic_soc120": 0,
+      "POC_unit": 0,
+      "georgiou_beta": 9,
+      "MOCmax_g_kg": 9,
+      "MAOC_deficit_g_kg": 9,
+      "MAOC_saturation": 9,
+      "MAOC_oversaturated": 0,
+      "CS_source": 0,
+      "CS_use": 0,
+      "in_model_grid": 0
+    }
+  },
+  "sun_numeric_summary": {
+    "depth_top": {
+      "count": 3250.0,
+      "mean": 0.08271076923076923,
+      "std": 1.051245464294509,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 25.58
+    },
+    "depth_bot": {
+      "count": 3250.0,
+      "mean": 13.64041575092308,
+      "std": 7.083694699697089,
+      "min": 1.0,
+      "25%": 10.0,
+      "50%": 10.0,
+      "75%": 20.0,
+      "max": 30.0
+    },
+    "depth_mid": {
+      "count": 3250.0,
+      "mean": 6.861563260076922,
+      "std": 3.621553372752331,
+      "min": 0.5,
+      "25%": 5.0,
+      "50%": 5.0,
+      "75%": 10.0,
+      "max": 26.745
+    },
+    "POC": {
+      "count": 3250.0,
+      "mean": 11.081806186462462,
+      "std": 13.972951711261782,
+      "min": 0.121610673,
+      "25%": 2.624602298,
+      "50%": 5.531113937000001,
+      "75%": 13.651286132500001,
+      "max": 99.21464
+    },
+    "MAOC": {
+      "count": 3250.0,
+      "mean": 16.409554278854152,
+      "std": 14.65553091101227,
+      "min": 0.085255223,
+      "25%": 6.5212545,
+      "50%": 11.552603775,
+      "75%": 21.10564,
+      "max": 91.62931
+    },
+    "SOC": {
+      "count": 3250.0,
+      "mean": 28.031325031699385,
+      "std": 23.79370582142566,
+      "min": 0.77175,
+      "25%": 10.5864227175,
+      "50%": 19.805645,
+      "75%": 37.2367026075,
+      "max": 119.51
+    },
+    "CS": {
+      "count": 3250.0,
+      "mean": 53.59645043466862,
+      "std": 23.01982122784743,
+      "min": 0.49,
+      "25%": 36.0,
+      "50%": 57.0,
+      "75%": 71.0,
+      "max": 99.873
+    },
+    "pH": {
+      "count": 3250.0,
+      "mean": 6.077379071299693,
+      "std": 1.3205084267280656,
+      "min": 3.2,
+      "25%": 5.1,
+      "50%": 6.09,
+      "75%": 7.12,
+      "max": 9.85
+    },
+    "clim_PET": {
+      "count": 3250.0,
+      "mean": 1011.5678186893402,
+      "std": 375.9227777993169,
+      "min": 57.33736857522894,
+      "25%": 665.7762407688647,
+      "50%": 1005.5669642462448,
+      "75%": 1323.207572968281,
+      "max": 2203.7324408463423
+    },
+    "clim_AI": {
+      "count": 3250.0,
+      "mean": 0.9355094221250303,
+      "std": 0.5180241476482168,
+      "min": 0.0051112313956592,
+      "25%": 0.5454549130988101,
+      "50%": 0.9608904450764072,
+      "75%": 1.2234490099934834,
+      "max": 5.212431367615136
+    },
+    "npp": {
+      "count": 3250.0,
+      "mean": 567.8090618767371,
+      "std": 284.29531947127685,
+      "min": 2.8360300064086914,
+      "25%": 364.16123962402344,
+      "50%": 591.4166870117188,
+      "75%": 726.9304809570312,
+      "max": 1513.852294921875
+    }
+  },
+  "sun_depth_intervals": [
+    {
+      "depth_top": 0.0,
+      "depth_bot": 1.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 2.0,
+      "n": 4,
+      "sites": 4
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 2.5,
+      "n": 11,
+      "sites": 3
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 3.0,
+      "n": 12,
+      "sites": 6
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 4.0,
+      "n": 6,
+      "sites": 5
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 5.0,
+      "n": 405,
+      "sites": 224
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 6.0,
+      "n": 8,
+      "sites": 5
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 6.87,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 7.0,
+      "n": 4,
+      "sites": 4
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 7.5,
+      "n": 269,
+      "sites": 254
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 7.857142857,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 8.0,
+      "n": 13,
+      "sites": 13
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 8.428571429,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 9.0,
+      "n": 4,
+      "sites": 4
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 9.111111111,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 9.125,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 9.142857143,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 9.5,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 10.0,
+      "n": 1087,
+      "sites": 657
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 10.25,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 10.28571429,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 10.4,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 10.42857143,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 11.0,
+      "n": 4,
+      "sites": 4
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 11.14285714,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 11.28571429,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 11.42857143,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 11.71428571,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 11.85714286,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 12.0,
+      "n": 5,
+      "sites": 5
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 12.25,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 12.3,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 12.5,
+      "n": 2,
+      "sites": 2
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 12.55555556,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 12.6,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 12.625,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.0,
+      "n": 3,
+      "sites": 3
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.125,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.22222222,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.26,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.375,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.55555556,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.625,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 13.83333333,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 14.0,
+      "n": 6,
+      "sites": 5
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 14.25,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 14.28571429,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 14.42857143,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 14.55555556,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 14.85714286,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 15.0,
+      "n": 319,
+      "sites": 70
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 16.0,
+      "n": 2,
+      "sites": 2
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 17.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 18.0,
+      "n": 2,
+      "sites": 2
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 19.0,
+      "n": 2,
+      "sites": 2
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 20.0,
+      "n": 746,
+      "sites": 496
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 21.0,
+      "n": 2,
+      "sites": 2
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 25.0,
+      "n": 20,
+      "sites": 9
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 25.54,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 26.0,
+      "n": 2,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 27.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 28.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 0.0,
+      "depth_bot": 30.0,
+      "n": 247,
+      "sites": 150
+    },
+    {
+      "depth_top": 2.0,
+      "depth_bot": 12.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 3.0,
+      "depth_bot": 17.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 4.0,
+      "depth_bot": 20.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 4.1,
+      "depth_bot": 8.7,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 5.0,
+      "depth_bot": 10.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 5.0,
+      "depth_bot": 20.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 5.0,
+      "depth_bot": 30.0,
+      "n": 4,
+      "sites": 4
+    },
+    {
+      "depth_top": 6.3,
+      "depth_bot": 27.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 7.0,
+      "depth_bot": 20.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 8.5,
+      "depth_bot": 17.5,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 10.0,
+      "depth_bot": 20.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 10.0,
+      "depth_bot": 22.0,
+      "n": 2,
+      "sites": 2
+    },
+    {
+      "depth_top": 10.0,
+      "depth_bot": 30.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 12.58,
+      "depth_bot": 14.25,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 12.67,
+      "depth_bot": 16.33,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 12.75,
+      "depth_bot": 15.5,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 13.33,
+      "depth_bot": 16.42,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 14.67,
+      "depth_bot": 17.0,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 15.33,
+      "depth_bot": 17.67,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 16.75,
+      "depth_bot": 18.75,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 19.17,
+      "depth_bot": 21.83,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 21.08,
+      "depth_bot": 22.42,
+      "n": 1,
+      "sites": 1
+    },
+    {
+      "depth_top": 25.58,
+      "depth_bot": 27.91,
+      "n": 1,
+      "sites": 1
+    }
+  ],
+  "sun_depth_support": {
+    "mid_in_0_5": {
+      "rows": 744,
+      "sites": 524
+    },
+    "mid_in_5_15": {
+      "rows": 2244,
+      "sites": 1279
+    },
+    "mid_in_15_30": {
+      "rows": 262,
+      "sites": 163
+    },
+    "mid_in_30_1000": {
+      "rows": 0,
+      "sites": 0
+    }
+  },
+  "sun_method": {
+    "particle_size": 2458,
+    "particle_size+density": 406,
+    "density": 386
+  },
+  "sun_landcover": {
+    "cropland": 1149,
+    "forest": 1127,
+    "grassland": 692,
+    "shrubland": 261,
+    "tundra": 21
+  },
+  "sun_Calyactivity1": {
+    "HM": 2583,
+    "LM": 662,
+    "NaN": 5
+  },
+  "models/oof_MAOC_Sun_mineral.csv": {
+    "shape": [
+      3250,
+      9
+    ],
+    "columns": {
+      "source": "str",
+      "site_id": "str",
+      "lat": "float64",
+      "lon": "float64",
+      "landcover": "str",
+      "method": "str",
+      "y": "float64",
+      "oof": "float64",
+      "full_pred": "float64"
+    },
+    "missing": {
+      "source": 0,
+      "site_id": 0,
+      "lat": 0,
+      "lon": 0,
+      "landcover": 0,
+      "method": 0,
+      "y": 0,
+      "oof": 0,
+      "full_pred": 0
+    }
+  },
+  "models/oof_MAOC_incl_organic.csv": {
+    "shape": [
+      3257,
+      9
+    ],
+    "columns": {
+      "source": "str",
+      "site_id": "str",
+      "lat": "float64",
+      "lon": "float64",
+      "landcover": "str",
+      "method": "str",
+      "y": "float64",
+      "oof": "float64",
+      "full_pred": "float64"
+    },
+    "missing": {
+      "source": 0,
+      "site_id": 0,
+      "lat": 0,
+      "lon": 0,
+      "landcover": 0,
+      "method": 0,
+      "y": 0,
+      "oof": 0,
+      "full_pred": 0
+    }
+  },
+  "models/oof_POC_Sun_mineral.csv": {
+    "shape": [
+      3250,
+      9
+    ],
+    "columns": {
+      "source": "str",
+      "site_id": "str",
+      "lat": "float64",
+      "lon": "float64",
+      "landcover": "str",
+      "method": "str",
+      "y": "float64",
+      "oof": "float64",
+      "full_pred": "float64"
+    },
+    "missing": {
+      "source": 0,
+      "site_id": 0,
+      "lat": 0,
+      "lon": 0,
+      "landcover": 0,
+      "method": 0,
+      "y": 0,
+      "oof": 0,
+      "full_pred": 0
+    }
+  },
+  "models/oof_POC_incl_organic.csv": {
+    "shape": [
+      3257,
+      9
+    ],
+    "columns": {
+      "source": "str",
+      "site_id": "str",
+      "lat": "float64",
+      "lon": "float64",
+      "landcover": "str",
+      "method": "str",
+      "y": "float64",
+      "oof": "float64",
+      "full_pred": "float64"
+    },
+    "missing": {
+      "source": 0,
+      "site_id": 0,
+      "lat": 0,
+      "lon": 0,
+      "landcover": 0,
+      "method": 0,
+      "y": 0,
+      "oof": 0,
+      "full_pred": 0
+    }
+  },
+  "models/oof_fPOC_Sun_only.csv": {
+    "shape": [
+      3250,
+      3
+    ],
+    "columns": {
+      "site_id": "str",
+      "y": "float64",
+      "oof": "float64"
+    },
+    "missing": {
+      "site_id": 0,
+      "y": 0,
+      "oof": 0
+    }
+  },
+  "models/oof_fPOC_merged.csv": {
+    "shape": [
+      9982,
+      9
+    ],
+    "columns": {
+      "source": "str",
+      "site_id": "str",
+      "lat": "float64",
+      "lon": "float64",
+      "landcover": "str",
+      "method": "str",
+      "y": "float64",
+      "oof": "float64",
+      "full_pred": "float64"
+    },
+    "missing": {
+      "source": 0,
+      "site_id": 0,
+      "lat": 0,
+      "lon": 0,
+      "landcover": 0,
+      "method": 0,
+      "y": 0,
+      "oof": 0,
+      "full_pred": 0
+    }
+  },
+  "models/organic_mineral_model_predictions.csv": {
+    "shape": [
+      7,
+      8
+    ],
+    "columns": {
+      "lat": "float64",
+      "lon": "float64",
+      "SOC": "float64",
+      "POC": "float64",
+      "MAOC": "float64",
+      "site_id": "str",
+      "POC_pred": "float64",
+      "MAOC_pred": "float64"
+    },
+    "missing": {
+      "lat": 0,
+      "lon": 0,
+      "SOC": 0,
+      "POC": 0,
+      "MAOC": 0,
+      "site_id": 0,
+      "POC_pred": 0,
+      "MAOC_pred": 0
+    }
+  },
+  "models/shap_MAOC_Sun_mineral.csv": {
+    "shape": [
+      17,
+      2
+    ],
+    "columns": {
+      "feature": "str",
+      "mean_abs_shap": "float64"
+    },
+    "missing": {
+      "feature": 0,
+      "mean_abs_shap": 0
+    }
+  },
+  "models/shap_MAOC_incl_organic.csv": {
+    "shape": [
+      17,
+      2
+    ],
+    "columns": {
+      "feature": "str",
+      "mean_abs_shap": "float64"
+    },
+    "missing": {
+      "feature": 0,
+      "mean_abs_shap": 0
+    }
+  },
+  "models/shap_POC_Sun_mineral.csv": {
+    "shape": [
+      17,
+      2
+    ],
+    "columns": {
+      "feature": "str",
+      "mean_abs_shap": "float64"
+    },
+    "missing": {
+      "feature": 0,
+      "mean_abs_shap": 0
+    }
+  },
+  "models/shap_POC_incl_organic.csv": {
+    "shape": [
+      17,
+      2
+    ],
+    "columns": {
+      "feature": "str",
+      "mean_abs_shap": "float64"
+    },
+    "missing": {
+      "feature": 0,
+      "mean_abs_shap": 0
+    }
+  },
+  "models/shap_beeswarm_MAOC_Sun_mineral.npz": {
+    "shap_values": {
+      "shape": [
+        3250,
+        17
+      ],
+      "dtype": "float32"
+    },
+    "features": {
+      "shape": [
+        3250,
+        17
+      ],
+      "dtype": "float32"
+    },
+    "feature_names": {
+      "shape": [
+        17
+      ],
+      "dtype": "object"
+    },
+    "log_y": {
+      "shape": [],
+      "dtype": "bool"
+    }
+  },
+  "models/shap_beeswarm_POC_Sun_mineral.npz": {
+    "shap_values": {
+      "shape": [
+        3250,
+        17
+      ],
+      "dtype": "float32"
+    },
+    "features": {
+      "shape": [
+        3250,
+        17
+      ],
+      "dtype": "float32"
+    },
+    "feature_names": {
+      "shape": [
+        17
+      ],
+      "dtype": "object"
+    },
+    "log_y": {
+      "shape": [],
+      "dtype": "bool"
+    }
+  },
+  "models/shap_beeswarm_fPOC_merged.npz": {
+    "shap_values": {
+      "shape": [
+        9982,
+        18
+      ],
+      "dtype": "float32"
+    },
+    "features": {
+      "shape": [
+        9982,
+        18
+      ],
+      "dtype": "float32"
+    },
+    "feature_names": {
+      "shape": [
+        18
+      ],
+      "dtype": "object"
+    },
+    "log_y": {
+      "shape": [],
+      "dtype": "bool"
+    }
+  },
+  "models/shap_fPOC_merged.csv": {
+    "shape": [
+      18,
+      2
+    ],
+    "columns": {
+      "feature": "str",
+      "mean_abs_shap": "float64"
+    },
+    "missing": {
+      "feature": 0,
+      "mean_abs_shap": 0
+    }
+  },
+  "proj/grid_cells_masked.parquet": {
+    "shape": [
+      29101,
+      10
+    ],
+    "columns": {
+      "grid_idx": "int64",
+      "lon": "float64",
+      "lat": "float64",
+      "zone": "str",
+      "landcover": "str",
+      "area_km2": "float64",
+      "p_HM": "float64",
+      "CS_adj": "float64",
+      "MOCmax_adj": "float64",
+      "veg_frac": "float32"
+    },
+    "missing": {
+      "grid_idx": 0,
+      "lon": 0,
+      "lat": 0,
+      "zone": 0,
+      "landcover": 0,
+      "area_km2": 0,
+      "p_HM": 0,
+      "CS_adj": 0,
+      "MOCmax_adj": 0,
+      "veg_frac": 0
+    }
+  },
+  "proj/member_budgets.parquet": {
+    "shape": [
+      2560,
+      178
+    ],
+    "columns": {
+      "MAOC_Pg": "float64",
+      "MAOC_share_of_dSOC": "float64",
+      "POC_Pg": "float64",
+      "POC_share_of_dSOC": "float64",
+      "aoa_MAOC_Pg": "float64",
+      "aoa_PM_area_frac": "float64",
+      "aoa_POC_Pg": "float64",
+      "aoa_area_Mkm2": "float64",
+      "aoa_boreal_polar_MAOC_Pg": "float64",
+      "aoa_boreal_polar_POC_Pg": "float64",
+      "aoa_boreal_polar_area_Mkm2": "float64",
+      "aoa_boreal_polar_deficit_Pg": "float64",
+      "aoa_boreal_polar_fPOC_mean": "float64",
+      "aoa_boreal_polar_fPOC_sun_mean": "float64",
+      "aoa_boreal_polar_oversat_area_frac": "float64",
+      "aoa_boreal_polar_sat_mean": "float64",
+      "aoa_deficit_Pg": "float64",
+      "aoa_dryland_MAOC_Pg": "float64",
+      "aoa_dryland_POC_Pg": "float64",
+      "aoa_dryland_area_Mkm2": "float64",
+      "aoa_dryland_deficit_Pg": "float64",
+      "aoa_dryland_fPOC_mean": "float64",
+      "aoa_dryland_fPOC_sun_mean": "float64",
+      "aoa_dryland_oversat_area_frac": "float64",
+      "aoa_dryland_sat_mean": "float64",
+      "aoa_fPOC_area_frac": "float64",
+      "aoa_fPOC_mean": "float64",
+      "aoa_fPOC_sun_mean": "float64",
+      "aoa_oversat_area_frac": "float64",
+      "aoa_sat_mean": "float64",
+      "aoa_temperate_humid_MAOC_Pg": "float64",
+      "aoa_temperate_humid_POC_Pg": "float64",
+      "aoa_temperate_humid_area_Mkm2": "float64",
+      "aoa_temperate_humid_deficit_Pg": "float64",
+      "aoa_temperate_humid_fPOC_mean": "float64",
+      "aoa_temperate_humid_fPOC_sun_mean": "float64",
+      "aoa_temperate_humid_oversat_area_frac": "float64",
+      "aoa_temperate_humid_sat_mean": "float64",
+      "aoa_tropical_humid_MAOC_Pg": "float64",
+      "aoa_tropical_humid_POC_Pg": "float64",
+      "aoa_tropical_humid_area_Mkm2": "float64",
+      "aoa_tropical_humid_deficit_Pg": "float64",
+      "aoa_tropical_humid_fPOC_mean": "float64",
+      "aoa_tropical_humid_fPOC_sun_mean": "float64",
+      "aoa_tropical_humid_oversat_area_frac": "float64",
+      "aoa_tropical_humid_sat_mean": "float64",
+      "area_Mkm2": "float64",
+      "boot": "int64",
+      "boreal_polar_MAOC_Pg": "float64",
+      "boreal_polar_POC_Pg": "float64",
+      "boreal_polar_area_Mkm2": "float64",
+      "boreal_polar_deficit_Pg": "float64",
+      "boreal_polar_fPOC_mean": "float64",
+      "boreal_polar_fPOC_sun_mean": "float64",
+      "boreal_polar_oversat_area_frac": "float64",
+      "boreal_polar_sat_mean": "float64",
+      "cropland_MAOC_Pg": "float64",
+      "cropland_POC_Pg": "float64",
+      "cropland_area_Mkm2": "float64",
+      "cropland_deficit_Pg": "float64",
+      "cropland_fPOC_mean": "float64",
+      "cropland_fPOC_sun_mean": "float64",
+      "cropland_oversat_area_frac": "float64",
+      "cropland_sat_mean": "float64",
+      "cs": "str",
+      "dMAOC_Pg": "float64",
+      "dPOC_Pg": "float64",
+      "dSOC_Pg": "float64",
+      "daoa_MAOC_Pg": "float64",
+      "daoa_POC_Pg": "float64",
+      "daoa_deficit_Pg": "float64",
+      "daoa_fPOC_mean": "float64",
+      "daoa_fPOC_sun_mean": "float64",
+      "dboreal_polar_MAOC_Pg": "float64",
+      "dboreal_polar_POC_Pg": "float64",
+      "dboreal_polar_deficit_Pg": "float64",
+      "dboreal_polar_fPOC_mean": "float64",
+      "dcropland_MAOC_Pg": "float64",
+      "dcropland_POC_Pg": "float64",
+      "dcropland_deficit_Pg": "float64",
+      "dcropland_fPOC_mean": "float64",
+      "ddeficit_Pg": "float64",
+      "ddryland_MAOC_Pg": "float64",
+      "ddryland_POC_Pg": "float64",
+      "ddryland_deficit_Pg": "float64",
+      "ddryland_fPOC_mean": "float64",
+      "deficit_Pg": "float64",
+      "dfPOC_mean": "float64",
+      "dfPOC_sun_mean": "float64",
+      "dforest_MAOC_Pg": "float64",
+      "dforest_POC_Pg": "float64",
+      "dforest_deficit_Pg": "float64",
+      "dforest_fPOC_mean": "float64",
+      "dgrassland_MAOC_Pg": "float64",
+      "dgrassland_POC_Pg": "float64",
+      "dgrassland_deficit_Pg": "float64",
+      "dgrassland_fPOC_mean": "float64",
+      "doversat_area_frac": "float64",
+      "dryland_MAOC_Pg": "float64",
+      "dryland_POC_Pg": "float64",
+      "dryland_area_Mkm2": "float64",
+      "dryland_deficit_Pg": "float64",
+      "dryland_fPOC_mean": "float64",
+      "dryland_fPOC_sun_mean": "float64",
+      "dryland_oversat_area_frac": "float64",
+      "dryland_sat_mean": "float64",
+      "dsat_mean": "float64",
+      "dshrubland_MAOC_Pg": "float64",
+      "dshrubland_POC_Pg": "float64",
+      "dshrubland_deficit_Pg": "float64",
+      "dshrubland_fPOC_mean": "float64",
+      "dtemperate_humid_MAOC_Pg": "float64",
+      "dtemperate_humid_POC_Pg": "float64",
+      "dtemperate_humid_deficit_Pg": "float64",
+      "dtemperate_humid_fPOC_mean": "float64",
+      "dtropical_humid_MAOC_Pg": "float64",
+      "dtropical_humid_POC_Pg": "float64",
+      "dtropical_humid_deficit_Pg": "float64",
+      "dtropical_humid_fPOC_mean": "float64",
+      "dtundra_MAOC_Pg": "float64",
+      "dtundra_POC_Pg": "float64",
+      "dtundra_deficit_Pg": "float64",
+      "dtundra_fPOC_mean": "float64",
+      "fPOC_mean": "float64",
+      "fPOC_sun_mean": "float64",
+      "forest_MAOC_Pg": "float64",
+      "forest_POC_Pg": "float64",
+      "forest_area_Mkm2": "float64",
+      "forest_deficit_Pg": "float64",
+      "forest_fPOC_mean": "float64",
+      "forest_fPOC_sun_mean": "float64",
+      "forest_oversat_area_frac": "float64",
+      "forest_sat_mean": "float64",
+      "gcm": "str",
+      "grassland_MAOC_Pg": "float64",
+      "grassland_POC_Pg": "float64",
+      "grassland_area_Mkm2": "float64",
+      "grassland_deficit_Pg": "float64",
+      "grassland_fPOC_mean": "float64",
+      "grassland_fPOC_sun_mean": "float64",
+      "grassland_oversat_area_frac": "float64",
+      "grassland_sat_mean": "float64",
+      "gwl": "float64",
+      "oversat_area_frac": "float64",
+      "sat_mean": "float64",
+      "shrubland_MAOC_Pg": "float64",
+      "shrubland_POC_Pg": "float64",
+      "shrubland_area_Mkm2": "float64",
+      "shrubland_deficit_Pg": "float64",
+      "shrubland_fPOC_mean": "float64",
+      "shrubland_fPOC_sun_mean": "float64",
+      "shrubland_oversat_area_frac": "float64",
+      "shrubland_sat_mean": "float64",
+      "ssp": "str",
+      "temperate_humid_MAOC_Pg": "float64",
+      "temperate_humid_POC_Pg": "float64",
+      "temperate_humid_area_Mkm2": "float64",
+      "temperate_humid_deficit_Pg": "float64",
+      "temperate_humid_fPOC_mean": "float64",
+      "temperate_humid_fPOC_sun_mean": "float64",
+      "temperate_humid_oversat_area_frac": "float64",
+      "temperate_humid_sat_mean": "float64",
+      "tropical_humid_MAOC_Pg": "float64",
+      "tropical_humid_POC_Pg": "float64",
+      "tropical_humid_area_Mkm2": "float64",
+      "tropical_humid_deficit_Pg": "float64",
+      "tropical_humid_fPOC_mean": "float64",
+      "tropical_humid_fPOC_sun_mean": "float64",
+      "tropical_humid_oversat_area_frac": "float64",
+      "tropical_humid_sat_mean": "float64",
+      "tundra_MAOC_Pg": "float64",
+      "tundra_POC_Pg": "float64",
+      "tundra_area_Mkm2": "float64",
+      "tundra_deficit_Pg": "float64",
+      "tundra_fPOC_mean": "float64",
+      "tundra_fPOC_sun_mean": "float64",
+      "tundra_oversat_area_frac": "float64",
+      "tundra_sat_mean": "float64"
+    },
+    "missing": {
+      "MAOC_Pg": 0,
+      "MAOC_share_of_dSOC": 40,
+      "POC_Pg": 0,
+      "POC_share_of_dSOC": 40,
+      "aoa_MAOC_Pg": 0,
+      "aoa_PM_area_frac": 0,
+      "aoa_POC_Pg": 0,
+      "aoa_area_Mkm2": 0,
+      "aoa_boreal_polar_MAOC_Pg": 0,
+      "aoa_boreal_polar_POC_Pg": 0,
+      "aoa_boreal_polar_area_Mkm2": 0,
+      "aoa_boreal_polar_deficit_Pg": 0,
+      "aoa_boreal_polar_fPOC_mean": 0,
+      "aoa_boreal_polar_fPOC_sun_mean": 0,
+      "aoa_boreal_polar_oversat_area_frac": 0,
+      "aoa_boreal_polar_sat_mean": 0,
+      "aoa_deficit_Pg": 0,
+      "aoa_dryland_MAOC_Pg": 0,
+      "aoa_dryland_POC_Pg": 0,
+      "aoa_dryland_area_Mkm2": 0,
+      "aoa_dryland_deficit_Pg": 0,
+      "aoa_dryland_fPOC_mean": 0,
+      "aoa_dryland_fPOC_sun_mean": 0,
+      "aoa_dryland_oversat_area_frac": 0,
+      "aoa_dryland_sat_mean": 0,
+      "aoa_fPOC_area_frac": 0,
+      "aoa_fPOC_mean": 0,
+      "aoa_fPOC_sun_mean": 0,
+      "aoa_oversat_area_frac": 0,
+      "aoa_sat_mean": 0,
+      "aoa_temperate_humid_MAOC_Pg": 0,
+      "aoa_temperate_humid_POC_Pg": 0,
+      "aoa_temperate_humid_area_Mkm2": 0,
+      "aoa_temperate_humid_deficit_Pg": 0,
+      "aoa_temperate_humid_fPOC_mean": 0,
+      "aoa_temperate_humid_fPOC_sun_mean": 0,
+      "aoa_temperate_humid_oversat_area_frac": 0,
+      "aoa_temperate_humid_sat_mean": 0,
+      "aoa_tropical_humid_MAOC_Pg": 0,
+      "aoa_tropical_humid_POC_Pg": 0,
+      "aoa_tropical_humid_area_Mkm2": 0,
+      "aoa_tropical_humid_deficit_Pg": 0,
+      "aoa_tropical_humid_fPOC_mean": 0,
+      "aoa_tropical_humid_fPOC_sun_mean": 0,
+      "aoa_tropical_humid_oversat_area_frac": 0,
+      "aoa_tropical_humid_sat_mean": 0,
+      "area_Mkm2": 0,
+      "boot": 0,
+      "boreal_polar_MAOC_Pg": 0,
+      "boreal_polar_POC_Pg": 0,
+      "boreal_polar_area_Mkm2": 0,
+      "boreal_polar_deficit_Pg": 0,
+      "boreal_polar_fPOC_mean": 0,
+      "boreal_polar_fPOC_sun_mean": 0,
+      "boreal_polar_oversat_area_frac": 0,
+      "boreal_polar_sat_mean": 0,
+      "cropland_MAOC_Pg": 0,
+      "cropland_POC_Pg": 0,
+      "cropland_area_Mkm2": 0,
+      "cropland_deficit_Pg": 0,
+      "cropland_fPOC_mean": 0,
+      "cropland_fPOC_sun_mean": 0,
+      "cropland_oversat_area_frac": 0,
+      "cropland_sat_mean": 0,
+      "cs": 0,
+      "dMAOC_Pg": 0,
+      "dPOC_Pg": 0,
+      "dSOC_Pg": 0,
+      "daoa_MAOC_Pg": 0,
+      "daoa_POC_Pg": 0,
+      "daoa_deficit_Pg": 0,
+      "daoa_fPOC_mean": 0,
+      "daoa_fPOC_sun_mean": 0,
+      "dboreal_polar_MAOC_Pg": 0,
+      "dboreal_polar_POC_Pg": 0,
+      "dboreal_polar_deficit_Pg": 0,
+      "dboreal_polar_fPOC_mean": 0,
+      "dcropland_MAOC_Pg": 0,
+      "dcropland_POC_Pg": 0,
+      "dcropland_deficit_Pg": 0,
+      "dcropland_fPOC_mean": 0,
+      "ddeficit_Pg": 0,
+      "ddryland_MAOC_Pg": 0,
+      "ddryland_POC_Pg": 0,
+      "ddryland_deficit_Pg": 0,
+      "ddryland_fPOC_mean": 0,
+      "deficit_Pg": 0,
+      "dfPOC_mean": 0,
+      "dfPOC_sun_mean": 0,
+      "dforest_MAOC_Pg": 0,
+      "dforest_POC_Pg": 0,
+      "dforest_deficit_Pg": 0,
+      "dforest_fPOC_mean": 0,
+      "dgrassland_MAOC_Pg": 0,
+      "dgrassland_POC_Pg": 0,
+      "dgrassland_deficit_Pg": 0,
+      "dgrassland_fPOC_mean": 0,
+      "doversat_area_frac": 0,
+      "dryland_MAOC_Pg": 0,
+      "dryland_POC_Pg": 0,
+      "dryland_area_Mkm2": 0,
+      "dryland_deficit_Pg": 0,
+      "dryland_fPOC_mean": 0,
+      "dryland_fPOC_sun_mean": 0,
+      "dryland_oversat_area_frac": 0,
+      "dryland_sat_mean": 0,
+      "dsat_mean": 0,
+      "dshrubland_MAOC_Pg": 0,
+      "dshrubland_POC_Pg": 0,
+      "dshrubland_deficit_Pg": 0,
+      "dshrubland_fPOC_mean": 0,
+      "dtemperate_humid_MAOC_Pg": 0,
+      "dtemperate_humid_POC_Pg": 0,
+      "dtemperate_humid_deficit_Pg": 0,
+      "dtemperate_humid_fPOC_mean": 0,
+      "dtropical_humid_MAOC_Pg": 0,
+      "dtropical_humid_POC_Pg": 0,
+      "dtropical_humid_deficit_Pg": 0,
+      "dtropical_humid_fPOC_mean": 0,
+      "dtundra_MAOC_Pg": 0,
+      "dtundra_POC_Pg": 0,
+      "dtundra_deficit_Pg": 0,
+      "dtundra_fPOC_mean": 0,
+      "fPOC_mean": 0,
+      "fPOC_sun_mean": 0,
+      "forest_MAOC_Pg": 0,
+      "forest_POC_Pg": 0,
+      "forest_area_Mkm2": 0,
+      "forest_deficit_Pg": 0,
+      "forest_fPOC_mean": 0,
+      "forest_fPOC_sun_mean": 0,
+      "forest_oversat_area_frac": 0,
+      "forest_sat_mean": 0,
+      "gcm": 0,
+      "grassland_MAOC_Pg": 0,
+      "grassland_POC_Pg": 0,
+      "grassland_area_Mkm2": 0,
+      "grassland_deficit_Pg": 0,
+      "grassland_fPOC_mean": 0,
+      "grassland_fPOC_sun_mean": 0,
+      "grassland_oversat_area_frac": 0,
+      "grassland_sat_mean": 0,
+      "gwl": 0,
+      "oversat_area_frac": 0,
+      "sat_mean": 0,
+      "shrubland_MAOC_Pg": 0,
+      "shrubland_POC_Pg": 0,
+      "shrubland_area_Mkm2": 0,
+      "shrubland_deficit_Pg": 0,
+      "shrubland_fPOC_mean": 0,
+      "shrubland_fPOC_sun_mean": 0,
+      "shrubland_oversat_area_frac": 0,
+      "shrubland_sat_mean": 0,
+      "ssp": 0,
+      "temperate_humid_MAOC_Pg": 0,
+      "temperate_humid_POC_Pg": 0,
+      "temperate_humid_area_Mkm2": 0,
+      "temperate_humid_deficit_Pg": 0,
+      "temperate_humid_fPOC_mean": 0,
+      "temperate_humid_fPOC_sun_mean": 0,
+      "temperate_humid_oversat_area_frac": 0,
+      "temperate_humid_sat_mean": 0,
+      "tropical_humid_MAOC_Pg": 0,
+      "tropical_humid_POC_Pg": 0,
+      "tropical_humid_area_Mkm2": 0,
+      "tropical_humid_deficit_Pg": 0,
+      "tropical_humid_fPOC_mean": 0,
+      "tropical_humid_fPOC_sun_mean": 0,
+      "tropical_humid_oversat_area_frac": 0,
+      "tropical_humid_sat_mean": 0,
+      "tundra_MAOC_Pg": 0,
+      "tundra_POC_Pg": 0,
+      "tundra_area_Mkm2": 0,
+      "tundra_deficit_Pg": 0,
+      "tundra_fPOC_mean": 0,
+      "tundra_fPOC_sun_mean": 0,
+      "tundra_oversat_area_frac": 0,
+      "tundra_sat_mean": 0
+    }
+  },
+  "proj/organic_grid_mask.npz": {
+    "lon": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "lat": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "organic": {
+      "shape": [
+        216000
+      ],
+      "dtype": "uint8"
+    },
+    "area_km2": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "soc_gkg": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    }
+  },
+  "proj/proj_maps.npz": {
+    "lon": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "lat": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "mask": {
+      "shape": [
+        216000
+      ],
+      "dtype": "uint8"
+    },
+    "area_km2": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "CS_adj": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "CS_raw": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "p_HM": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "MOCmax_adj": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "bd": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "cfvo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "soc_gkg": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "base_POC": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa0_POC": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "base_MAOC": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa0_MAOC": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "base_fPOC": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa0_fPOC": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "base_fPOC_sun": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa0_fPOC_sun": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "base_deficit": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "base_saturation": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "base_oversat": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl1.5_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl1.5_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_POC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_POC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_POC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl1.5_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl1.5_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_MAOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_MAOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_MAOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl1.5_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl1.5_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl1.5_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl1.5_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_sun_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_sun_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_sun_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "ddeficit_gwl1.5_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl2.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl2.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_POC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_POC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_POC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl2.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl2.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_MAOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_MAOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_MAOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl2.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl2.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl2.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl2.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_sun_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_sun_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_sun_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "ddeficit_gwl2.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl3.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl3.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_POC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_POC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_POC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl3.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl3.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_MAOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_MAOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_MAOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl3.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl3.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl3.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl3.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_sun_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_sun_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_sun_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "ddeficit_gwl3.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl4.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dPOC_gwl4.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_POC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_POC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_POC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl4.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dMAOC_gwl4.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_MAOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_MAOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_MAOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl4.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_gwl4.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl4.0_ssp585_lo": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "dfPOC_sun_gwl4.0_ssp585_hi": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "agr_fPOC_sun_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa_fPOC_sun_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoafrac_fPOC_sun_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "ddeficit_gwl4.0_ssp585": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa0_fPOC_rowlevel": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    },
+    "aoa0_fPOC_sitegrouped": {
+      "shape": [
+        216000
+      ],
+      "dtype": "float32"
+    }
+  },
+  "proj/realised_by_gcm_ssp585.csv": {
+    "shape": [
+      57,
+      10
+    ],
+    "columns": {
+      "gwl": "float64",
+      "gcm": "str",
+      "ssp": "str",
+      "dt": "float64",
+      "map_committed_POC": "float64",
+      "map_committed_MAOC": "float64",
+      "realised_POC_fast": "float64",
+      "realised_POC_slow": "float64",
+      "realised_MAOC_fast": "float64",
+      "realised_MAOC_slow": "float64"
+    },
+    "missing": {
+      "gwl": 0,
+      "gcm": 0,
+      "ssp": 0,
+      "dt": 0,
+      "map_committed_POC": 0,
+      "map_committed_MAOC": 0,
+      "realised_POC_fast": 0,
+      "realised_POC_slow": 0,
+      "realised_MAOC_fast": 0,
+      "realised_MAOC_slow": 0
+    }
+  },
+  "/workspace/topic1_TC/data/interim/grid_baseline.parquet": {
+    "shape": [
+      216000,
+      21
+    ],
+    "columns": {
+      "lon": "float64",
+      "lat": "float64",
+      "MAT": "float64",
+      "DTR": "float64",
+      "TSEAS": "float64",
+      "MAP": "float64",
+      "PSEAS": "float64",
+      "PET": "float64",
+      "AI": "float64",
+      "elev": "float64",
+      "glim": "float64",
+      "sg_clay_0_30": "float32",
+      "sg_clay_30_100": "float32",
+      "sg_clay_100_200": "float32",
+      "sg_sand_0_30": "float32",
+      "sg_sand_30_100": "float32",
+      "sg_sand_100_200": "float32",
+      "sg_cfvo_0_30": "float32",
+      "sg_cfvo_30_100": "float32",
+      "sg_cfvo_100_200": "float32",
+      "area_km2": "float64"
+    },
+    "missing": {
+      "lon": 0,
+      "lat": 0,
+      "MAT": 146049,
+      "DTR": 146049,
+      "TSEAS": 146049,
+      "MAP": 146049,
+      "PSEAS": 146049,
+      "PET": 146049,
+      "AI": 146049,
+      "elev": 146049,
+      "glim": 0,
+      "sg_clay_0_30": 149101,
+      "sg_clay_30_100": 149101,
+      "sg_clay_100_200": 149101,
+      "sg_sand_0_30": 149101,
+      "sg_sand_30_100": 149101,
+      "sg_sand_100_200": 149101,
+      "sg_cfvo_0_30": 149104,
+      "sg_cfvo_30_100": 149104,
+      "sg_cfvo_100_200": 149104,
+      "area_km2": 0
+    }
+  },
+  "/workspace/topic1_TC/data/interim/v2/grid_static_v2.parquet": {
+    "shape": [
+      216000,
+      63
+    ],
+    "columns": {
+      "lc_tree": "float32",
+      "lc_shrub": "float32",
+      "lc_herb": "float32",
+      "lc_crop": "float32",
+      "lc_wetland": "float32",
+      "lc_urban": "float32",
+      "lc_snow": "float32",
+      "lc_barren": "float32",
+      "lc_water": "float32",
+      "ndep_1980_2014": "float32",
+      "cumN_1985_2015_ssp585": "float32",
+      "cumN_1985_2020_ssp585": "float32",
+      "cumN_1985_2025_ssp585": "float32",
+      "cumN_1985_2030_ssp585": "float32",
+      "cumN_1985_2035_ssp585": "float32",
+      "cumN_1985_2040_ssp585": "float32",
+      "cumN_1985_2045_ssp585": "float32",
+      "cumN_1985_2050_ssp585": "float32",
+      "cumN_1985_2055_ssp585": "float32",
+      "cumN_1985_2060_ssp585": "float32",
+      "cumN_1985_2065_ssp585": "float32",
+      "cumN_1985_2070_ssp585": "float32",
+      "cumN_1985_2075_ssp585": "float32",
+      "cumN_1985_2080_ssp585": "float32",
+      "cumN_1985_2085_ssp585": "float32",
+      "cumN_1985_2090_ssp585": "float32",
+      "cumN_1985_2095_ssp585": "float32",
+      "cumN_1985_2100_ssp585": "float32",
+      "ndep_2100_ssp585": "float32",
+      "cumN_1985_2015_ssp126": "float32",
+      "cumN_1985_2020_ssp126": "float32",
+      "cumN_1985_2025_ssp126": "float32",
+      "cumN_1985_2030_ssp126": "float32",
+      "cumN_1985_2035_ssp126": "float32",
+      "cumN_1985_2040_ssp126": "float32",
+      "cumN_1985_2045_ssp126": "float32",
+      "cumN_1985_2050_ssp126": "float32",
+      "cumN_1985_2055_ssp126": "float32",
+      "cumN_1985_2060_ssp126": "float32",
+      "cumN_1985_2065_ssp126": "float32",
+      "cumN_1985_2070_ssp126": "float32",
+      "cumN_1985_2075_ssp126": "float32",
+      "cumN_1985_2080_ssp126": "float32",
+      "cumN_1985_2085_ssp126": "float32",
+      "cumN_1985_2090_ssp126": "float32",
+      "cumN_1985_2095_ssp126": "float32",
+      "cumN_1985_2100_ssp126": "float32",
+      "ndep_2100_ssp126": "float32",
+      "cumN_1985_2014": "float32",
+      "sgSOC_0_30": "float32",
+      "sgSOC_30_100": "float32",
+      "sgSOC_100_200": "float32",
+      "hwSOC_0_30": "float32",
+      "hwSIC_0_30": "float32",
+      "hwSOC_30_100": "float32",
+      "hwSIC_30_100": "float32",
+      "hwSOC_100_200": "float32",
+      "hwSIC_100_200": "float32",
+      "age_0_30": "float32",
+      "age_30_100": "float32",
+      "age_90_100": "float32",
+      "npp": "float32",
+      "sgOCS_0_30": "float32"
+    },
+    "missing": {
+      "lc_tree": 5760,
+      "lc_shrub": 5760,
+      "lc_herb": 5760,
+      "lc_crop": 5760,
+      "lc_wetland": 5760,
+      "lc_urban": 5760,
+      "lc_snow": 5760,
+      "lc_barren": 5760,
+      "lc_water": 5760,
+      "ndep_1980_2014": 0,
+      "cumN_1985_2015_ssp585": 0,
+      "cumN_1985_2020_ssp585": 0,
+      "cumN_1985_2025_ssp585": 0,
+      "cumN_1985_2030_ssp585": 0,
+      "cumN_1985_2035_ssp585": 0,
+      "cumN_1985_2040_ssp585": 0,
+      "cumN_1985_2045_ssp585": 0,
+      "cumN_1985_2050_ssp585": 0,
+      "cumN_1985_2055_ssp585": 0,
+      "cumN_1985_2060_ssp585": 0,
+      "cumN_1985_2065_ssp585": 0,
+      "cumN_1985_2070_ssp585": 0,
+      "cumN_1985_2075_ssp585": 0,
+      "cumN_1985_2080_ssp585": 0,
+      "cumN_1985_2085_ssp585": 0,
+      "cumN_1985_2090_ssp585": 0,
+      "cumN_1985_2095_ssp585": 0,
+      "cumN_1985_2100_ssp585": 0,
+      "ndep_2100_ssp585": 0,
+      "cumN_1985_2015_ssp126": 0,
+      "cumN_1985_2020_ssp126": 0,
+      "cumN_1985_2025_ssp126": 0,
+      "cumN_1985_2030_ssp126": 0,
+      "cumN_1985_2035_ssp126": 0,
+      "cumN_1985_2040_ssp126": 0,
+      "cumN_1985_2045_ssp126": 0,
+      "cumN_1985_2050_ssp126": 0,
+      "cumN_1985_2055_ssp126": 0,
+      "cumN_1985_2060_ssp126": 0,
+      "cumN_1985_2065_ssp126": 0,
+      "cumN_1985_2070_ssp126": 0,
+      "cumN_1985_2075_ssp126": 0,
+      "cumN_1985_2080_ssp126": 0,
+      "cumN_1985_2085_ssp126": 0,
+      "cumN_1985_2090_ssp126": 0,
+      "cumN_1985_2095_ssp126": 0,
+      "cumN_1985_2100_ssp126": 0,
+      "ndep_2100_ssp126": 0,
+      "cumN_1985_2014": 0,
+      "sgSOC_0_30": 149516,
+      "sgSOC_30_100": 149516,
+      "sgSOC_100_200": 149518,
+      "hwSOC_0_30": 148567,
+      "hwSIC_0_30": 148567,
+      "hwSOC_30_100": 148916,
+      "hwSIC_30_100": 148916,
+      "hwSOC_100_200": 149062,
+      "hwSIC_100_200": 149062,
+      "age_0_30": 158640,
+      "age_30_100": 158640,
+      "age_90_100": 158640,
+      "npp": 0,
+      "sgOCS_0_30": 149224
+    }
+  },
+  "windows_schema": {
+    "shape": [
+      104,
+      7
+    ],
+    "columns": {
+      "gwl": "float64",
+      "gcm": "str",
+      "ssp": "str",
+      "centre": "float64",
+      "lo": "int64",
+      "hi": "int64",
+      "w": "float64"
+    },
+    "missing": {
+      "gwl": 0,
+      "gcm": 0,
+      "ssp": 0,
+      "centre": 0,
+      "lo": 0,
+      "hi": 0,
+      "w": 0
+    }
+  },
+  "windows_BCC": [
+    {
+      "gwl": 1.5,
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "centre": 2031.0,
+      "lo": 2030,
+      "hi": 2050,
+      "w": 0.05
+    },
+    {
+      "gwl": 1.5,
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp245",
+      "centre": 2036.0,
+      "lo": 2030,
+      "hi": 2050,
+      "w": 0.3
+    },
+    {
+      "gwl": 2.0,
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "centre": 2044.0,
+      "lo": 2030,
+      "hi": 2050,
+      "w": 0.7
+    },
+    {
+      "gwl": 2.0,
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp245",
+      "centre": 2058.0,
+      "lo": 2050,
+      "hi": 2070,
+      "w": 0.4
+    },
+    {
+      "gwl": 3.0,
+      "gcm": "BCC-CSM2-MR",
+      "ssp": "ssp585",
+      "centre": 2066.0,
+      "lo": 2050,
+      "hi": 2070,
+      "w": 0.8
+    }
+  ],
+  "window_counts": [
+    {
+      "ssp": "ssp245",
+      "gwl": 1.5,
+      "gcm": 16
+    },
+    {
+      "ssp": "ssp245",
+      "gwl": 2.0,
+      "gcm": 16
+    },
+    {
+      "ssp": "ssp245",
+      "gwl": 3.0,
+      "gcm": 10
+    },
+    {
+      "ssp": "ssp245",
+      "gwl": 4.0,
+      "gcm": 2
+    },
+    {
+      "ssp": "ssp585",
+      "gwl": 1.5,
+      "gcm": 16
+    },
+    {
+      "ssp": "ssp585",
+      "gwl": 2.0,
+      "gcm": 16
+    },
+    {
+      "ssp": "ssp585",
+      "gwl": 3.0,
+      "gcm": 16
+    },
+    {
+      "ssp": "ssp585",
+      "gwl": 4.0,
+      "gcm": 12
+    }
+  ],
+  "/workspace/wosis_ideas/poc_maoc_merge/sun2026_data.xlsx": {
+    "Label description": {
+      "shape": [
+        24,
+        3
+      ],
+      "columns": {
+        "Variables": "str",
+        "Variable description": "str",
+        "Units": "str"
+      },
+      "missing": {
+        "Variables": 0,
+        "Variable description": 0,
+        "Units": 0
+      }
+    },
+    "Environmental factors": {
+      "shape": [
+        3284,
+        20
+      ],
+      "columns": {
+        "NO": "int64",
+        "Latitude": "float64",
+        "Longitude": "float64",
+        "Vegetation": "str",
+        "Elevation": "float64",
+        "AI": "float64",
+        "MAP": "float64",
+        "MAT": "float64",
+        "pH": "float64",
+        "NPP": "float64",
+        "CEC": "float64",
+        "N_deposition": "float64",
+        "TSeasonality": "float64",
+        "PSeasonality": "float64",
+        "LAI": "float64",
+        "TP": "float64",
+        "Bulk.density": "float64",
+        "CS": "float64",
+        "Calyactivity1": "str",
+        "ET": "float64"
+      },
+      "missing": {
+        "NO": 0,
+        "Latitude": 0,
+        "Longitude": 0,
+        "Vegetation": 0,
+        "Elevation": 0,
+        "AI": 0,
+        "MAP": 0,
+        "MAT": 0,
+        "pH": 0,
+        "NPP": 4,
+        "CEC": 4,
+        "N_deposition": 0,
+        "TSeasonality": 4,
+        "PSeasonality": 4,
+        "LAI": 4,
+        "TP": 6,
+        "Bulk.density": 0,
+        "CS": 0,
+        "Calyactivity1": 9,
+        "ET": 0
+      }
+    },
+    "POC": {
+      "shape": [
+        3284,
+        9
+      ],
+      "columns": {
+        "DEPTHtop": "float64",
+        "DEPTHbotton": "float64",
+        "Thickness": "float64",
+        "POC": "float64",
+        "Cβ": "float64",
+        "POCstock": "float64",
+        "POCstock30": "float64",
+        "fPOC": "float64",
+        "method": "str"
+      },
+      "missing": {
+        "DEPTHtop": 0,
+        "DEPTHbotton": 0,
+        "Thickness": 0,
+        "POC": 0,
+        "Cβ": 0,
+        "POCstock": 0,
+        "POCstock30": 0,
+        "fPOC": 0,
+        "method": 0
+      }
+    },
+    "MAOC": {
+      "shape": [
+        3284,
+        8
+      ],
+      "columns": {
+        "DEPTHtop": "float64",
+        "DEPTHbotton": "float64",
+        "Thickness": "float64",
+        "MAOC": "float64",
+        "Cβ": "float64",
+        "MAOCstock": "float64",
+        "MAOCstock30": "float64",
+        "method": "str"
+      },
+      "missing": {
+        "DEPTHtop": 0,
+        "DEPTHbotton": 0,
+        "Thickness": 0,
+        "MAOC": 0,
+        "Cβ": 0,
+        "MAOCstock": 0,
+        "MAOCstock30": 0,
+        "method": 0
+      }
+    },
+    "SOC": {
+      "shape": [
+        3284,
+        8
+      ],
+      "columns": {
+        "DEPTHtop": "float64",
+        "DEPTHbotton": "float64",
+        "Thickness": "float64",
+        "SOC": "float64",
+        "Cβ": "float64",
+        "SOCstock": "float64",
+        "SOCstock30": "float64",
+        "C recovery": "float64"
+      },
+      "missing": {
+        "DEPTHtop": 0,
+        "DEPTHbotton": 0,
+        "Thickness": 0,
+        "SOC": 0,
+        "Cβ": 0,
+        "SOCstock": 0,
+        "SOCstock30": 0,
+        "C recovery": 0
+      }
+    },
+    "publications": {
+      "shape": [
+        3284,
+        2
+      ],
+      "columns": {
+        "NO": "int64",
+        "Publication": "str"
+      },
+      "missing": {
+        "NO": 0,
+        "Publication": 0
+      }
+    },
+    "Title": {
+      "shape": [
+        2450,
+        1
+      ],
+      "columns": {
+        "Title": "str"
+      },
+      "missing": {
+        "Title": 0
+      }
+    }
+  },
+  "/workspace/wosis_ideas/poc_maoc_merge/liu2025_source.xlsx": {
+    "Readme": {
+      "shape": [
+        9,
+        1
+      ],
+      "columns": {
+        "Unnamed: 0": "str"
+      },
+      "missing": {
+        "Unnamed: 0": 4
+      }
+    },
+    "Fig.1A": {
+      "shape": [
+        7219,
+        2
+      ],
+      "columns": {
+        "Latitude": "float64",
+        "Longitude": "float64"
+      },
+      "missing": {
+        "Latitude": 0,
+        "Longitude": 0
+      }
+    },
+    "Fig.1B": {
+      "shape": [
+        7219,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "SOC": "float64",
+        "POC": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "SOC": 0,
+        "POC": 0
+      }
+    },
+    "Fig.1C": {
+      "shape": [
+        7219,
+        2
+      ],
+      "columns": {
+        "Year": "int64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "Ratio": 0
+      }
+    },
+    "Fig.2A": {
+      "shape": [
+        1038,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "POC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "POC": 0,
+        "Ratio": 0
+      }
+    },
+    "Fig.2B": {
+      "shape": [
+        1044,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "POC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "POC": 0,
+        "Ratio": 0
+      }
+    },
+    "Fig.2C": {
+      "shape": [
+        1053,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "POC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "POC": 0,
+        "Ratio": 0
+      }
+    },
+    "Fig.2D": {
+      "shape": [
+        428,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "POC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "POC": 0,
+        "Ratio": 0
+      }
+    },
+    "Fig.3A": {
+      "shape": [
+        3614,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "POC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "POC": 0,
+        "Ratio": 0
+      }
+    },
+    "Fig.3B": {
+      "shape": [
+        1533,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "POC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "POC": 0,
+        "Ratio": 0
+      }
+    },
+    "Fig.3C": {
+      "shape": [
+        736,
+        3
+      ],
+      "columns": {
+        "Year": "int64",
+        "POC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Year": 0,
+        "POC": 0,
+        "Ratio": 0
+      }
+    },
+    "All fraction data": {
+      "shape": [
+        7219,
+        3
+      ],
+      "columns": {
+        "SOC": "float64",
+        "POC": "float64",
+        "MAOC": "float64"
+      },
+      "missing": {
+        "SOC": 0,
+        "POC": 0,
+        "MAOC": 0
+      }
+    },
+    "Forest fraction data": {
+      "shape": [
+        2130,
+        3
+      ],
+      "columns": {
+        "SOC": "float64",
+        "POC": "float64",
+        "MAOC": "float64"
+      },
+      "missing": {
+        "SOC": 0,
+        "POC": 0,
+        "MAOC": 0
+      }
+    },
+    "Grassland fraction data": {
+      "shape": [
+        1475,
+        3
+      ],
+      "columns": {
+        "SOC": "float64",
+        "POC": "float64",
+        "MAOC": "float64"
+      },
+      "missing": {
+        "SOC": 0,
+        "POC": 0,
+        "MAOC": 0
+      }
+    },
+    "Agriculture fraction data": {
+      "shape": [
+        3614,
+        3
+      ],
+      "columns": {
+        "SOC": "float64",
+        "POC": "float64",
+        "MAOC": "float64"
+      },
+      "missing": {
+        "SOC": 0,
+        "POC": 0,
+        "MAOC": 0
+      }
+    },
+    "Extended Fig.4": {
+      "shape": [
+        130,
+        11
+      ],
+      "columns": {
+        "Obs": "int64",
+        "Country": "str",
+        "Continent": "str",
+        "forest_yr": "int64",
+        "EcoType": "str",
+        "Year": "float64",
+        "SoilDepth": "int64",
+        "SOC": "float64",
+        "POC": "float64",
+        "MAOC": "float64",
+        "Ratio": "float64"
+      },
+      "missing": {
+        "Obs": 0,
+        "Country": 0,
+        "Continent": 0,
+        "forest_yr": 0,
+        "EcoType": 0,
+        "Year": 6,
+        "SoilDepth": 0,
+        "SOC": 0,
+        "POC": 0,
+        "MAOC": 0,
+        "Ratio": 0
+      }
+    },
+    "Extended Fig.6": {
+      "shape": [
+        1345,
+        3
+      ],
+      "columns": {
+        "SOC": "float64",
+        "POC": "float64",
+        "MAOC": "float64"
+      },
+      "missing": {
+        "SOC": 0,
+        "POC": 0,
+        "MAOC": 0
+      }
+    },
+    "Data_Reference": {
+      "shape": [
+        456,
+        1
+      ],
+      "columns": {
+        "Soil fraction data used in this study includes data from the following articles (n=456):": "str"
+      },
+      "missing": {
+        "Soil fraction data used in this study includes data from the following articles (n=456):": 0
+      }
+    }
+  }
+}

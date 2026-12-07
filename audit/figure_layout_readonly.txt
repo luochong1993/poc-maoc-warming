@@ -1,0 +1,10 @@
+/workspace/topic2_POC_MAOC/04_figures.py:182:    cb = fig.colorbar(mappable, cax=cax, orientation="horizontal", extend=extend)
+/workspace/topic2_POC_MAOC/04_figures.py:183:    cb.set_label(label, fontsize=6, labelpad=1)
+/workspace/topic2_POC_MAOC/04_figures.py:194:    cb = fig.colorbar(mappable, cax=cax, orientation="vertical", extend=extend)
+/workspace/topic2_POC_MAOC/04_figures.py:195:    cb.set_label(label, fontsize=6, labelpad=2)
+/workspace/topic2_POC_MAOC/04_figures.py:236:        fig.savefig(outdir / f"{name}.{ext}",
+/workspace/topic2_POC_MAOC/04_figures.py:238:                    bbox_inches=None, pad_inches=0, facecolor="white")
+/workspace/topic2_POC_MAOC/04_figures.py:239:    fig.savefig(outdir / f"preview_{name}.png",
+/workspace/topic2_POC_MAOC/04_figures.py:240:                dpi=200, bbox_inches=None, pad_inches=0, facecolor="white")
+/workspace/topic2_POC_MAOC/06_si_figures.py:218:    cb = fig.colorbar(cm.ScalarMappable(norm=Normalize(0, 1), cmap=plt.get_cmap("cividis")),
+/workspace/topic2_POC_MAOC/06_si_figures.py:220:    cb.set_label("Feature value (low → high)", fontsize=5.5, labelpad=1)

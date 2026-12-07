@@ -1,0 +1,110 @@
+{
+  "generated_local": "2026-11-25T21:42:39",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "main_analysis_sample": {
+    "definition": "Exact 1e-6 identity, mineral SOC<=120 g/kg, depth interval contained in [0,30] cm",
+    "source_table": "/workspace/topic2_POC_MAOC/revision_2026-11-25/observations/sun_high_quality_mineral_0_30_assigned_at_1e-6.csv",
+    "n_identity_mineral_0_30": 3272,
+    "n_sites_identity": 1961,
+    "n_publications_identity": 469,
+    "n_complete_main_features": 3012,
+    "n_sites_complete": 1786,
+    "n_publications_complete": 432,
+    "n_dropped_incomplete_features": 260,
+    "n_in_sensitivity_1e-3_and_complete": 2599,
+    "missing_by_feature": {
+      "clim_MAT": 4,
+      "clim_DTR": 4,
+      "clim_TSEAS": 4,
+      "clim_MAP": 4,
+      "clim_PSEAS": 4,
+      "clim_PET": 4,
+      "moisture_deficit": 4,
+      "elev": 4,
+      "sg_phh2o_interval_weighted": 192,
+      "sg_bdod_interval_weighted": 206,
+      "sg_cfvo_interval_weighted": 192,
+      "sg_clay_interval_weighted": 192,
+      "sg_silt_interval_weighted": 192,
+      "sg_sand_interval_weighted": 192,
+      "sg_cs_interval_weighted": 192,
+      "depth_top_cm": 0,
+      "depth_bot_cm": 0,
+      "thickness_cm": 0,
+      "clim_AI": 4,
+      "method": 0,
+      "landcover": 0
+    },
+    "note": "Rows dropped here lack a required same-source or WorldClim feature (including AI when PET<=1). This is not a change to the identity rule.",
+    "n_complete_main_features_and_finite_POC_MAOC": 3012
+  },
+  "target": {
+    "POC_g_kg": "Interval-mean concentration over the observed [depth_top, depth_bot] cm, g/kg",
+    "MAOC_g_kg": "Same interval, g/kg",
+    "not": "A point concentration at depth_mid or at 22.5 cm. 0-30 cm bulk rows are interval means of the whole 0-30 cm, not a mid-point sample."
+  },
+  "depth_operator": {
+    "training": "Features include depth_top_cm, depth_bot_cm, thickness_cm. Soil covariates are thickness-overlap weighted over SoilGrids 0-5/5-15/15-30 cm layers.",
+    "prediction": "Predict interval-mean concentration for each of 0-5, 5-15, 15-30 cm using that interval's bounds and that layer's soil values; 0-30 stock is the thickness-weighted integral of those three predictions times layer BD and (1-cfvo/100). A 0-30 bulk observation is trained as an interval mean, never as a 22.5 cm point.",
+    "no_independent_15_30_model": true,
+    "observation_support_caveat": "True 15-30 cm-like intervals in the identity set are 5 rows / 1 publication; 0-30 bulk rows also exist. Observation constraint is almost entirely shallow intervals and 0-30 mixed layers."
+  },
+  "features_main": {
+    "numeric": [
+      "clim_MAT",
+      "clim_DTR",
+      "clim_TSEAS",
+      "clim_MAP",
+      "clim_PSEAS",
+      "clim_PET",
+      "moisture_deficit",
+      "clim_AI",
+      "elev",
+      "sg_phh2o_interval_weighted",
+      "sg_bdod_interval_weighted",
+      "sg_cfvo_interval_weighted",
+      "sg_clay_interval_weighted",
+      "sg_silt_interval_weighted",
+      "sg_sand_interval_weighted",
+      "sg_cs_interval_weighted",
+      "depth_top_cm",
+      "depth_bot_cm",
+      "thickness_cm"
+    ],
+    "categorical": [
+      "method",
+      "landcover"
+    ],
+    "climate_source": "WorldClim 2.1 / topic1 0.5\u00b0 baseline (1970-2000), same grid as GWL fields",
+    "moisture_deficit": "PET - MAP (mm/yr); positive = atmospheric demand exceeds precipitation",
+    "AI": "MAP/PET only where PET>1 mm/yr; otherwise unused (undefined or equal to MAP in the raw baseline when PET=0)",
+    "soil_source": "SoilGrids 2.0 5 km layers, same rasters for site extraction and 0.5\u00b0 average; units pH=raw/10, bdod=raw/100 g/cm3, cfvo=raw/10 vol%, texture=raw/10 mass%",
+    "held_out_of_main": [
+      "Sun Environmental-factors pH, CS, Bulk.density, Calyactivity1, NPP, MAP, MAT, AI, ET \u2014 table covariates, not certified site-measured; not mixed with SoilGrids/WorldClim in the main chain",
+      "NPP (MUSES 2010 and Sun table) \u2014 see npp_unit_conclusion; different products, not used in smoke or main until a single frozen source is chosen",
+      "p_HM \u2014 not a site mineralogy assay. A non-leaking version would be a baseline-only mapped class (Ito & Wagai / Calyactivity1) held fixed under climate change, or a classifier using static soil only. Climate-varying p_HM is not used. Sensitivity only, not in this smoke main model.",
+      "depth_mid as the sole depth feature"
+    ]
+  },
+  "paths": {
+    "training_all_identity_rows": "/workspace/topic2_POC_MAOC/revision_2026-11-25/covariates/training_table_main_exact1e6.csv",
+    "training_complete_for_model": "/workspace/topic2_POC_MAOC/revision_2026-11-25/covariates/training_table_main_exact1e6_complete.csv",
+    "prediction_grid": "/workspace/topic2_POC_MAOC/revision_2026-11-25/covariates/grid_soil_climate_0p5.parquet",
+    "n_predictable_0p5_cells": 65055,
+    "predictable_area_km2": 145807830.15925863
+  },
+  "elapsed_s": 6.20215,
+  "target_repair": {
+    "updated_local": "2026-11-25T21:43:44",
+    "timezone": "Asia/Shanghai (UTC+8)",
+    "issue": "The Stage-2 exact-1e-6 export copied MAOC_g_kg from the 1e-3 assignment, leaving MAOC empty on rows that are unique only at 1e-6.",
+    "fix": "MAOC_g_kg in the exact-1e-6 HQ table and training tables is now taken from exact_1e-6_maoc_src_row in the original MAOC sheet. Mass-balance at 1e-6 was already verified on that index.",
+    "n_MAOC_empty_in_exact_HQ_before_repair": 443,
+    "n_MAOC_equal_to_1e-3_assignment_before_overwrite": 2829,
+    "identity_table_new_columns": [
+      "MAOC_g_kg_exact_1e-6",
+      "maoc_method_exact_1e-6",
+      "maoc_massbalance_relerr_exact_1e-6"
+    ]
+  }
+}

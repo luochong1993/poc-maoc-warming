@@ -1,0 +1,202 @@
+Supplementary Information for
+Warming commits mineral-associated soil carbon to large but slow losses
+
+Chong Luoᵃ, Xiangtian Mengᵃ, Wenqi Zhangᵇ,*, and Huanjun Liuᵃ,*
+
+ᵃ Northeast Institute of Geography and Agroecology, Chinese Academy of Sciences, Changchun 130012, China
+ᵇ College of Economics and Management, Jilin Agricultural University, Changchun 130118, China
+*Corresponding authors: Wenqi Zhang (zhangwenqi@jlau.edu.cn); Huanjun Liu (huanjunliu@yeah.net).
+
+This file contains Supplementary Notes 1–8, Supplementary Figs. 1–11, Supplementary Tables 1–10 and Supplementary References.
+
+Supplementary Notes
+
+Supplementary Note 1 | Cross-validation, boundary behaviour and interval construction
+All three cross-validation schemes are reported together without post-hoc selection (Supplementary Table 7 and Supplementary Fig. 1). Spatial blocks were constructed in kilometres on the sphere so that longitudinal block widths expand towards the poles¹,². The gap between in-sample and out-of-fold skill is substantial (R² = 0.69 versus 0.39 for POC; 0.66 versus 0.49 for MAOC), and the 500 km blocking scheme provides the most realistic guide to predictive skill far from training sites³,⁴. Removing SoilGrids bulk density from the concentration predictors had negligible impact on site-grouped cross-validated skill (R² = 0.39 and 0.50 with bulk density; Supplementary Table 7).
+
+Partial responses along mean annual temperature (MAT) were compared between boosted trees and a generalized additive model (GAM) fitted with identical predictors⁵, holding all other predictors at training medians (Supplementary Fig. 2). Outside the 5th–95th percentile of training temperatures (1.7–23.5 °C), the log-scale GAM spline is unbounded; five cold-end curves rise steeply and are flagged as extrapolation artefacts. Inside this range, the one-dimensional GAM partial temperature slope is positive whereas the boosted-tree slope is negative in all 10 fraction × land-cover combinations. However, this one-dimensional contrast is a misleading test of climate warming: MAT, PET, moisture deficit (PET − MAP) and aridity (MAP/PET) are strongly collinear, PET is the leading MAOC predictor (23% of mean |SHAP|), and locking PET while raising MAT alone induces an unphysical suppression effect. Under actual CMIP6 joint climate fields (temperature, precipitation, PET and seasonality co-varying; SSP5-8.5, 15 GCMs, 12 at 4 °C, excluding BCC-CSM2-MR), full-data boosted trees project net SOC loss in every GCM at 2 °C and 4 °C (ensemble medians −43.5 and −94.3 Pg C). The collinear GAM likewise projects net carbon loss in 15/15 GCMs at 2 °C (−98.4 Pg C) and 11/12 GCMs at 4 °C (median −165.2 Pg C); the sole positive member is an unstable high-latitude outlier driven by extreme PET/aridity extrapolation. A non-collinear GAM omitting PET, aridity and moisture deficit projects net loss in 15/15 GCMs at 2 °C (−147.9 Pg C) and 12/12 at 4 °C (−271.5 Pg C). Restricted to grid cells within the 1.7–23.5 °C training MAT range, GCM sign agreement matches the global pattern for boosted trees (15/15 and 12/12 negative; medians −26.0 and −52.6 Pg C) and for the collinear GAM (15/15 and 11/12 negative; medians −19.4 and −29.0 Pg C), while the non-collinear GAM is 11/12 negative at 4 °C (MAT-support median −43.3 Pg C; global median −271.5 Pg C). Because unbounded log-splines can inflate absolute losses under strong warming extrapolation, the GAM is used solely to verify that joint climate warming yields net carbon loss rather than as a conservative magnitude bound. Thus, the opposite one-dimensional slopes do not overturn our warming-loss conclusion; rather, they demonstrate that partial dependence with collinear climate variables held fixed is an invalid structural test. The GAM also remains less skilful out of fold (R² = 0.17 for POC and 0.32 for MAOC). Pooled bootstrap × GCM intervals omit structural model-class uncertainty⁶; they combine 200 paired site-bootstrap refits with all GCMs reaching each GWL (weighted equally per member) and summarize every projected quantity by its median.
+
+Supplementary Note 2 | Source verification of BCC-CSM2-MR precipitation
+In the full 16-model ensemble, BCC-CSM2-MR emerged as a clear outlier for MAOC, exhibiting a nearly uniform domain-mean precipitation surge across all GWLs. We compared WorldClim 2.1 downscaled annual precipitation (BIO12) against raw CMIP6 monthly precipitation from the same model and member (r1i1p1f1). Raw changes were calculated as SSP5-8.5 means for 2021–2040 and 2081–2100 minus the 1970–2000 historical mean; WorldClim changes were calculated as future BIO12 minus the 1970–2000 baseline, both averaged over land. For BCC-CSM2-MR, WorldClim BIO12 increases by 254.8 mm yr⁻¹ (2021–2040) and 258.9 mm yr⁻¹ (2081–2100), whereas raw CMIP6 precipitation increases by only 15.4 and 45.8 mm yr⁻¹—a ratio of 16.5 for 2021–2040, compared with 0.21–0.96 across all other models (Supplementary Fig. 3). SHA-256 checksums confirmed that our archived files are byte-identical to the official WorldClim distribution, and no published erratum was found. We excluded BCC-CSM2-MR from the main ensemble strictly on this climate-input discrepancy, independent of its soil carbon response. Full 16-model results are provided in Supplementary Table 1 and Supplementary Fig. 4. Because BCC-CSM2-MR does not reach 4 °C under SSP5-8.5, the 4 °C ensemble is identical in both configurations. This diagnostic pertains solely to climate inputs and is unaffected by soil predictor choices.
+
+Supplementary Note 3 | Domain definition, area accounting and scenario sensitivities
+The main mineral-soil domain comprises 47,808 cells with a geometric area of 110.0 Mkm², which serves as the support for all global, climate-zone and mineral-class stock integrals. Its vegetation-weighted area is 93.1 Mkm², serving as the denominator for area-weighted fPOC. Mineral classes cover 87.0 Mkm² (HM) and 21.7 Mkm² (LM); the remaining 1.3 Mkm² lacks a mineral-class assignment but is retained in global integrals. Land-cover budgets are weighted by vegetated-fraction area and therefore do not sum to the full geometric domain area. The legacy-like domain (29,090 cells, 72.4 Mkm²) applies near-zero water and snow thresholds; on this domain, 4 °C relative changes are −18.1% (−24.8 to −12.7%) for POC and −13.6% (−19.5 to −9.1%) for MAOC, indistinguishable from the main domain (Supplementary Fig. 5). Under SSP2-4.5, only 10 models reach 3 °C and 2 reach 4 °C; these levels are plotted as isolated points and are not used to draw formal conclusions.
+
+Supplementary Note 4 | Radiocarbon model, identifiability and climate-zone fits
+Atmospheric Δ¹⁴C combines IntCal20 (Northern Hemisphere) and SHCal20 (Southern Hemisphere) through 1940⁷,⁸ with the annual hemispheric series for 1941–2019 distributed with ISRaD⁹,¹⁰. Where only fraction modern was reported, values were converted following Stuiver and Polach¹¹. During the bomb era, the single-pool Δ¹⁴C response is non-monotonic in τ, allowing a single measurement to match two turnover times; these multimodal likelihoods were integrated over the full τ grid rather than pruned. For the MAOC heavy fraction (514 observations, 125 sites, 44 studies; sampled 1947–2019), the population median exp(μ) is highly stable across assumed measurement errors σₘ (255, 252 and 253 years for σₘ = 10, 20 and 40‰). Large between-study (σ_b = 0.67) and within-study (σ_w = 0.71) log-scale standard deviations indicate substantial site-level variability (Supplementary Table 4 and Supplementary Fig. 6). For all POC light fractions, exp(μ) shifts by up to an order of magnitude with σₘ and the posterior of σ_b hits the grid boundary; we therefore do not report POC turnover time as a formal result¹²⁻¹⁵.
+
+Refitting the MAOC model by climate zone (σₘ = 20‰) yields exp(μ) = 297.8 years (234.7–375.4 years) in temperate humid soils (283 observations, 28 studies, 69 sites)—1.18 times the global median, with overlapping 95% intervals (Supplementary Table 8). Estimates for tropical humid (38 years; 4–185 years; 9 studies) and dryland soils (157 years; 14–401 years; 11 studies) are too uncertain to establish regional contrasts, and the boreal–polar zone (4 observations from 2 studies) was not fitted. Applying the global MAOC turnover distribution everywhere is therefore consistent with observations where MAOC losses peak and slightly conservative regarding the realized loss fraction there.
+
+Supplementary Note 5 | Relaxation scenario variants and temperature-dependent turnover
+Main-text relaxation trajectories compute the expectation over the population distribution of τ. Using a single population median τ = exp(μ) yields slightly lower realized MAOC fractions at 4 °C (13% at arrival and 41% after 100 years; Supplementary Table 5), because the population expectation captures faster-cycling sites that relax earlier. Committed changes are drawn from the same ensemble members as the main budgets. To evaluate the constant-τ assumption on the exact same operator, equation (17) was embedded within the population-τ integrator of equation (15), with ΔT rising linearly from 1985 to (GWL − 0.5) °C at each member's arrival year (accounting for ~0.5 °C of warming by 1985). Setting Q₁₀ = 1 reproduces the main-text realized fractions. At 4 °C, the realized MAOC fraction at arrival increases from 18% (Q₁₀ = 1) to 19% (Q₁₀ = 1.5) and 20% (Q₁₀ = 2), and 100 years post-arrival from 45% to 49% and 51% (Supplementary Table 9). Any Q₁₀ > 1 accelerates turnover under warming, confirming that constant τ provides a conservative lower bound whose difference at arrival is only a few percentage points.
+
+Supplementary Note 6 | Mineral classes, protective capacity and the Hassink relation
+Mineral classes were derived from the topsoil clay-mineral map of Ito and Wagai¹⁶ and held fixed under warming (Supplementary Fig. 10). Across 1,781 classified sites, this assignment matches the site mineral labels in Sun et al.¹⁷ (extracted from the same map) in 100% of cases. Protective capacity follows the 95th-quantile relation of Georgiou et al.¹⁸; varying β within its 90% interval scales absolute capacity without affecting ΔMAOC. A Hassink-type relation¹⁹ was not used because it applies to the <20 µm fraction rather than the nominal <63 µm fraction used here and by Georgiou et al.¹⁸. Grid-scale saturation is lower than site-level saturation because mapped clay plus silt differs from site measurements and grid capacity is integrated over a full 0–30 cm profile; absolute grid deficits are therefore apparent values²⁰, and only their changes are interpreted.
+
+Supplementary Note 7 | Sensitivity to bulk density as a concentration predictor
+An earlier configuration included SoilGrids bulk density (BD) both as a concentration predictor and for stock conversion. Because mapped BD is strongly and inversely coupled to organic carbon content, the final analysis uses BD solely for stock conversion (Methods). With BD included as a predictor, baseline stocks were 352.5 Pg C for MAOC (versus 384.5 Pg C here; difference 32.0 Pg C) and 218.6 Pg C for POC (versus 219.7 Pg C). At 4 °C under SSP5-8.5, pooled bootstrap × GCM median changes were −24.5 Pg C (−39.6 to −10.2 Pg C; −11.5%) for POC and −32.4 Pg C (−47.5 to −20.7 Pg C; −9.0%) for MAOC, compared with −40.3 and −50.7 Pg C here (Supplementary Table 10). Removing BD thus increases projected carbon losses. SoilGrids BD correlates strongly and negatively with SOC at training sites (Pearson r = −0.51) and with predicted 0–30 cm stocks on the grid (r = −0.52), while correlating positively with MAT (r = 0.36 at sites; r = 0.60 on the grid). In the with-BD configuration, BD and coarse fragments accounted for 17% of MAOC and 24% of POC mean |SHAP|; removing BD raised total climate attribution (MAT + MAP + PET/aridity + seasonality/DTR) from 41% to 51% for MAOC and from 26% to 37% for POC. Holding a fixed SoilGrids BD map constant under warming therefore absorbed part of the climate–carbon signal and damped projected losses. Crucially, MAOC loses more carbon than POC while POC loses relatively more in both configurations, leaving our main conclusions unchanged. The earlier unweighted AOA over 16 partly redundant predictors covered 69.6 Mkm², compared with 65.5 Mkm² for the SHAP-weighted reduced-space AOA used here.
+
+Supplementary Note 8 | Area of applicability under 4 °C climates
+For the 12 GCMs reaching 4 °C under SSP5-8.5, the dissimilarity index was recomputed using 4 °C climates alongside baseline standardization, SHAP weights and threshold. On average, 52% of baseline AOA cells (range across GCMs 41–61%) shift outside the AOA, reducing well-supported area to 54% (43–65%) of its baseline extent (~35.5 Mkm²). Projections at 4 °C therefore extrapolate in climate space across roughly half of the area that is well supported today. We retain the fixed baseline AOA for paired budgeting on a constant spatial support and treat this climatic novelty as a key caveat on all 4 °C projections.
+
+Supplementary Figure Legends
+
+Supplementary Fig. 1 | Cross-validated predictive skill. a, Out-of-fold R² for POC and MAOC under site-grouped tenfold cross-validation and 200 km and 500 km spatial-block cross-validation. b,c, Site-grouped out-of-fold predictions versus observations for POC (b) and MAOC (c); hexagon colour indicates observation count (log scale) and the dotted line marks the 1:1 relation.
+
+Supplementary Fig. 2 | Boundary behaviour along the mean annual temperature gradient. Partial responses of boosted trees (solid lines) and a GAM with identical predictors (dashed lines) for POC (a–e) and MAOC (f–j) across land-cover classes, with all other predictors held at training medians. Grey bands denote MAT outside the 5th–95th percentile of training data (1.7–23.5 °C); open circles mark unbounded GAM spline artefacts outside this range. Note logarithmic y axes.
+
+Supplementary Fig. 3 | Downscaled versus raw CMIP6 precipitation changes by GCM. Land-mean changes in annual precipitation from WorldClim 2.1 BIO12 (future minus baseline) and raw CMIP6 precipitation (SSP5-8.5 minus historical 1970–2000) for 2021–2040 (a) and 2081–2100 (b). The excluded model BCC-CSM2-MR is highlighted in orange.
+
+Supplementary Fig. 4 | Ensemble and scenario sensitivity. Global committed changes in POC (a) and MAOC (b) stocks under SSP5-8.5 with 15 (main) and 16 GCMs, and under SSP2-4.5 with 15 and 16 GCMs. Points denote pooled bootstrap × GCM medians and error bars denote 95% intervals. Under SSP2-4.5, only 10 and 2 GCMs reach 3 °C and 4 °C, respectively.
+
+Supplementary Fig. 5 | Domain sensitivity. Relative committed changes (%) in POC (a) and MAOC (b) stocks on the main domain (110.0 Mkm²) and the legacy-like domain (72.4 Mkm²) under SSP5-8.5 (15 GCMs). Points denote pooled bootstrap × GCM medians and error bars denote 95% intervals.
+
+Supplementary Fig. 6 | Radiocarbon turnover-time posteriors and sensitivity to σₘ. a, Posterior predictive distributions of effective single-pool turnover time τ for a new site by soil carbon fraction (σₘ = 20‰). b, Population median exp(μ) and 95% posterior intervals for σₘ = 10, 20 and 40‰.
+
+Supplementary Fig. 7 | Committed stock changes across all global warming levels. Ensemble-mean changes in 0–30 cm POC (a,c,e,g) and MAOC (b,d,f,h) stocks (kg C m⁻²) at 1.5, 2, 3 and 4 °C under SSP5-8.5 (15 GCMs at 1.5–3 °C; 12 at 4 °C).
+
+Supplementary Fig. 8 | GCM agreement on the sign of stock change. Fraction of GCMs agreeing with the sign of the ensemble-mean change for POC (a,c) and MAOC (b,d) at 2 °C and 4 °C under SSP5-8.5.
+
+Supplementary Fig. 9 | Inter-GCM spread in committed stock changes. Global committed changes in POC (a) and MAOC (b) stocks from full-data models for each individual GCM at 1.5–4 °C under SSP5-8.5. The excluded BCC-CSM2-MR is plotted separately (orange diamonds; does not reach 4 °C).
+
+Supplementary Fig. 10 | Global topsoil mineral classes. a, Proportion of high-activity clay minerals (p_HM) in topsoil from Ito and Wagai¹⁶; cells with p_HM ≥ 0.5 are classified as HM. b, Land-cover area (Mkm²) by mineral class within the main mineral-soil domain.
+
+Supplementary Fig. 11 | Present-day stocks and POC fraction by soil depth layer. Present-day POC (a,d,g) and MAOC (b,e,h) stocks per 10 cm of depth (kg C m⁻² per 10 cm) and stock-based fPOC (c,f,i) for the 0–5 cm (a–c), 5–15 cm (d–f) and 15–30 cm (g–i) layers. Grey shading denotes land outside the mineral-soil domain.
+
+Supplementary Tables
+
+Supplementary Table 1 | Global committed changes in 0–30 cm POC and MAOC stocks. Pooled bootstrap × GCM medians (95% intervals) of absolute (Pg C) and relative (%) stock changes. The 15-model SSP5-8.5 ensemble represents the main result.
+Scenario | Ensemble | GWL | n GCMs | ΔPOC (Pg C) | ΔPOC (%) | ΔMAOC (Pg C) | ΔMAOC (%)
+SSP5-8.5 | 15 (main) | 1.5 °C | 15 | −14.6 (−23.9 to −8.4) | −6.6 (−10.4 to −4.0) | −16.6 (−28.2 to −9.8) | −4.3 (−7.2 to −2.6)
+SSP5-8.5 | 15 (main) | 2 °C | 15 | −20.2 (−31.1 to −11.6) | −9.1 (−13.3 to −5.6) | −23.7 (−37.5 to −14.2) | −6.2 (−9.7 to −3.8)
+SSP5-8.5 | 15 (main) | 3 °C | 15 | −30.5 (−45.3 to −19.0) | −13.7 (−19.0 to −9.0) | −37.3 (−56.7 to −24.1) | −9.8 (−14.7 to −6.4)
+SSP5-8.5 | 15 (main) | 4 °C | 12 | −40.3 (−58.1 to −25.9) | −18.1 (−24.4 to −12.5) | −50.7 (−73.2 to −33.6) | −13.2 (−18.9 to −9.0)
+SSP5-8.5 | 16 (with BCC-CSM2-MR) | 1.5 °C | 16 | −14.4 (−23.9 to −6.8) | −6.5 (−10.3 to −3.2) | −16.1 (−28.0 to 19.6) | −4.2 (−7.2 to 5.2)
+SSP5-8.5 | 16 (with BCC-CSM2-MR) | 2 °C | 16 | −19.9 (−31.0 to −10.6) | −9.0 (−13.2 to −5.0) | −23.1 (−37.2 to 9.8) | −6.1 (−9.6 to 2.6)
+SSP5-8.5 | 16 (with BCC-CSM2-MR) | 3 °C | 16 | −30.3 (−45.0 to −18.1) | −13.6 (−19.0 to −8.7) | −36.7 (−56.4 to −7.8) | −9.6 (−14.6 to −2.0)
+SSP5-8.5 | 16 (with BCC-CSM2-MR) | 4 °C | 12 | −40.3 (−58.1 to −25.9) | −18.1 (−24.4 to −12.5) | −50.7 (−73.2 to −33.6) | −13.2 (−18.9 to −9.0)
+SSP2-4.5 | 15 | 1.5 °C | 15 | −14.0 (−22.8 to −7.8) | −6.3 (−9.8 to −3.8) | −16.0 (−26.1 to −8.9) | −4.2 (−6.7 to −2.4)
+SSP2-4.5 | 15 | 2 °C | 15 | −19.5 (−30.2 to −11.6) | −8.8 (−12.9 to −5.5) | −22.5 (−35.9 to −14.6) | −5.9 (−9.2 to −3.9)
+SSP2-4.5 | 15 | 3 °C | 10 | −29.2 (−43.6 to −17.7) | −13.2 (−18.5 to −8.5) | −34.7 (−52.3 to −23.0) | −9.1 (−13.5 to −6.1)
+SSP2-4.5 | 15 | 4 °C | 2 | −40.2 (−58.8 to −25.7) | −18.4 (−24.6 to −12.3) | −48.1 (−69.5 to −33.7) | −12.7 (−17.9 to −8.8)
+SSP2-4.5 | 16 (with BCC-CSM2-MR) | 1.5 °C | 16 | −13.8 (−22.7 to −6.5) | −6.2 (−9.8 to −3.0) | −15.7 (−26.0 to 19.5) | −4.1 (−6.7 to 5.0)
+SSP2-4.5 | 16 (with BCC-CSM2-MR) | 2 °C | 16 | −19.2 (−30.0 to −10.4) | −8.7 (−12.8 to −4.9) | −22.0 (−35.7 to 10.8) | −5.8 (−9.1 to 2.8)
+SSP2-4.5 | 16 (with BCC-CSM2-MR) | 3 °C | 10 | −29.2 (−43.6 to −17.7) | −13.2 (−18.5 to −8.5) | −34.7 (−52.3 to −23.0) | −9.1 (−13.5 to −6.1)
+SSP2-4.5 | 16 (with BCC-CSM2-MR) | 4 °C | 2 | −40.2 (−58.8 to −25.7) | −18.4 (−24.6 to −12.3) | −48.1 (−69.5 to −33.7) | −12.7 (−17.9 to −8.8)
+
+Supplementary Table 2 | Committed changes by climate zone, land cover and AOA (SSP5-8.5, 15-model ensemble). Pooled bootstrap × GCM medians (95% intervals).
+Subset | GWL | ΔPOC (Pg C) | ΔPOC (%) | ΔMAOC (Pg C) | ΔMAOC (%)
+Boreal–polar | 2 °C | −6.9 (−14.2 to −1.4) | −9.6 | −2.8 (−7.5 to 0.3) | −3.4
+Boreal–polar | 4 °C | −16.2 (−28.6 to −5.1) | −22.0 | −7.8 (−17.1 to −2.0) | −9.7
+Temperate humid | 2 °C | −4.3 (−8.1 to −2.2) | −7.2 | −10.9 (−16.1 to −7.1) | −8.9
+Temperate humid | 4 °C | −8.5 (−13.0 to −5.4) | −14.2 | −20.4 (−27.4 to −14.8) | −16.9
+Tropical humid | 2 °C | −4.5 (−10.1 to −1.7) | −9.5 | −3.3 (−9.2 to 0.4) | −3.6
+Tropical humid | 4 °C | −7.5 (−16.0 to −3.1) | −15.8 | −9.2 (−21.5 to −1.8) | −10.0
+Dryland | 2 °C | −3.9 (−5.3 to −2.4) | −9.6 | −6.7 (−9.8 to −3.7) | −7.7
+Dryland | 4 °C | −7.5 (−9.9 to −5.3) | −18.5 | −12.7 (−17.4 to −7.5) | −14.7
+Cropland | 2 °C | −2.3 (−3.5 to −1.2) | −7.3 | −6.6 (−9.5 to −4.2) | −6.9
+Cropland | 4 °C | −4.2 (−6.1 to −2.4) | −13.3 | −13.4 (−18.5 to −9.3) | −14.0
+Forest | 2 °C | −11.9 (−19.1 to −6.4) | −9.1 | −10.9 (−19.4 to −5.2) | −5.6
+Forest | 4 °C | −23.1 (−34.1 to −13.7) | −17.6 | −24.7 (−38.9 to −14.3) | −12.7
+Grassland | 2 °C | −1.7 (−2.5 to −1.1) | −10.3 | −3.1 (−4.3 to −2.0) | −9.2
+Grassland | 4 °C | −3.1 (−4.1 to −2.2) | −18.7 | −5.5 (−7.0 to −3.9) | −16.5
+Shrubland | 2 °C | −1.3 (−1.9 to −0.9) | −10.6 | −2.0 (−2.9 to −1.2) | −7.5
+Shrubland | 4 °C | −2.6 (−3.5 to −1.9) | −20.7 | −3.8 (−5.3 to −2.6) | −14.6
+Tundra | 2 °C | −2.7 (−6.0 to −0.6) | −9.3 | −1.2 (−2.8 to 0.0) | −3.6
+Tundra | 4 °C | −7.1 (−13.5 to −2.2) | −24.0 | −3.1 (−6.6 to −0.9) | −9.9
+Inside AOA | 2 °C | −10.4 (−15.6 to −6.6) | −8.9 | −16.1 (−24.6 to −10.3) | −7.1
+Inside AOA | 4 °C | −20.1 (−27.4 to −14.1) | −17.2 | −33.0 (−46.4 to −23.0) | −14.6
+Outside AOA | 2 °C | −9.7 (−16.1 to −4.7) | −9.3 | −7.5 (−13.5 to −3.4) | −4.8
+Outside AOA | 4 °C | −20.0 (−31.4 to −10.7) | −19.1 | −17.4 (−28.1 to −9.8) | −11.2
+
+Supplementary Table 3 | Carbon partitioning metrics (SSP5-8.5, 15-model ensemble). Pooled bootstrap × GCM medians (95% intervals); ratios and shares were computed within each member prior to pooling.
+GWL | MAOC:POC loss ratio | MAOC:POC ratio inside AOA | MAOC share of net loss | POC share of net loss | Rel. POC − rel. MAOC (pp) | ΔfPOC area (pp) | ΔfPOC stock (pp)
+1.5 °C | 1.16 (0.67 to 1.93) | 1.57 (0.96 to 2.42) | 0.54 (0.40 to 0.66) | 0.46 (0.34 to 0.60) | −2.2 (−5.0 to 0.4) | −0.49 (−1.21 to 0.06) | −0.53 (−1.25 to 0.10)
+2 °C | 1.19 (0.70 to 1.97) | 1.59 (0.99 to 2.42) | 0.54 (0.41 to 0.66) | 0.46 (0.34 to 0.59) | −2.8 (−6.6 to 0.7) | −0.63 (−1.60 to 0.16) | −0.70 (−1.68 to 0.18)
+3 °C | 1.25 (0.75 to 2.05) | 1.63 (1.03 to 2.43) | 0.56 (0.43 to 0.67) | 0.44 (0.33 to 0.57) | −3.8 (−9.3 to 1.6) | −0.83 (−2.27 to 0.45) | −0.99 (−2.48 to 0.41)
+4 °C | 1.27 (0.78 to 2.03) | 1.67 (1.07 to 2.43) | 0.56 (0.44 to 0.67) | 0.44 (0.33 to 0.56) | −4.7 (−11.6 to 2.1) | −1.03 (−2.82 to 0.66) | −1.29 (−3.23 to 0.59)
+
+Supplementary Table 4 | Hierarchical radiocarbon turnover times by fraction and assumed measurement error σₘ. exp(μ) denotes the population median turnover time (years; 95% posterior interval); the new-site column gives the 95% posterior predictive interval.
+Fraction | n obs. | n studies | σₘ (‰) | exp(μ) (yr) | New site (yr) | Held-out 90% coverage (%)
+MAOC (heavy fraction) | 514 | 44 | 10 | 255 (201–323) | 44–2,131 | 88
+MAOC (heavy fraction) | 514 | 44 | 20 | 252 (197–322) | 32–2,055 | 92
+MAOC (heavy fraction) | 514 | 44 | 40 | 253 (195–325) | 38–2,374 | 91
+POC, free + occluded light (C-weighted) | 155 | 12 | 10 | 25 (3–119) | 1–6,506 | 96
+POC, free + occluded light (C-weighted) | 155 | 12 | 20 | 20 (2–104) | 1–4,536 | 97
+POC, free + occluded light (C-weighted) | 155 | 12 | 40 | 2 (1–16) | 1–807 | 91
+POC, light (unspecified) | 283 | 24 | 10 | 96 (34–231) | 2–11,558 | 97
+POC, light (unspecified) | 283 | 24 | 20 | 90 (29–225) | 2–14,343 | 98
+POC, light (unspecified) | 283 | 24 | 40 | 49 (8–166) | 2–9,323 | 99
+POC, free light | 222 | 23 | 10 | 25 (4–81) | 1–5,858 | 90
+POC, free light | 222 | 23 | 20 | 6 (1–32) | 1–5,068 | 95
+POC, free light | 222 | 23 | 40 | 2 (1–10) | 1–1,720 | 94
+POC, occluded light | 179 | 14 | 10 | 102 (25–314) | 2–5,871 | 89
+POC, occluded light | 179 | 14 | 20 | 70 (9–273) | 2–7,796 | 96
+POC, occluded light | 179 | 14 | 40 | 32 (3–203) | 1–6,985 | 99
+
+Supplementary Table 5 | Conditional relaxation scenarios (SSP5-8.5, 15-model ensemble). Committed and realized stock changes (Pg C) and realized fractions (%); pooled bootstrap × GCM × τ medians (95% intervals). POC rows represent sensitivity analyses because POC τ is not identifiable. 'Single τ' uses τ = exp(μ) rather than the population distribution.
+Fraction (τ) | GWL | Arrival years | Committed (Pg C) | Realized at arrival (Pg C) | Realized at arrival (%) | Realized +100 yr (%) | Single τ: at arrival / +100 yr (%)
+MAOC | 1.5 °C | 2013–2041 | −16.6 (−28.2 to −9.8) | −1.9 (−3.7 to −1.0) | 12 (8 to 16) | 43 (37 to 48) | 8 / 37
+MAOC | 2 °C | 2023–2054 | −23.7 (−37.5 to −14.2) | −3.1 (−5.6 to −1.7) | 13 (10 to 17) | 43 (38 to 49) | 9 / 38
+MAOC | 3 °C | 2041–2077 | −37.3 (−56.7 to −24.1) | −5.9 (−10.2 to −3.7) | 16 (12 to 21) | 45 (39 to 50) | 11 / 40
+MAOC | 4 °C | 2055–2084 | −50.7 (−73.2 to −33.6) | −8.9 (−14.4 to −5.6) | 18 (14 to 22) | 45 (39 to 51) | 13 / 41
+POC (free + occluded; sensitivity) | 1.5 °C | 2013–2041 | −14.6 (−23.9 to −8.4) | −6.9 (−12.3 to −3.4) | 48 (29 to 65) | 77 (60 to 89) | 60 / 100
+POC (free + occluded; sensitivity) | 2 °C | 2023–2054 | −20.2 (−31.1 to −11.6) | −10.0 (−16.7 to −5.1) | 51 (32 to 68) | 77 (60 to 90) | 65 / 100
+POC (free + occluded; sensitivity) | 3 °C | 2041–2077 | −30.5 (−45.3 to −19.0) | −16.3 (−25.9 to −8.9) | 54 (35 to 71) | 78 (61 to 90) | 72 / 100
+POC (free + occluded; sensitivity) | 4 °C | 2055–2084 | −40.3 (−58.1 to −25.9) | −22.3 (−34.3 to −12.6) | 56 (37 to 72) | 78 (62 to 90) | 75 / 100
+POC (light unspecified; sensitivity) | 1.5 °C | 2013–2041 | −14.6 (−23.9 to −8.4) | −4.5 (−8.4 to −2.3) | 31 (20 to 43) | 62 (47 to 72) | 20 / 74
+POC (light unspecified; sensitivity) | 2 °C | 2023–2054 | −20.2 (−31.1 to −11.6) | −6.7 (−11.6 to −3.4) | 34 (22 to 45) | 62 (47 to 73) | 24 / 75
+POC (light unspecified; sensitivity) | 3 °C | 2041–2077 | −30.5 (−45.3 to −19.0) | −11.3 (−18.4 to −6.1) | 38 (25 to 49) | 63 (48 to 73) | 30 / 77
+POC (light unspecified; sensitivity) | 4 °C | 2055–2084 | −40.3 (−58.1 to −25.9) | −15.6 (−24.5 to −8.8) | 40 (27 to 51) | 63 (48 to 74) | 33 / 78
+
+Supplementary Table 6 | MAOC change, saturation decline and deficit expansion by mineral class (SSP5-8.5, 15-model ensemble). Pooled bootstrap × GCM medians (95% intervals). Δdeficit equals −ΔMAOC. Baseline saturation and deficit are from the full-data models.
+Stratum | GWL | ΔMAOC (%) | Decline in saturation (pp) | Δdeficit (Pg C) | Baseline saturation | Baseline deficit (Pg C)
+HM, all vegetated | 2 °C | −6.3 (−9.3 to −4.0) | 1.3 (0.8–2.0) | 18.3 (11.2 to 28.0) | 0.21 | 1,114.4
+HM, all vegetated | 4 °C | −13.2 (−17.8 to −9.3) | 2.7 (1.9–3.8) | 38.0 (26.4 to 53.6) | 0.21 | 1,114.4
+LM, all vegetated | 2 °C | −5.8 (−11.5 to −1.8) | 2.5 (0.7–4.9) | 5.2 (1.6 to 10.3) | 0.42 | 119.7
+LM, all vegetated | 4 °C | −13.6 (−23.8 to −5.7) | 5.7 (2.5–10.6) | 11.9 (5.1 to 21.9) | 0.42 | 119.7
+HM, temperate humid cropland | 2 °C | −8.9 (−12.7 to −5.7) | 2.2 (1.4–3.3) | 3.6 (2.3 to 5.2) | 0.26 | 117.6
+HM, temperate humid cropland | 4 °C | −16.8 (−22.5 to −12.2) | 4.3 (3.0–5.8) | 6.8 (4.7 to 9.3) | 0.26 | 117.6
+LM, temperate humid cropland | 2 °C | −11.4 (−17.1 to −6.7) | 4.6 (2.6–7.3) | 0.6 (0.3 to 0.9) | 0.41 | 7.4
+LM, temperate humid cropland | 4 °C | −19.6 (−28.1 to −12.1) | 8.0 (4.7–12.1) | 1.0 (0.6 to 1.5) | 0.41 | 7.4
+HM, temperate humid forest | 2 °C | −7.7 (−12.7 to −4.5) | 2.9 (1.6–4.9) | 3.6 (2.1 to 6.1) | 0.38 | 77.4
+HM, temperate humid forest | 4 °C | −15.0 (−21.0 to −10.2) | 5.6 (3.7–8.1) | 7.0 (4.7 to 10.3) | 0.38 | 77.4
+LM, temperate humid forest | 2 °C | −12.2 (−18.0 to −7.6) | 6.2 (3.7–9.6) | 1.5 (0.9 to 2.3) | 0.53 | 11.4
+LM, temperate humid forest | 4 °C | −21.7 (−29.2 to −14.3) | 11.0 (7.1–15.5) | 2.7 (1.7 to 3.7) | 0.53 | 11.4
+
+Supplementary Table 7 | Cross-validated predictive skill. Out-of-fold R² and RMSE (g C kg⁻¹) on the original concentration scale. The final column reports R² for the earlier configuration including bulk density as a predictor (POC/MAOC; Supplementary Note 7).
+Scheme | Groups | POC R² | POC RMSE | MAOC R² | MAOC RMSE | R² with bulk density
+Site-grouped tenfold | 1,786 | 0.39 | 11.0 | 0.49 | 10.4 | 0.39 / 0.50
+200 km blocks | 618 | 0.35 | 11.4 | 0.41 | 11.2 | 0.36 / 0.42
+500 km blocks | 295 | 0.35 | 11.4 | 0.40 | 11.2 | 0.32 / 0.41
+GAM, site-grouped | 1,786 | 0.17 | – | 0.32 | – | –
+Full-data model, in-sample | – | 0.69 | – | 0.66 | – | –
+
+Supplementary Table 8 | MAOC radiocarbon turnover time by climate zone. Hierarchical fit with σₘ = 20‰; exp(μ) in years (95% posterior interval).
+Zone | n obs. | n studies | n sites | exp(μ) (yr)
+All (global) | 514 | 44 | 125 | 252.4 (197–322)
+Temperate humid | 283 | 28 | 69 | 297.8 (234.7–375.4)
+Tropical humid | 94 | 9 | 14 | 38 (4–185)
+Dryland | 133 | 11 | 40 | 157 (14–401)
+Boreal–polar | 4 | 2 | – | Not fitted
+
+Supplementary Table 9 | Sensitivity of the realized MAOC fraction to temperature-dependent turnover. Evaluated on the same population-τ integrator as the main scenarios (equation (15)) with equation (17) embedded; Q₁₀ = 1 recovers the main-text realized fractions. ΔT rises linearly from 1985 to (GWL − 0.5) °C at arrival (accounting for ~0.5 °C of warming by 1985).
+Q₁₀ | 2 °C: at arrival (%) | 2 °C: +100 yr (%) | 4 °C: at arrival (%) | 4 °C: +100 yr (%)
+1 (constant τ) | 13 | 43 | 18 | 45
+1.5 | 14 | 45 | 19 | 49
+2 | 14 | 46 | 20 | 51
+
+Supplementary Table 10 | Effect of removing bulk density from concentration predictors. Baseline stocks are from the full-data models; projected changes are pooled bootstrap × GCM medians (95% intervals) under SSP5-8.5 (15 GCMs).
+Quantity | With bulk density (earlier configuration) | Without bulk density (this study)
+Baseline POC (Pg C) | 218.6 | 219.7
+Baseline MAOC (Pg C) | 352.5 | 384.5
+ΔPOC at 2 °C (Pg C) | −12.3 (−21.8 to −4.7) | −20.2 (−31.1 to −11.6)
+ΔMAOC at 2 °C (Pg C) | −15.3 (−24.2 to −8.8) | −23.7 (−37.5 to −14.2)
+ΔPOC at 4 °C (Pg C) | −24.5 (−39.6 to −10.2) | −40.3 (−58.1 to −25.9)
+ΔMAOC at 4 °C (Pg C) | −32.4 (−47.5 to −20.7) | −50.7 (−73.2 to −33.6)
+ΔPOC at 4 °C (%) | −11.5 (−17.8 to −5.1) | −18.1 (−24.4 to −12.5)
+ΔMAOC at 4 °C (%) | −9.0 (−13.1 to −5.7) | −13.2 (−18.9 to −9.0)
+AOA area (Mkm²) | 69.6 | 65.5
+
+Supplementary References
+[Supplementary References 1–20: unchanged from V4.]

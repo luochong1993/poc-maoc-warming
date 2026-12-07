@@ -1,0 +1,525 @@
+{
+ "method": {
+  "GWL_offset_C": 0.5,
+  "dt": 0.1,
+  "note": "tau(t)=tau0*Q10^(-(T-T1985)/10); T-T1985 linear to (GWL-0.5)\u00b0C at arrival (accounting for ~0.5\u00b0C of warming by 1985). Q10=1 recovers constant-tau main operator of 72_relaxation_v3.py."
+ },
+ "rows": [
+  {
+   "q10": 1.0,
+   "gwl": 1.5,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2013.0,
+    2041.0
+   ],
+   "arrival_year_median": 2028.0,
+   "committed_bootxGCM_95": [
+    -28.22152173583993,
+    -16.557138738538384,
+    -9.81407821071237
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -3.6873776242990854,
+    -1.916057312253991,
+    -1.0014329937549293
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -12.334364863525193,
+    -6.995203740080941,
+    -4.137515801454968
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.0781786047697982,
+    0.11568016341413356,
+    0.15601801143989324
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.36851965315862967,
+    0.4260081790427082,
+    0.48077478995037426
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 1.0,
+   "ref_fraction_arrival": [
+    0.07817860480000001,
+    0.11568016340000001,
+    0.15601801140000002
+   ],
+   "ref_fraction_100": [
+    0.3685196532,
+    0.42600817900000004,
+    0.48077479
+   ],
+   "abs_diff_arrival_median": 1.4133555437112477e-11,
+   "matches_main_operator": true
+  },
+  {
+   "q10": 1.5,
+   "gwl": 1.5,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2013.0,
+    2041.0
+   ],
+   "arrival_year_median": 2028.0,
+   "committed_bootxGCM_95": [
+    -28.22152173583993,
+    -16.557138738538384,
+    -9.81407821071237
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -3.7703832710889684,
+    -1.9589141643865724,
+    -1.0255750803836572
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -12.596926703283561,
+    -7.151103685007492,
+    -4.226553434772089
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.08008336163802429,
+    0.11834216329530697,
+    0.15933207089857693
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.3772884528317489,
+    0.43539600253092925,
+    0.4902122143937445
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 1.0
+  },
+  {
+   "q10": 2.0,
+   "gwl": 1.5,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2013.0,
+    2041.0
+   ],
+   "arrival_year_median": 2028.0,
+   "committed_bootxGCM_95": [
+    -28.22152173583993,
+    -16.557138738538384,
+    -9.81407821071237
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -3.830353388486771,
+    -1.9910095316632048,
+    -1.0424089100381757
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -12.781493049024801,
+    -7.259808631937833,
+    -4.293786340786383
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.08145033358958707,
+    0.1203139325571584,
+    0.1617233449095251
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.38364141970558124,
+    0.44203847759449816,
+    0.4966426707018203
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 1.0
+  },
+  {
+   "q10": 1.0,
+   "gwl": 2.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2023.0,
+    2054.0
+   ],
+   "arrival_year_median": 2040.0,
+   "committed_bootxGCM_95": [
+    -37.46481474746751,
+    -23.7018136239235,
+    -14.198526284605935
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -5.649573433718774,
+    -3.1291521251240164,
+    -1.683562384049949
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -16.668552095422278,
+    -10.20844386201589,
+    -6.0134516738151005
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.09770707049982594,
+    0.13236322310336052,
+    0.17294213758404556
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.3759183719969203,
+    0.43314615873544393,
+    0.4869289148308817
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 1.5,
+   "ref_fraction_arrival": [
+    0.0977070705,
+    0.1323632231,
+    0.17294213760000002
+   ],
+   "ref_fraction_100": [
+    0.375918372,
+    0.4331461587,
+    0.4869289148
+   ],
+   "abs_diff_arrival_median": 3.3605063176622707e-12,
+   "matches_main_operator": true
+  },
+  {
+   "q10": 1.5,
+   "gwl": 2.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2023.0,
+    2054.0
+   ],
+   "arrival_year_median": 2040.0,
+   "committed_bootxGCM_95": [
+    -37.46481474746751,
+    -23.7018136239235,
+    -14.198526284605935
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -5.832203601389617,
+    -3.2372042074414464,
+    -1.7426853250676386
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -17.186966219928532,
+    -10.53358095539216,
+    -6.2129425134019876
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.10121289514218754,
+    0.136812789665152,
+    0.17853523503079466
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.38936743262537876,
+    0.44718940128291407,
+    0.5012345422109492
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 1.5
+  },
+  {
+   "q10": 2.0,
+   "gwl": 2.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2023.0,
+    2054.0
+   ],
+   "arrival_year_median": 2040.0,
+   "committed_bootxGCM_95": [
+    -37.46481474746751,
+    -23.7018136239235,
+    -14.198526284605935
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -5.96544407890495,
+    -3.3137316976322477,
+    -1.7849813863050004
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -17.570302713750817,
+    -10.771007288659343,
+    -6.36157403254838
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.10377778598288706,
+    0.14012106856661566,
+    0.18258747354407098
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.3988294171430141,
+    0.45728870326493054,
+    0.5113513680000477
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 1.5
+  },
+  {
+   "q10": 1.0,
+   "gwl": 3.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2041.0,
+    2077.0
+   ],
+   "arrival_year_median": 2059.0,
+   "committed_bootxGCM_95": [
+    -56.71593948678077,
+    -37.260292481913496,
+    -24.084490805278037
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -10.238348410190298,
+    -5.904779491974204,
+    -3.6929587763613174
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -26.115628600244726,
+    -16.502891877244735,
+    -10.65952233741259
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.12148433001273734,
+    0.1588643883993899,
+    0.20999901416369404
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.3863182000693253,
+    0.4455467801062969,
+    0.5004877078862677
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 2.5,
+   "ref_fraction_arrival": [
+    0.12148433,
+    0.1588643884,
+    0.2099990142
+   ],
+   "ref_fraction_100": [
+    0.3863182001,
+    0.44554678010000004,
+    0.5004877079
+   ],
+   "abs_diff_arrival_median": 6.100953076071391e-13,
+   "matches_main_operator": true
+  },
+  {
+   "q10": 1.5,
+   "gwl": 3.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2041.0,
+    2077.0
+   ],
+   "arrival_year_median": 2059.0,
+   "committed_bootxGCM_95": [
+    -56.71593948678077,
+    -37.260292481913496,
+    -24.084490805278037
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -10.791024629119596,
+    -6.239174270581169,
+    -3.904819221803981
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -27.453424986017076,
+    -17.37036632634418,
+    -11.227223796817198
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.12859989516525594,
+    0.1677815247081214,
+    0.2206476680029381
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.40875526537014517,
+    0.46893008889516175,
+    0.5240285166066351
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 2.5
+  },
+  {
+   "q10": 2.0,
+   "gwl": 3.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 15,
+   "arrival_year_min_max": [
+    2041.0,
+    2077.0
+   ],
+   "arrival_year_median": 2059.0,
+   "committed_bootxGCM_95": [
+    -56.71593948678077,
+    -37.260292481913496,
+    -24.084490805278037
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -11.210600090079815,
+    -6.48032615962463,
+    -4.0591595906218
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -28.42120002113304,
+    -17.980325099795706,
+    -11.637025101286744
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.13383311072168227,
+    0.17438294178557,
+    0.22887161693650146
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.42541882175447804,
+    0.4855923301010082,
+    0.5405640041031288
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 2.5
+  },
+  {
+   "q10": 1.0,
+   "gwl": 4.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 12,
+   "arrival_year_min_max": [
+    2055.0,
+    2084.0
+   ],
+   "arrival_year_median": 2072.5,
+   "committed_bootxGCM_95": [
+    -73.18543379558294,
+    -50.709163395839994,
+    -33.623046618199396
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -14.421214501963863,
+    -8.855000411780352,
+    -5.59714603314438
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -34.72581938678846,
+    -22.701543293206008,
+    -15.097764478943427
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.13918144301367166,
+    0.1754339180987985,
+    0.22385249896123352
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.3941478901350268,
+    0.45306803474646995,
+    0.5076759418196859
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 3.5,
+   "ref_fraction_arrival": [
+    0.13918144300000002,
+    0.1754339181,
+    0.223852499
+   ],
+   "ref_fraction_100": [
+    0.3941478901,
+    0.4530680347,
+    0.5076759418
+   ],
+   "abs_diff_arrival_median": 1.20151111282496e-12,
+   "matches_main_operator": true
+  },
+  {
+   "q10": 1.5,
+   "gwl": 4.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 12,
+   "arrival_year_min_max": [
+    2055.0,
+    2084.0
+   ],
+   "arrival_year_median": 2072.5,
+   "committed_bootxGCM_95": [
+    -73.18543379558294,
+    -50.709163395839994,
+    -33.623046618199396
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -15.424990798094075,
+    -9.55589261703399,
+    -6.053589263146376
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -37.01529069641999,
+    -24.34109977111882,
+    -16.197977151524018
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.15061464130844715,
+    0.18925378582372604,
+    0.2398030142476372
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.4259699067350796,
+    0.4858182306655361,
+    0.5407059425097126
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 3.5
+  },
+  {
+   "q10": 2.0,
+   "gwl": 4.0,
+   "ssp": "ssp585",
+   "set": "noBCC",
+   "n_gcm": 12,
+   "arrival_year_min_max": [
+    2055.0,
+    2084.0
+   ],
+   "arrival_year_median": 2072.5,
+   "committed_bootxGCM_95": [
+    -73.18543379558294,
+    -50.709163395839994,
+    -33.623046618199396
+   ],
+   "realized_to_arrival_bootxGCMxtau_95": [
+    -16.212606972528796,
+    -10.082954937300988,
+    -6.406050025057537
+   ],
+   "realized_100yr_bootxGCMxtau_95": [
+    -38.715109322121855,
+    -25.52571690111179,
+    -16.992676594343216
+   ],
+   "fraction_realized_at_arrival_bootxGCMxtau_95": [
+    0.15938669930892999,
+    0.19970414307957463,
+    0.2520084575374305
+   ],
+   "fraction_realized_100yr_bootxGCMxtau_95": [
+    0.4493308209437294,
+    0.5095214103460557,
+    0.5641437626986737
+   ],
+   "gwl_1985_assumed_C": 0.5,
+   "deltaT_at_arrival_C": 3.5
+  }
+ ]
+}

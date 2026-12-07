@@ -1,0 +1,115 @@
+{
+  "status": "PROVISIONAL ELIGIBILITY ONLY; no tau fitted; density-to-size harmonization and mineral flags unvalidated",
+  "archive_version_in_filename": "2.9.9.2025-08-14",
+  "all_fraction_rows": 8677,
+  "base_density_14c_year_depth_coord_rows": 1256,
+  "screened_rows": 1236,
+  "screened_profiles": 297,
+  "screened_studies": 48,
+  "counts_by_zone_pool": [
+    {
+      "probe_zone": "boreal_polar",
+      "probe_pool": "MAOC_proxy",
+      "rows": 5,
+      "profiles": 4,
+      "studies": 3,
+      "layers": 5
+    },
+    {
+      "probe_zone": "boreal_polar",
+      "probe_pool": "fPOC_proxy",
+      "rows": 10,
+      "profiles": 7,
+      "studies": 4,
+      "layers": 10
+    },
+    {
+      "probe_zone": "boreal_polar",
+      "probe_pool": "oPOC_proxy",
+      "rows": 2,
+      "profiles": 1,
+      "studies": 1,
+      "layers": 2
+    },
+    {
+      "probe_zone": "dryland",
+      "probe_pool": "MAOC_proxy",
+      "rows": 114,
+      "profiles": 58,
+      "studies": 11,
+      "layers": 103
+    },
+    {
+      "probe_zone": "dryland",
+      "probe_pool": "fPOC_proxy",
+      "rows": 89,
+      "profiles": 58,
+      "studies": 12,
+      "layers": 89
+    },
+    {
+      "probe_zone": "dryland",
+      "probe_pool": "oPOC_proxy",
+      "rows": 39,
+      "profiles": 16,
+      "studies": 4,
+      "layers": 28
+    },
+    {
+      "probe_zone": "temperate_humid",
+      "probe_pool": "MAOC_proxy",
+      "rows": 331,
+      "profiles": 160,
+      "studies": 27,
+      "layers": 270
+    },
+    {
+      "probe_zone": "temperate_humid",
+      "probe_pool": "fPOC_proxy",
+      "rows": 280,
+      "profiles": 126,
+      "studies": 26,
+      "layers": 236
+    },
+    {
+      "probe_zone": "temperate_humid",
+      "probe_pool": "oPOC_proxy",
+      "rows": 163,
+      "profiles": 86,
+      "studies": 13,
+      "layers": 151
+    },
+    {
+      "probe_zone": "tropical_humid",
+      "probe_pool": "MAOC_proxy",
+      "rows": 103,
+      "profiles": 67,
+      "studies": 9,
+      "layers": 94
+    },
+    {
+      "probe_zone": "tropical_humid",
+      "probe_pool": "fPOC_proxy",
+      "rows": 54,
+      "profiles": 48,
+      "studies": 7,
+      "layers": 52
+    },
+    {
+      "probe_zone": "tropical_humid",
+      "probe_pool": "oPOC_proxy",
+      "rows": 46,
+      "profiles": 42,
+      "studies": 5,
+      "layers": 46
+    }
+  ],
+  "paired_layer_MAOC_and_any_POC": 372,
+  "paired_layer_all3": 226,
+  "full3_missing_Cfraction_weights_rows": 123,
+  "sample_year_range": [
+    1949.0,
+    2022.0
+  ],
+  "fraction_14c_does_not_identify_tau_by_itself": true
+}

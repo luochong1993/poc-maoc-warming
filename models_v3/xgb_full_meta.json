@@ -1,0 +1,119 @@
+{
+  "features": [
+    "clim_MAT",
+    "clim_DTR",
+    "clim_TSEAS",
+    "clim_MAP",
+    "clim_PSEAS",
+    "clim_PET",
+    "moisture_deficit",
+    "clim_AI",
+    "elev",
+    "sg_phh2o_interval_weighted",
+    "sg_cfvo_interval_weighted",
+    "sg_clay_interval_weighted",
+    "sg_silt_interval_weighted",
+    "sg_sand_interval_weighted",
+    "sg_cs_interval_weighted",
+    "depth_top_cm",
+    "depth_bot_cm",
+    "thickness_cm",
+    "method_density",
+    "method_particle_size",
+    "method_particle_size+density",
+    "landcover_Cropland",
+    "landcover_Forest",
+    "landcover_Grassland",
+    "landcover_Shrubland",
+    "landcover_Tundra"
+  ],
+  "dummy_cols": [
+    "method_density",
+    "method_particle_size",
+    "method_particle_size+density",
+    "landcover_Cropland",
+    "landcover_Forest",
+    "landcover_Grassland",
+    "landcover_Shrubland",
+    "landcover_Tundra"
+  ],
+  "num": [
+    "clim_MAT",
+    "clim_DTR",
+    "clim_TSEAS",
+    "clim_MAP",
+    "clim_PSEAS",
+    "clim_PET",
+    "moisture_deficit",
+    "clim_AI",
+    "elev",
+    "sg_phh2o_interval_weighted",
+    "sg_cfvo_interval_weighted",
+    "sg_clay_interval_weighted",
+    "sg_silt_interval_weighted",
+    "sg_sand_interval_weighted",
+    "sg_cs_interval_weighted",
+    "depth_top_cm",
+    "depth_bot_cm",
+    "thickness_cm"
+  ],
+  "cat": [
+    "method",
+    "landcover"
+  ],
+  "seed": 20261125,
+  "log_y": true,
+  "smear": "Duan 1983, estimated on the training rows of the same fit only",
+  "models": {
+    "POC_g_kg": {
+      "path": "/workspace/topic2_POC_MAOC/revision_2026-11-25/models_v3/xgb_POC_g_kg_full.json",
+      "smear": 1.1584106043745868,
+      "cfg": {
+        "max_depth": 4,
+        "min_child_weight": 10,
+        "reg_lambda": 2.0,
+        "reg_alpha": 0.5
+      },
+      "n_estimators": 221,
+      "train_minus_siteOOF_R2": 0.302648780135352,
+      "train_minus_siteOOF_RMSE": 3.2140879582072657,
+      "in_sample": {
+        "n": 3012,
+        "R2": 0.694406314565444,
+        "RMSE": 7.823927472981911,
+        "MAE": 4.258651064182048,
+        "bias": -0.5651609192454047,
+        "mean_obs": 11.121585728522577,
+        "mean_pred": 10.556424809277173
+      }
+    },
+    "MAOC_g_kg": {
+      "path": "/workspace/topic2_POC_MAOC/revision_2026-11-25/models_v3/xgb_MAOC_g_kg_full.json",
+      "smear": 1.0981630748303237,
+      "cfg": {
+        "max_depth": 3,
+        "min_child_weight": 10,
+        "reg_lambda": 2.0,
+        "reg_alpha": 0.5
+      },
+      "n_estimators": 280,
+      "train_minus_siteOOF_R2": 0.16579349028332468,
+      "train_minus_siteOOF_RMSE": 1.8475620628468388,
+      "in_sample": {
+        "n": 3012,
+        "R2": 0.6550494019143842,
+        "RMSE": 8.52152229136843,
+        "MAE": 5.155630401143616,
+        "bias": -0.6380029162919241,
+        "mean_obs": 16.137050575669324,
+        "mean_pred": 15.499047659377398
+      }
+    }
+  },
+  "training_table": "/workspace/topic2_POC_MAOC/revision_2026-11-25/covariates/training_table_main_exact1e6_complete.csv",
+  "n_rows": 3012,
+  "n_sites": 1786,
+  "n_publications": 432,
+  "n_blocks_200km": 618,
+  "n_blocks_500km": 295
+}

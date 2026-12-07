@@ -1,0 +1,123 @@
+{
+  "training_MAT_p5": 1.745265041788419,
+  "training_MAT_p95": 23.494834264119465,
+  "training_MAT_min": -13.524049758911133,
+  "training_MAT_max": 29.788762622409397,
+  "note": "GAM slopes for comparison are computed only inside the training 5th-95th percentile MAT range. Values of the log-spline partial outside that range can be unbounded artefacts and are flagged; they are not used for slope comparisons.",
+  "pools": {
+    "POC_g_kg": [
+      {
+        "landcover": "Cropland",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.4130093637281588,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.05149132004911928,
+        "gam_max_in_support": 18.287162207951223,
+        "gam_min_in_support": 9.282966292010011,
+        "gam_max_below_p5": 14.328632564114413,
+        "gam_max_above_p95": 12.79188814703859,
+        "xgb_max_below_p5": 7.2191120628051735,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Grassland",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.8008874307988135,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.4654038520784657,
+        "gam_max_in_support": 35.4615649028411,
+        "gam_min_in_support": 18.001071347847986,
+        "gam_max_below_p5": 27.785379046967613,
+        "gam_max_above_p95": 24.80539990829521,
+        "xgb_max_below_p5": 18.837137145754102,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Shrubland",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.7317561483801285,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.4333224118047637,
+        "gam_max_in_support": 32.40058109409074,
+        "gam_min_in_support": 16.447248551620838,
+        "gam_max_below_p5": 25.38699094379776,
+        "gam_max_above_p95": 22.664238690596488,
+        "xgb_max_below_p5": 17.90180364983432,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Forest",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.8805545014959958,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.6809069756136404,
+        "gam_max_in_support": 38.98905065115602,
+        "gam_min_in_support": 19.79170080280603,
+        "gam_max_below_p5": 30.549287770912667,
+        "gam_max_above_p95": 27.272879696553314,
+        "xgb_max_below_p5": 26.367214837443996,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Tundra",
+        "gam_slope_in_p5_p95_g_kg_per_C": 1.578063264070438,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.45596112066361094,
+        "gam_max_in_support": 69.87323150246898,
+        "gam_min_in_support": 35.46919119409397,
+        "gam_max_below_p5": 54.74812597390689,
+        "gam_max_above_p95": 48.87639490959892,
+        "xgb_max_below_p5": 18.83707427013042,
+        "unbounded_cold_artefact": false
+      }
+    ],
+    "MAOC_g_kg": [
+      {
+        "landcover": "Cropland",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.31559046265227614,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.48052187970126653,
+        "gam_max_in_support": 24.796757981522862,
+        "gam_min_in_support": 15.622511656254387,
+        "gam_max_below_p5": 21.315119501192243,
+        "gam_max_above_p95": 24.028462284930757,
+        "xgb_max_below_p5": 20.896042691848304,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Grassland",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.424222796072414,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.6567893426639265,
+        "gam_max_in_support": 33.332281070999954,
+        "gam_min_in_support": 21.000081944150335,
+        "gam_max_below_p5": 28.652195371874935,
+        "gam_max_above_p95": 32.29952315468161,
+        "xgb_max_below_p5": 27.102864364949053,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Shrubland",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.39513450067026606,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.6155204089952471,
+        "gam_max_in_support": 31.046738551367955,
+        "gam_min_in_support": 19.560139082247908,
+        "gam_max_below_p5": 26.68755902839354,
+        "gam_max_above_p95": 30.08479523442265,
+        "xgb_max_below_p5": 25.63760535853429,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Forest",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.3785362350021689,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.6166564321577724,
+        "gam_max_in_support": 29.742569936049843,
+        "gam_min_in_support": 18.73848371061787,
+        "gam_max_below_p5": 25.56650482018117,
+        "gam_max_above_p95": 28.821034608549205,
+        "xgb_max_below_p5": 25.6849229016951,
+        "unbounded_cold_artefact": false
+      },
+      {
+        "landcover": "Tundra",
+        "gam_slope_in_p5_p95_g_kg_per_C": 0.6376674767162835,
+        "xgb_slope_in_p5_p95_g_kg_per_C": -0.6336534785405998,
+        "gam_max_in_support": 50.10318106553218,
+        "gam_min_in_support": 31.566123716453248,
+        "gam_max_below_p5": 43.06834355513212,
+        "gam_max_above_p95": 48.55079835377177,
+        "xgb_max_below_p5": 26.39288247712972,
+        "unbounded_cold_artefact": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "generated_local": "2026-11-25T21:42:27",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "n_hq_mineral_0_30_exact": 3272,
+  "n_discrepant_relerr_gt_1e-6": 18,
+  "relerr_max": 0.3594771241830064,
+  "thickness_key_all_equal": true,
+  "n_explained_by_Cbeta_multiplier": 0,
+  "n_explained_by_div_Cbeta": 0,
+  "POC_and_SOC_stock_ok_on_these_rows": true,
+  "implication": "Targets in the main model are concentrations (g/kg), not these published MAOCstock values. The discrepancy is recorded; it does not change the 1e-6 concentration identity.",
+  "path": "/workspace/topic2_POC_MAOC/revision_2026-11-25/covariates/maocstock_discrepancy_rows.csv",
+  "pairwise_stock_swap_with_same_MAOC_value": {
+    "n_pairs": 9,
+    "n_rows_in_pairs": 18,
+    "pairs": [
+      {
+        "row_a": "sun_xlsx_row_0379",
+        "row_b": "sun_xlsx_row_2014",
+        "MAOC_g_kg": 14.0,
+        "BD_a": 1.2,
+        "BD_b": 0.98,
+        "pub_a": "Boeni et al., 2014",
+        "pub_b": "Nascente et al., 2014"
+      },
+      {
+        "row_a": "sun_xlsx_row_0403",
+        "row_b": "sun_xlsx_row_2301",
+        "MAOC_g_kg": 17.0,
+        "BD_a": 1.305,
+        "BD_b": 1.36,
+        "pub_a": "Carter et al., 2003",
+        "pub_b": "Samson et al.,2020"
+      },
+      {
+        "row_a": "sun_xlsx_row_0433",
+        "row_b": "sun_xlsx_row_2106",
+        "MAOC_g_kg": 8.31,
+        "BD_a": 1.37,
+        "BD_b": 0.95,
+        "pub_a": "Chan et al., 2001",
+        "pub_b": "Pengzhi Zhao"
+      },
+      {
+        "row_a": "sun_xlsx_row_0519",
+        "row_b": "sun_xlsx_row_2325",
+        "MAOC_g_kg": 10.4,
+        "BD_a": 1.53,
+        "BD_b": 0.98,
+        "pub_a": "Cotrufo et al., 2019",
+        "pub_b": "Sato et al., 2019"
+      },
+      {
+        "row_a": "sun_xlsx_row_0853",
+        "row_b": "sun_xlsx_row_1109",
+        "MAOC_g_kg": 9.43,
+        "BD_a": 1.44,
+        "BD_b": 1.33,
+        "pub_a": "Dikgwatlhe et al., 2014",
+        "pub_b": "Frey et al., 1999"
+      },
+      {
+        "row_a": "sun_xlsx_row_1161",
+        "row_b": "sun_xlsx_row_1336",
+        "MAOC_g_kg": 12.6,
+        "BD_a": 0.96,
+        "BD_b": 1.4,
+        "pub_a": "Griffin et al., 2004",
+        "pub_b": "Kang et al., 2023"
+      },
+      {
+        "row_a": "sun_xlsx_row_1225",
+        "row_b": "sun_xlsx_row_1270",
+        "MAOC_g_kg": 21.9,
+        "BD_a": 1.33,
+        "BD_b": 1.213114754,
+        "pub_a": "G\u00f3mez-Paccard et al., 2013",
+        "pub_b": "Hernandez-Ramirez et al., 2009"
+      },
+      {
+        "row_a": "sun_xlsx_row_1265",
+        "row_b": "sun_xlsx_row_2245",
+        "MAOC_g_kg": 22.6,
+        "BD_a": 1.236641221,
+        "BD_b": 1.25,
+        "pub_a": "Hernandez-Ramirez et al., 2009",
+        "pub_b": "Rivero et al., 2020"
+      },
+      {
+        "row_a": "sun_xlsx_row_2620",
+        "row_b": "sun_xlsx_row_2790",
+        "MAOC_g_kg": 10.48,
+        "BD_a": 1.066,
+        "BD_b": 0.9808,
+        "pub_a": "Xiangrong Cheng",
+        "pub_b": "Yanjiang Cai"
+      }
+    ],
+    "interpretation": "All 18 discrepant rows form 9 pairs with identical MAOC concentrations. Each row\u2019s published MAOCstock equals the other row\u2019s Env-BD\u00d7thickness formula. This is consistent with same-value 1e-6 candidates being interchangeable for concentration identity but not for which Environmental-factors BD the MAOC-sheet stock was computed with. POC and SOC stocks on these rows still match Env BD. Concentration identity (max relerr 6.28e-9) is unchanged. A future optional tie-break could use implied BD from MAOCstock; it was not applied in this stage and the 3272-row set was not revised."
+  }
+}

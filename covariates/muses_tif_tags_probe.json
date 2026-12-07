@@ -1,0 +1,32 @@
+{
+  "opened": true,
+  "crs": "PROJCS[\"Sinusoidal\",GEOGCS[\"GCS_Unknown\",DATUM[\"Unknown\",SPHEROID[\"S_Unknown\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+  "dtype": "uint16",
+  "width": 86400,
+  "height": 36000,
+  "nodata": null,
+  "tags": {
+    "DataType": "Generic",
+    "AREA_OR_POINT": "Area"
+  },
+  "tags_b1": {},
+  "scales": [
+    1.0
+  ],
+  "offsets": [
+    0.0
+  ],
+  "descriptions": [
+    null
+  ],
+  "units": [
+    null
+  ],
+  "sample_window_min_max": [
+    0,
+    0
+  ],
+  "sample_unique_head": [
+    0
+  ]
+}

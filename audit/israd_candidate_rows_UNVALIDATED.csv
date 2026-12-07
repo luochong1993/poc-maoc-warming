@@ -1,0 +1,1237 @@
+entry_name,site_name,pro_name,lyr_name,frc_name,frc_property,frc_14c,frc_14c_sigma,probe_year,lyr_top,lyr_bot,lyr_c_org,frc_c_perc,frc_mass_perc,probe_zone,probe_pool
+Baisden_2002,Riverbank,Riverbank.1949,0-10,FPOM,free light,-36.9,4.6,1949.0,0.0,10.0,0.708064516129032,15.406162464986,,dryland,fPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1949,0-10,MALF-1,occluded light,-57.6,5.5,1949.0,0.0,10.0,0.708064516129032,6.86274509803922,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1949,0-10,MALF-2,occluded light,-65.2,5.9,1949.0,0.0,10.0,0.708064516129032,9.94397759103641,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1949,0-10,MALF-3,heavy,-65.6,4.7,1949.0,0.0,10.0,0.708064516129032,13.7254901960784,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1949,0-10,DF,heavy,-71.3,3.9,1949.0,0.0,10.0,0.708064516129032,54.0616246498599,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-2,FPOM,free light,105.8,4.9,1997.0,0.0,2.0,1.52857142857143,32.7067669172932,,dryland,fPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-2,MALF-1,occluded light,114.5,5.2,1997.0,0.0,2.0,1.52857142857143,8.27067669172932,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-2,MALF-2,occluded light,132.0,5.1,1997.0,0.0,2.0,1.52857142857143,18.0451127819549,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-2,MALF-3,heavy,118.0,4.7,1997.0,0.0,2.0,1.52857142857143,15.7894736842105,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-2,DF,heavy,83.8,4.8,1997.0,0.0,2.0,1.52857142857143,25.187969924812,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,2-10,FPOM,free light,134.9,5.7,1997.0,2.0,10.0,0.75,11.7559523809524,,dryland,fPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,2-10,MALF-1,occluded light,99.7,5.9,1997.0,2.0,10.0,0.75,6.8452380952381,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,2-10,MALF-2,occluded light,94.3,5.3,1997.0,2.0,10.0,0.75,11.1607142857143,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,2-10,MALF-3,heavy,97.9,5.1,1997.0,2.0,10.0,0.75,21.875,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,2-10,DF,heavy,90.3,4.8,1997.0,2.0,10.0,0.75,48.3630952380952,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,10-29,DF,heavy,-34.4,4.5,1997.0,10.0,29.0,0.250887956086535,55.4149085794655,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-10,FPOM,free light,119.6,4.3,1997.0,0.0,10.0,,17.678381256656,,dryland,fPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-10,MALF-1,occluded light,104.5,4.4,1997.0,0.0,10.0,,7.3482428115016,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-10,MALF-2,occluded light,109.0,4.6,1997.0,0.0,10.0,,13.0990415335463,,dryland,oPOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-10,MALF-3,heavy,102.4,4.2,1997.0,0.0,10.0,,20.1277955271566,,dryland,MAOC_proxy
+Baisden_2002,Riverbank,Riverbank.1997,0-10,DF,heavy,89.2,4.1,1997.0,0.0,10.0,,41.7465388711395,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1949,0-20,FPOM,free light,-53.0,11.5,1949.0,0.0,20.0,0.363055555555556,7.90645879732739,,dryland,fPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1949,0-20,DF,heavy,-112.5,4.1,1949.0,0.0,20.0,0.363055555555556,76.1692650334076,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-2,FPOM,free light,147.2,5.1,1997.0,0.0,2.0,2.00925925925926,59.846547314578,,dryland,fPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-2,MALF-1,occluded light,144.1,5.2,1997.0,0.0,2.0,2.00925925925926,15.3452685421995,,dryland,oPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-2,MALF-2,occluded light,148.7,4.6,1997.0,0.0,2.0,2.00925925925926,12.2762148337596,,dryland,oPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-2,MALF-3,heavy,91.2,6.1,1997.0,0.0,2.0,2.00925925925926,5.37084398976982,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-2,DF,heavy,54.9,4.4,1997.0,0.0,2.0,2.00925925925926,7.16112531969309,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,2-12,FPOM,free light,161.4,5.2,1997.0,2.0,12.0,0.563013698630137,12.9496402877698,,dryland,fPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,2-12,MALF-1,occluded light,112.6,5.4,1997.0,2.0,12.0,0.563013698630137,14.5323741007194,,dryland,oPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,2-12,MALF-2,occluded light,127.8,4.7,1997.0,2.0,12.0,0.563013698630137,25.4676258992806,,dryland,oPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,2-12,MALF-3,heavy,114.2,4.6,1997.0,2.0,12.0,0.563013698630137,18.705035971223,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,2-12,DF,heavy,68.7,4.9,1997.0,2.0,12.0,0.563013698630137,28.3453237410072,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,12-24,DF,heavy,-34.4,3.7,1997.0,12.0,24.0,0.177215189873418,61.8421052631579,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-12,FPOM,free light,151.2,4.0,1997.0,0.0,12.0,,29.8617511520737,,dryland,fPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-12,MALF-1,occluded light,124.3,4.5,1997.0,0.0,12.0,,14.8387096774194,,dryland,oPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-12,MALF-2,occluded light,132.2,4.0,1997.0,0.0,12.0,,20.7373271889401,,dryland,oPOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-12,MALF-3,heavy,111.0,4.1,1997.0,0.0,12.0,,13.8248847926267,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-12,DF,heavy,67.0,4.5,1997.0,0.0,12.0,,20.7373271889401,,dryland,MAOC_proxy
+Baisden_2002,Turlock Lake,Turlock.1997,0-22,DF,heavy,35.3,7.1,1997.0,0.0,22.0,,29.7122302158273,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1978,0-9,FPOM,free light,338.8,6.6,1978.0,0.0,9.0,2.20315904139434,27.0509977827051,,dryland,fPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1978,0-9,MALF-1,occluded light,217.1,5.4,1978.0,0.0,9.0,2.20315904139434,7.45011086474501,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1978,0-9,MALF-2,occluded light,154.4,4.8,1978.0,0.0,9.0,2.20315904139434,8.47006651884701,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1978,0-9,MALF-3,heavy,135.3,4.6,1978.0,0.0,9.0,2.20315904139434,14.1463414634146,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1978,0-9,DF,heavy,113.3,4.5,1978.0,0.0,9.0,2.20315904139434,42.8824833702882,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-2,FPOM,free light,106.1,4.2,1998.0,0.0,2.0,5.75358851674641,23.4090909090909,,dryland,fPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-2,MALF-1,occluded light,170.0,5.5,1998.0,0.0,2.0,5.75358851674641,17.0454545454545,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-2,MALF-2,occluded light,157.4,5.2,1998.0,0.0,2.0,5.75358851674641,11.1363636363636,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-2,MALF-3,heavy,140.5,5.1,1998.0,0.0,2.0,5.75358851674641,19.7727272727273,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-2,DF,heavy,123.3,5.1,1998.0,0.0,2.0,5.75358851674641,28.6363636363636,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,2-11,FPOM,free light,128.1,10.1,1998.0,2.0,11.0,0.945391414141414,8.98502495840266,,dryland,fPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,2-11,MALF-1,occluded light,106.9,6.5,1998.0,2.0,11.0,0.945391414141414,7.90349417637271,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,2-11,MALF-2,occluded light,96.5,5.5,1998.0,2.0,11.0,0.945391414141414,10.8985024958403,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,2-11,MALF-3,heavy,59.8,7.7,1998.0,2.0,11.0,0.945391414141414,5.82362728785358,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,2-11,DF,heavy,78.1,5.8,1998.0,2.0,11.0,0.945391414141414,66.3893510815308,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-11,FPOM,free light,117.4,5.8,1998.0,0.0,11.0,,12.7970749542962,,dryland,fPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-11,MALF-1,occluded light,134.6,6.3,1998.0,0.0,11.0,,10.3595368677636,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-11,MALF-2,occluded light,113.2,5.5,1998.0,0.0,11.0,,10.9689213893967,,dryland,oPOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-11,MALF-3,heavy,104.6,7.5,1998.0,0.0,11.0,,9.56733698964046,,dryland,MAOC_proxy
+Baisden_2002,China Hat,ChinaHat.1998,0-11,DF,heavy,84.3,5.2,1998.0,0.0,11.0,,56.3071297989031,,dryland,MAOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,0-5,fLF,free light,44.8622181774645,,2004.0,0.0,5.0,,3.65811712746712,0.632,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,0-5,oLF,occluded light,74.1555313962734,,2004.0,0.0,5.0,,4.24681541266086,0.546,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,0-5,HF,heavy,12.3320422929689,,2004.0,0.0,5.0,,92.095067459872,98.822,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,5-15,fLF,free light,-17.6804318369907,,2004.0,5.0,15.0,,2.96546769808887,0.475,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,5-15,oLF,occluded light,29.860382921846,,2004.0,5.0,15.0,,2.97644103636327,0.32,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,5-15,HF,heavy,-12.7045402020844,,2004.0,5.0,15.0,,94.0580912655479,99.204,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,15-30,fLF,free light,-60.4797116734636,,2004.0,15.0,30.0,,2.52741903005528,0.362,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,15-30,oLF,occluded light,-133.755029953912,,2004.0,15.0,30.0,,4.27841487883745,0.35,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,summit comp,15-30,HF,heavy,-67.5925765030862,,2004.0,15.0,30.0,,93.1941660911073,99.288,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,0-5,fLF,free light,30.7153891472587,,2004.0,0.0,5.0,,4.07892036801881,0.386,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,0-5,oLF,occluded light,-29.7928167635189,,2004.0,0.0,5.0,,4.19808879160314,0.29,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,0-5,HF,heavy,-15.1830798865839,,2004.0,0.0,5.0,,91.722990840378,99.324,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,5-15,fLF,free light,-36.8476529530694,,2004.0,5.0,15.0,,3.84699053549953,0.376,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,5-15,oLF,occluded light,-94.9900488960894,,2004.0,5.0,15.0,,4.23785362067469,0.271,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,5-15,HF,heavy,-57.7756967410488,,2004.0,5.0,15.0,,91.9151558438258,99.353,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,15-30,oLF,occluded light,-126.668097926002,,2004.0,15.0,30.0,,4.44789570564845,0.214,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,slope comp,15-30,HF,heavy,-108.035847604856,,2004.0,15.0,30.0,,91.9979709552245,99.517,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,0-5,fLF,free light,50.8256205354294,,2004.0,0.0,5.0,,4.67943465553039,0.564,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,0-5,oLF,occluded light,22.7136648425437,,2004.0,0.0,5.0,,3.98410502575691,0.349,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,0-5,HF,heavy,-27.300942169092,,2004.0,0.0,5.0,,91.3364603187127,99.086,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,5-15,fLF,free light,-17.0820604313336,,2004.0,5.0,15.0,,2.85573453794435,0.245,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,5-15,oLF,occluded light,-94.5615872729033,,2004.0,5.0,15.0,,2.80966910825946,0.192,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,5-15,HF,heavy,-95.4893109344382,,2004.0,5.0,15.0,,94.3345963537962,99.563,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,15-30,fLF,free light,-74.2231112702987,,2004.0,15.0,30.0,,1.54290031967251,0.197,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,15-30,oLF,occluded light,-94.2877851532896,,2004.0,15.0,30.0,,3.23707299086801,0.189,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,hollow comp,15-30,HF,heavy,-162.733975913347,,2004.0,15.0,30.0,,95.2200266894595,99.614,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,0-5,fLF,free light,92.3275769272167,,2004.0,0.0,5.0,,3.34336155930746,0.548,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,0-5,oLF,occluded light,92.0083337291031,,2004.0,0.0,5.0,,5.7161335263771,0.74,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,0-5,HF,heavy,61.5720721203501,,2004.0,0.0,5.0,,90.9405049143154,98.713,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,5-15,fLF,free light,-43.2016495868083,,2004.0,5.0,15.0,,2.18458703840621,0.239,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,5-15,oLF,occluded light,-96.8912807972547,,2004.0,5.0,15.0,,7.76294763077844,0.62,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,5-15,HF,heavy,-63.8678692846446,,2004.0,5.0,15.0,,90.0524653308154,99.141,temperate_humid,MAOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,15-30,fLF,free light,-117.116040583611,,2004.0,15.0,30.0,,3.17577896013683,0.244,temperate_humid,fPOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,15-30,oLF,occluded light,-194.269816547841,,2004.0,15.0,30.0,,7.5781478093452,0.522,temperate_humid,oPOC_proxy
+Berhe_2012,Tennessee Valley,plain comp,15-30,HF,heavy,-97.5133181522315,,2004.0,15.0,30.0,,89.246073230518,99.234,temperate_humid,MAOC_proxy
+Clark_2002,Bodenburg,Bodenburg_fractionated,C1701F91-2 . OA . 0-5cm . 07-02-14,FLF,free light,35.418,1.3413,2016.0,0.0,5.0,8.6881966792753,35.995266583336,15.0532556214267,boreal_polar,fPOC_proxy
+Clark_2002,Bodenburg,Bodenburg_fractionated,C1701F91-2 . A . 9-16cm . 07-02-14,FLF,free light,22.9621,0.8417,2016.0,9.0,16.0,6.50448355471603,21.1522254231781,3.1002104141407,boreal_polar,fPOC_proxy
+Clark_2002,Bodenburg,Bodenburg_fractionated,C1701F91-2 . Bw1 . 20-27cm . 07-02-14,FLF,free light,20.9615,0.7665,2016.0,20.0,27.0,4.86963035890899,22.5045090328093,1.77415318324755,boreal_polar,fPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,A,Mount Acuto 1_A (RS)_FL,free light,117.8,2.4,2014.0,0.0,3.0,,,7.29532302438099,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,A,Mount Acuto 1_A (RS)_OL,occluded light,122.9,2.5,2014.0,0.0,3.0,,,3.33934161844227,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,A,Mount Acuto 1_A (RS)_H,heavy,84.6,3.7,2014.0,0.0,3.0,,,89.3653353571767,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,A,Mount Acuto 1_A (NRS)_FL,free light,101.3,2.4,2014.0,0.0,3.0,,,4.98384863867097,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,A,Mount Acuto 1_A (NRS)_OL,occluded light,124.0,2.4,2014.0,0.0,3.0,,,3.69173973234887,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,A,Mount Acuto 1_A (NRS)_H,heavy,109.8,4.6,2014.0,0.0,3.0,,,91.3244116289802,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,AB,Mount Acuto 1_AB (RS)_FL,free light,78.9,2.6,2014.0,3.0,8.0,,,3.28368314150305,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,AB,Mount Acuto 1_AB (RS)_OL,occluded light,64.4,2.5,2014.0,3.0,8.0,,,1.43872714962762,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,AB,Mount Acuto 1_AB (RS)_H,heavy,54.0,4.0,2014.0,3.0,8.0,,,95.2775897088693,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,AB,Mount Acuto 1_AB (NRS)_FL,free light,77.1,3.1,2014.0,3.0,8.0,,,1.93939947065803,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,AB,Mount Acuto 1_AB (NRS)_OL,occluded light,46.1,2.4,2014.0,3.0,8.0,,,0.620607830610569,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 1,Mount Acuto 1,AB,Mount Acuto 1_AB (NRS)_H,heavy,40.2,4.0,2014.0,3.0,8.0,,,97.4399926987314,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,A,Mount Acuto 2_A (RS)_FL,free light,76.8,2.3,2014.0,0.0,11.0,,,6.1873417721519,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,A,Mount Acuto 2_A (RS)_OL,occluded light,98.7,2.4,2014.0,0.0,11.0,,,5.36708860759494,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,A,Mount Acuto 2_A (RS)_H,heavy,69.9,4.0,2014.0,0.0,11.0,,,88.4455696202532,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,A,Mount Acuto 2_A (NRS)_FL,free light,84.7,2.3,2014.0,0.0,11.0,,,2.61259676284307,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,A,Mount Acuto 2_A (NRS)_OL,occluded light,53.9,2.3,2014.0,0.0,11.0,,,1.58339197748065,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,A,Mount Acuto 2_A (NRS)_H,heavy,61.9,4.0,2014.0,0.0,11.0,,,95.8040112596763,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,AB,Mount Acuto 2_AB (RS)_FL,free light,60.8,2.4,2014.0,11.0,23.0,,,3.06174089068826,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,AB,Mount Acuto 2_AB (RS)_OL,occluded light,7.0,2.4,2014.0,11.0,23.0,,,0.944669365721997,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,AB,Mount Acuto 2_AB (RS)_H,heavy,-24.3,3.2,2014.0,11.0,23.0,,,95.9935897435897,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,AB,Mount Acuto 2_AB (NRS)_FL,free light,37.6,2.4,2014.0,11.0,23.0,,,1.33212807459917,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,AB,Mount Acuto 2_AB (NRS)_OL,occluded light,-3.8,2.3,2014.0,11.0,23.0,,,0.756458442361673,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Acuto 2,Mount Acuto 2,AB,Mount Acuto 2_AB (NRS)_H,heavy,-13.3,5.5,2014.0,11.0,23.0,,,97.9114134830391,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,A,Mount San Vicino 1_A (RS)_FL,free light,78.0,2.5,2014.0,0.0,10.0,,,5.27788138754196,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,A,Mount San Vicino 1_A (RS)_OL,occluded light,118.2,2.6,2014.0,0.0,10.0,,,4.70906378217083,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,A,Mount San Vicino 1_A (RS)_H,heavy,121.2,4.3,2014.0,0.0,10.0,,,90.0130548302872,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,A,Mount San Vicino 1_A (NRS)_FL,free light,101.3,2.5,2014.0,0.0,10.0,,,4.36145689257722,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,A,Mount San Vicino 1_A (NRS)_OL,occluded light,124.3,2.7,2014.0,0.0,10.0,,,3.43937298294145,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,A,Mount San Vicino 1_A (NRS)_H,heavy,104.0,3.4,2014.0,0.0,10.0,,,92.1991701244813,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,AB,Mount San Vicino 1_AB (RS)_FL,free light,83.7,2.6,2014.0,10.0,16.0,,,3.34903192046049,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,AB,Mount San Vicino 1_AB (RS)_OL,occluded light,92.0,2.4,2014.0,10.0,16.0,,,2.1716378859236,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,AB,Mount San Vicino 1_AB (RS)_H,heavy,120.2,4.9,2014.0,10.0,16.0,,,94.4793301936159,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,AB,Mount San Vicino 1_AB (NRS)_FL,free light,120.7,2.8,2014.0,10.0,16.0,,,1.34359628347604,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,AB,Mount San Vicino 1_AB (NRS)_OL,occluded light,108.6,2.5,2014.0,10.0,16.0,,,0.491892876662416,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 1,Mount San Vicino 1,AB,Mount San Vicino 1_AB (NRS)_H,heavy,113.2,5.3,2014.0,10.0,16.0,,,98.1645108398615,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,A,Mount San Vicino 2_A (RS)_FL,free light,111.0,2.5,2014.0,0.0,7.0,,,34.0344365398495,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,A,Mount San Vicino 2_A (RS)_OL,occluded light,136.9,2.6,2014.0,0.0,7.0,,,15.2902361068151,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,A,Mount San Vicino 2_A (RS)_H,heavy,112.6,3.6,2014.0,0.0,7.0,,,50.6753273533354,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,A,Mount San Vicino 2_A (NRS)_FL,free light,118.9,2.6,2014.0,0.0,7.0,,,19.6646917937728,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,A,Mount San Vicino 2_A (NRS)_OL,occluded light,153.6,2.5,2014.0,0.0,7.0,,,9.47938989033153,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,A,Mount San Vicino 2_A (NRS)_H,heavy,111.7,3.8,2014.0,0.0,7.0,,,70.8559183158956,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,AB,Mount San Vicino 2_AB (RS)_FL,free light,135.2,2.4,2014.0,7.0,16.0,,,9.87577084636697,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,AB,Mount San Vicino 2_AB (RS)_OL,occluded light,119.0,2.4,2014.0,7.0,16.0,,,5.97014925373134,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,AB,Mount San Vicino 2_AB (RS)_H,heavy,82.3,3.5,2014.0,7.0,16.0,,,84.1540798999017,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,AB,Mount San Vicino 2_AB (NRS)_FL,free light,140.5,2.4,2014.0,7.0,16.0,,,4.61661626045188,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,AB,Mount San Vicino 2_AB (NRS)_OL,occluded light,134.3,2.4,2014.0,7.0,16.0,,,3.48692403486924,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount San Vicino 2,Mount San Vicino 2,AB,Mount San Vicino 2_AB (NRS)_H,heavy,75.3,4.0,2014.0,7.0,16.0,,,91.8964597046789,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,A,Mount Terminillo 1_A (RS)_FL,free light,51.5,2.3,2014.0,0.0,9.0,,,8.96479243300053,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,A,Mount Terminillo 1_A (RS)_OL,occluded light,69.8,2.3,2014.0,0.0,9.0,,,12.4119810825013,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,A,Mount Terminillo 1_A (RS)_H,heavy,37.1,3.6,2014.0,0.0,9.0,,,78.6232264844982,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,A,Mount Terminillo 1_A (NRS)_FL,free light,73.2,2.3,2014.0,0.0,9.0,,,6.677731133457,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,A,Mount Terminillo 1_A (NRS)_OL,occluded light,105.8,2.8,2014.0,0.0,9.0,,,8.71814897979107,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,A,Mount Terminillo 1_A (NRS)_H,heavy,36.0,3.9,2014.0,0.0,9.0,,,84.6041198867519,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,AB,Mount Terminillo 1_AB (RS)_FL,free light,15.5,3.4,2014.0,9.0,19.0,,,5.99139357828534,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,AB,Mount Terminillo 1_AB (RS)_OL,occluded light,8.8,3.2,2014.0,9.0,19.0,,,4.31424473132517,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,AB,Mount Terminillo 1_AB (RS)_H,heavy,-16.2,3.2,2014.0,9.0,19.0,,,89.6943616903895,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,AB,Mount Terminillo 1_AB (NRS)_FL,free light,11.2,2.2,2014.0,9.0,19.0,,,1.62478913255793,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,AB,Mount Terminillo 1_AB (NRS)_OL,occluded light,22.8,2.8,2014.0,9.0,19.0,,,2.0864778478203,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 1,Mount Terminillo 1,AB,Mount Terminillo 1_AB (NRS)_H,heavy,-13.9,3.3,2014.0,9.0,19.0,,,96.2887330196218,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,A,Mount Terminillo 2_A (RS)_FL,free light,31.3,3.3,2014.0,0.0,14.0,,,5.85199520781495,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,A,Mount Terminillo 2_A (RS)_OL,occluded light,-2.3,3.6,2014.0,0.0,14.0,,,5.48336558842503,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,A,Mount Terminillo 2_A (RS)_H,heavy,-12.8,3.4,2014.0,0.0,14.0,,,88.66463920376,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,A,Mount Terminillo 2_A (NRS)_FL,free light,14.8,3.3,2014.0,0.0,14.0,,,3.83496429516001,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,A,Mount Terminillo 2_A (NRS)_OL,occluded light,23.9,3.2,2014.0,0.0,14.0,,,3.27955567310235,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,A,Mount Terminillo 2_A (NRS)_H,heavy,-13.9,3.3,2014.0,0.0,14.0,,,92.8854800317376,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,AB,Mount Terminillo 2_AB (RS)_FL,free light,7.4,3.8,2014.0,14.0,24.0,,,2.5748502994012,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,AB,Mount Terminillo 2_AB (RS)_OL,occluded light,-12.6,4.0,2014.0,14.0,24.0,,,3.40461933276305,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,AB,Mount Terminillo 2_AB (RS)_H,heavy,-51.4,3.4,2014.0,14.0,24.0,,,94.0205303678358,temperate_humid,MAOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,AB,Mount Terminillo 2_AB (NRS)_FL,free light,-16.7,3.5,2014.0,14.0,24.0,,,2.1671826625387,temperate_humid,fPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,AB,Mount Terminillo 2_AB (NRS)_OL,occluded light,-47.1,2.9,2014.0,14.0,24.0,,,1.90449385495825,temperate_humid,oPOC_proxy
+De_Feudis_2019,Mount Terminillo 2,Mount Terminillo 2,AB,Mount Terminillo 2_AB (NRS)_H,heavy,-48.0,3.1,2014.0,14.0,24.0,,,95.9283234825031,temperate_humid,MAOC_proxy
+Dutta_2006,Zelenyi Mys,Zelenyi Mys,ZM_1,ZM_1_mineral,heavy,-505.0,,2001.0,0.0,10.0,,65.6716417910448,,boreal_polar,MAOC_proxy
+Dutta_2006,Zelenyi Mys,Zelenyi Mys,ZM_1,ZM_1_humus,free light,-552.0,,2001.0,0.0,10.0,,19.4029850746269,,boreal_polar,fPOC_proxy
+Fierer_2005,Sedgwick Reserve,point_10,point_10_A1,point_10_A1_high-density,heavy,44.57,4.6,1997.0,0.0,5.0,4.14,,,dryland,MAOC_proxy
+Fierer_2005,Sedgwick Reserve,point_10,point_10_A1,point_10_A1_low-density,free light,122.12,5.0,1997.0,0.0,5.0,4.14,,,dryland,fPOC_proxy
+Fierer_2005,Sedgwick Reserve,point_10,point_10_A2,point_10_A2_high-density,heavy,-32.67,4.3,1997.0,5.0,30.0,1.78,,,dryland,MAOC_proxy
+Fierer_2005,Sedgwick Reserve,point_10,point_10_A2,point_10_A2_low-density,free light,20.52,4.6,1997.0,5.0,30.0,1.78,,,dryland,fPOC_proxy
+Fierer_2005,Sedgwick Reserve,point_19,point_19_A1,point_19_A1_high-density,heavy,66.9655780348071,4.76365076994384,1997.0,0.0,5.0,3.87,,,dryland,MAOC_proxy
+Fierer_2005,Sedgwick Reserve,point_19,point_19_A1,point_19_A1_low-density,free light,119.825878174957,5.01042148565358,1997.0,0.0,5.0,3.87,,,dryland,fPOC_proxy
+Fierer_2005,Sedgwick Reserve,point_19,point_19_A2,point_19_A2_high-density,heavy,-65.1341199724786,3.75931231134685,1997.0,5.0,24.0,1.67,,,dryland,MAOC_proxy
+Fierer_2005,Sedgwick Reserve,point_19,point_19_A2,point_19_A2_low-density,free light,-24.0258058276597,4.3776809655177,1997.0,5.0,24.0,1.67,,,dryland,fPOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_A1_0-6_cm,LP1 A1 0-6 cm LF,free light,5.0,3.7,2012.0,0.0,6.0,7.112,,,temperate_humid,fPOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_A1_0-6_cm,LP1 A1 0-6 cm HF,heavy,-11.4,4.9,2012.0,0.0,6.0,7.112,,,temperate_humid,MAOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_A2_6-14_cm,LP1 A2 6-14 cm LF,free light,-91.1,3.0,2012.0,6.0,14.0,3.002,,,temperate_humid,fPOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_A2_6-14_cm,LP1 A2 6-14 cm HF,heavy,-25.5,2.6,2012.0,6.0,14.0,3.002,,,temperate_humid,MAOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_BA_14-19_cm,LP1 BA 14-19 cm LF,free light,-138.6,2.5,2012.0,14.0,19.0,2.125,,,temperate_humid,fPOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_BA_14-19_cm,LP1 BA 14-19 cm HF,heavy,0.5,3.6,2012.0,14.0,19.0,2.125,,,temperate_humid,MAOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_B1_19-28_cm,LP1 B1 19-28 cm LF,free light,-196.4,2.4,2012.0,19.0,28.0,0.87,,,temperate_humid,fPOC_proxy
+Fisher_2018,SpringBrook,LP1,LP1_B1_19-28_cm,LP1 B1 19-28 cm HF,heavy,-53.2,2.8,2012.0,19.0,28.0,0.87,,,temperate_humid,MAOC_proxy
+Fisher_2018,SpringBrook,LP6,LP6_A1-A2_0-10_cm,LP6 A1-A2 0-10 cm LF,free light,3.9,3.3,2012.0,0.0,10.0,,,,temperate_humid,fPOC_proxy
+Fisher_2018,SpringBrook,LP6,LP6_A1-A2_0-10_cm,LP6 A1-A2 0-10 cm HF,heavy,-0.4,3.1,2012.0,0.0,10.0,,,,temperate_humid,MAOC_proxy
+Fisher_2018,SpringBrook,LP6,LP6_AB_10-20_cm,LP6 AB 10-20 cm LF,free light,-25.6,3.6,2012.0,10.0,20.0,,,,temperate_humid,fPOC_proxy
+Fisher_2018,SpringBrook,LP6,LP6_AB_10-20_cm,LP6 AB 10-20 cm HF,heavy,-21.9,3.2,2012.0,10.0,20.0,,,,temperate_humid,MAOC_proxy
+Fisher_2018,SpringBrook,LP6,LP6_2Ab_20-30_cm,LP6 2Ab 20-30 cm LF,free light,-56.3,2.8,2012.0,20.0,30.0,,,,temperate_humid,fPOC_proxy
+Fisher_2018,SpringBrook,LP6,LP6_2Ab_20-30_cm,LP6 2Ab 20-30 cm HF,heavy,-44.2,2.8,2012.0,20.0,30.0,,,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_A,NWN1_1996_A_HF,heavy,42.2234991011639,5.0,1996.0,0.0,1.3,,29.1823334642797,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_A,NWN1_1996_A_LF_8,free light,138.054575864663,5.0,1996.0,0.0,1.3,,70.8176665357203,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Ap,NWN1_1996_Ap_HF,heavy,-10.9879117934445,5.0,1996.0,1.3,9.9,,66.6307713016557,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Ap,NWN1_1996_Ap_LF_9,free light,52.3309297420078,5.0,1996.0,1.3,9.9,,33.3692286983443,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Bw1a,NWN1_1996_Bw1a_HF,heavy,-88.2149990336408,5.0,1996.0,9.9,13.55,,95.3617122725226,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Bw1a,NWN1_1996_Bw1a_LF_10,free light,-72.0746957290435,5.0,1996.0,9.9,13.55,,4.63828772747742,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Bw1b,NWN1_1996_Bw1b_HF,heavy,-121.369477250325,5.0,1996.0,13.55,17.2,,98.7963891675025,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Bw1b,NWN1_1996_Bw1b_LF_11,free light,-99.9648871536216,5.0,1996.0,13.55,17.2,,1.20361083249749,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Bw2,NWN1_1996_Bw2_HF,heavy,-167.779429609532,5.0,1996.0,17.2,26.8,,99.1205363602746,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN1,NWN1_1996_Bw2,NWN1_1996_Bw2_LF_12,free light,-169.379772794332,5.0,1996.0,17.2,26.8,,0.879463639725388,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_A,NWN2_1996_A_LF_15,free light,210.756609797439,5.0,1996.0,0.0,2.3,,81.7654759678325,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_A,NWN2_1996_A_HF,heavy,93.8838703131302,5.0,1996.0,0.0,2.3,,18.2345240321675,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Ap,NWN2_1996_Ap_LF_16,free light,-2.94093363795378,5.0,1996.0,2.3,9.8,,28.2271023031602,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Ap,NWN2_1996_Ap_HF,heavy,-50.6020633961868,5.0,1996.0,2.3,9.8,,71.7728976968398,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Bw1a,NWN2_1996_Bw1a_LF_24,free light,-86.3812281107403,5.0,1996.0,9.8,13.0,,6.07533028455284,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Bw1a,NWN2_1996_Bw1a_HF,heavy,-115.51618589318,5.0,1996.0,9.8,13.0,,93.9246697154472,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Bw1b,NWN2_1996_Bw1b_LF_17,free light,-129.123144234651,5.0,1996.0,13.0,17.9,,1.64439243702654,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Bw1b,NWN2_1996_Bw1b_HF,heavy,-149.486298880034,5.0,1996.0,13.0,17.9,,98.3556075629735,,temperate_humid,MAOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Bw2,NWN2_1996_Bw2_LF_18,free light,-90.965355435745,5.0,1996.0,17.9,26.4,,1.19309181952889,,temperate_humid,fPOC_proxy
+Gaudinski_2000,Harvard Forest,NWN2,NWN2_1996_Bw2,NWN2_1996_Bw2_HF,heavy,-176.290430717171,5.0,1996.0,17.9,26.4,,98.8069081804711,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_LF,free light,172.1,4.0,2007.0,0.0,2.3,,70.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_HF,heavy,103.8,4.0,2007.0,0.0,2.3,,29.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_LF,free light,3.6,4.0,2007.0,2.3,6.3,,28.9181795573241,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_HF,heavy,-14.8,4.0,2007.0,2.3,6.3,,71.0818204426759,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_LF,free light,-12.0,4.0,2007.0,6.3,13.8,,29.9319727891156,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_HF,heavy,-74.0,4.0,2007.0,6.3,13.8,,70.0680272108844,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_LF,free light,-68.3,4.0,2007.0,13.8,21.3,,23.6497545008183,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_HF,heavy,-134.9,4.0,2007.0,13.8,21.3,,76.3502454991817,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_LF,free light,65.0,4.0,2007.0,0.0,2.3,,82.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_HF,heavy,35.7,4.0,2007.0,0.0,2.3,,75.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_LF,free light,50.7,4.0,2007.0,2.3,9.8,,25.5267423014587,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_HF,heavy,5.0,4.0,2007.0,2.3,9.8,,74.4732576985413,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_LF,free light,13.6,4.0,2007.0,9.8,12.2,,26.9872423945044,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_HF,heavy,-59.9,4.0,2007.0,9.8,12.2,,73.0127576054956,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_LF,free light,-122.0,4.0,2007.0,12.2,17.9,,14.1176905721789,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_HF,heavy,-94.8,4.0,2007.0,12.2,17.9,,85.8823094278211,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_LF,free light,-63.2,4.0,2007.0,17.9,26.4,,10.7334525939177,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_HF,heavy,-167.0,4.0,2007.0,17.9,26.4,,89.2665474060823,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_LF,free light,172.1,4.0,2007.0,0.0,2.3,,70.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_HF,heavy,103.8,4.0,2007.0,0.0,2.3,,29.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_LF,free light,3.6,4.0,2007.0,2.3,6.3,,28.9181795573241,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_HF,heavy,-14.8,4.0,2007.0,2.3,6.3,,71.0818204426759,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_LF,free light,-12.0,4.0,2007.0,6.3,13.8,,29.9319727891156,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_HF,heavy,-74.0,4.0,2007.0,6.3,13.8,,70.0680272108844,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_LF,free light,-68.3,4.0,2007.0,13.8,21.3,,23.6497545008183,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_HF,heavy,-134.9,4.0,2007.0,13.8,21.3,,76.3502454991817,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_LF,free light,65.0,4.0,2007.0,0.0,2.3,,82.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_HF,heavy,35.7,4.0,2007.0,0.0,2.3,,75.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_LF,free light,50.7,4.0,2007.0,2.3,9.8,,25.5267423014587,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_HF,heavy,5.0,4.0,2007.0,2.3,9.8,,74.4732576985413,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_LF,free light,13.6,4.0,2007.0,9.8,12.2,,26.9872423945044,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_HF,heavy,-59.9,4.0,2007.0,9.8,12.2,,73.0127576054956,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_LF,free light,-122.0,4.0,2007.0,12.2,17.9,,14.1176905721789,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_HF,heavy,-94.8,4.0,2007.0,12.2,17.9,,85.8823094278211,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_LF,free light,-63.2,4.0,2007.0,17.9,26.4,,10.7334525939177,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_HF,heavy,-167.0,4.0,2007.0,17.9,26.4,,89.2665474060823,,temperate_humid,MAOC_proxy
+Gentsch_2018,Ari Mas,AM_C_1,AM_C_9_A,AM_C_9_A_HF,heavy,-72.171520609742,,2011.0,15.0,30.0,2.76307439804077,,,boreal_polar,MAOC_proxy
+Gentsch_2018,Ari Mas,AM_C_1,AM_C_9_A,AM_C_9_A_LF,free light,-171.018090524123,,2011.0,15.0,30.0,2.76307439804077,,,boreal_polar,fPOC_proxy
+Gentsch_2018,Logata,LG_A_1,LG_A_11_A,LG_A11_A_LF,free light,42.5703044818437,,2011.0,0.0,15.0,5.26653480529785,,,boreal_polar,fPOC_proxy
+Gentsch_2018,Logata,LG_A_1,LG_A_8_B_C,LG_A_8_B_C_HF,heavy,-543.480991043565,,2011.0,15.0,30.0,1.20739859342575,,,boreal_polar,MAOC_proxy
+Gentsch_2018,Cherskiy,CH_A_1,CH_A_12_A,CH_A12_A_LF,free light,22.9486646257953,,2010.0,15.0,30.0,1.68037158250809,,,boreal_polar,fPOC_proxy
+Gentsch_2018,Cherskiy,CH_D_2,CH_D_8_A,CH_D_8_A_LF,free light,-27.7818058345872,,2010.0,15.0,30.0,1.86210751533508,,,boreal_polar,fPOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 1,Ridge 1_A,DF,heavy,78.5,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 1,Ridge 1_B1,DF,heavy,62.7,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 2,Ridge 2_A,DF,heavy,72.8,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 2,Ridge 2_B1,DF,heavy,57.4,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 3,Ridge 3_A,DF,heavy,78.4,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 3,Ridge 3_B1,DF,heavy,28.2,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 4,Ridge 4_A,DF,heavy,95.8,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 4,Ridge 4_B1,DF,heavy,97.6,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 5,Ridge 5_A,DF,heavy,78.2,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Ridge 5,Ridge 5_B1,DF,heavy,72.0,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 1,Slope 1_A,DF,heavy,93.4,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 1,Slope 1_B1,DF,heavy,51.0,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 2,Slope 2_A,DF,heavy,73.9,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 2,Slope 2_B1,DF,heavy,30.5,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 3,Slope 3_A,DF,heavy,66.2,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 3,Slope 3_B1,DF,heavy,23.9,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 4,Slope 4_A,DF,heavy,109.4,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 4,Slope 4_B1,DF,heavy,89.6,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 5,Slope 5_A,DF,heavy,28.5,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Slope 5,Slope 5_B1,DF,heavy,5.7,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 1,Valley 1_A,DF,heavy,73.4,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 1,Valley 1_B1,DF,heavy,84.7,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 2,Valley 2_A,DF,heavy,75.5,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 2,Valley 2_B1,DF,heavy,80.0,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 3,Valley 3_A,DF,heavy,100.0,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 3,Valley 3_B1,DF,heavy,85.6,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 4,Valley 4_A,DF,heavy,73.8,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 4,Valley 4_B1,DF,heavy,82.8,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 5,Valley 5_A,DF,heavy,84.0,,2012.0,0.0,10.0,,,,tropical_humid,MAOC_proxy
+Hall_2015,Luquillo_Experimental_Forest,Valley 5,Valley 5_B1,DF,heavy,97.7,,2012.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Hamada_2025,Gaburumata,Upstream,U_0-10,f-LF,free light,54.9829229376424,2.91944619878064,2022.0,0.0,10.0,1.33,31.8,1.35473113797416,tropical_humid,fPOC_proxy
+Hamada_2025,Gaburumata,Upstream,U_0-10,m-LF,occluded light,36.7364708069964,2.39408289895656,2022.0,0.0,10.0,1.33,15.6,0.521050437682368,tropical_humid,oPOC_proxy
+Hamada_2025,Gaburumata,Upstream,U_0-10,HF,heavy,-72.4969216959441,2.62097371618636,2022.0,0.0,10.0,1.33,52.6,98.1242184243435,tropical_humid,MAOC_proxy
+Hamada_2025,Gaburumata,Upstream,U_10-20,f-LF,free light,38.5949184807413,2.60684570864511,2022.0,10.0,20.0,1.285,22.7,0.853311661926046,tropical_humid,fPOC_proxy
+Hamada_2025,Gaburumata,Upstream,U_10-20,m-LF,occluded light,55.9678170844962,2.46567803049454,2022.0,10.0,20.0,1.285,16.8,0.487606663957741,tropical_humid,oPOC_proxy
+Hamada_2025,Gaburumata,Upstream,U_10-20,HF,heavy,-22.9332955188212,2.21057694228632,2022.0,10.0,20.0,1.285,60.4,98.6590816741162,tropical_humid,MAOC_proxy
+Hamada_2025,Gaburumata,Midstream,M_0-10,f-LF,free light,25.1751353016085,2.47902506118025,2022.0,0.0,10.0,1.385,22.5,1.04865771812081,tropical_humid,fPOC_proxy
+Hamada_2025,Gaburumata,Midstream,M_0-10,m-LF,occluded light,28.6496652276536,2.4511525688003,2022.0,0.0,10.0,1.385,17.8,0.650167785234899,tropical_humid,oPOC_proxy
+Hamada_2025,Gaburumata,Midstream,M_0-10,HF,heavy,-29.788997957809,1.88871330359033,2022.0,0.0,10.0,1.385,59.7,98.3011744966443,tropical_humid,MAOC_proxy
+Hamada_2025,Gaburumata,Midstream,M_10-20,f-LF,free light,36.2822390241437,2.64820872500306,2022.0,10.0,20.0,1.44,28.8,1.27109814544697,tropical_humid,fPOC_proxy
+Hamada_2025,Gaburumata,Midstream,M_10-20,m-LF,occluded light,43.790750213869,2.84750008826658,2022.0,10.0,20.0,1.44,16.1,0.583454886434674,tropical_humid,oPOC_proxy
+Hamada_2025,Gaburumata,Midstream,M_10-20,HF,heavy,-4.06530772514968,1.78947433534094,2022.0,10.0,20.0,1.44,55.1,98.1454469681183,tropical_humid,MAOC_proxy
+Hamada_2025,Gaburumata,Downstream,D_0-10,f-LF,free light,10.2677971060876,3.19998937440937,2022.0,0.0,10.0,1.35,16.7,0.642828445158698,tropical_humid,fPOC_proxy
+Hamada_2025,Gaburumata,Downstream,D_0-10,m-LF,occluded light,40.1237185005134,2.64618880859799,2022.0,0.0,10.0,1.35,21.1,1.96866211329851,tropical_humid,oPOC_proxy
+Hamada_2025,Gaburumata,Downstream,D_0-10,HF,heavy,-25.0240780675166,1.75070177479305,2022.0,0.0,10.0,1.35,62.2,97.3885094415428,tropical_humid,MAOC_proxy
+Hamada_2025,Gaburumata,Downstream,D_10-20,f-LF,free light,22.1405725057451,2.74681661573701,2022.0,10.0,20.0,1.42,19.4,0.788576300085251,tropical_humid,fPOC_proxy
+Hamada_2025,Gaburumata,Downstream,D_10-20,m-LF,occluded light,56.4138911156691,2.4327550921855,2022.0,10.0,20.0,1.42,22.1,0.809889173060529,tropical_humid,oPOC_proxy
+Hamada_2025,Gaburumata,Downstream,D_10-20,HF,heavy,-22.9837062867261,1.70855246349529,2022.0,10.0,20.0,1.42,58.5,98.4015345268542,tropical_humid,MAOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_5,KH DPPR2.5.FLF,free light,127.675416103029,3.94473776151761,1997.0,0.0,5.0,4.86440072953075,7.82884601300489,1.76705320955626,temperate_humid,fPOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_5,KH DPPR2.5.OCC,occluded light,138.476505085643,4.0,1997.0,0.0,5.0,4.86440072953075,1.58987151034937,0.266204065472655,temperate_humid,oPOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_5,KH DPPR2.5.HF,heavy,112.823160630794,3.94462747263209,1997.0,0.0,5.0,4.86440072953075,90.5812824766457,97.9667427249711,temperate_humid,MAOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_10,KH DPPR2.10.FLF,free light,184.106723739556,4.17811399508632,1997.0,5.0,10.0,3.47987117316596,4.63088681224608,1.271001106337,temperate_humid,fPOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_10,KH DPPR2.10.HF,heavy,60.0379566932541,3.73353862274445,1997.0,5.0,10.0,3.47987117316596,94.6759330142199,98.6302004270975,temperate_humid,MAOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_20,KH DPPR2.20.FLF,free light,131.669608635623,4.47373086195589,1997.0,10.0,20.0,2.83222012797287,1.99587449117064,0.282153773806727,temperate_humid,fPOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_20,KH DPPR2.20.OCC,occluded light,27.0578278248435,3.6,1997.0,10.0,20.0,2.83222012797287,0.604330148527199,0.181155547955454,temperate_humid,oPOC_proxy
+Harden_2002,Dinesen,DPPR2,DPPR2_20,KH DPPR2.20.HF,heavy,-23.1489250878902,3.44644577687823,1997.0,10.0,20.0,2.83222012797287,97.3997953603022,99.5366906782378,temperate_humid,MAOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A1_composite,FLF,free light,46.8470251042752,3.1,2008.0,0.0,5.0,8.38321335863447,48.2601325021432,9.83941919622083,dryland,fPOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A1_composite,OLF,occluded light,-9.2957573693695,4.7,2008.0,0.0,5.0,8.38321335863447,24.2584527867365,2.7398385157412,dryland,oPOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A1_composite,HF,heavy,65.0420491173847,4.3,2008.0,0.0,5.0,8.38321335863447,27.4814147111203,87.420742288038,dryland,MAOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A2_composite,FLF,free light,-6.65672480386104,3.0,2008.0,5.0,14.0,3.95500440785511,52.052012276454,8.62832071752742,dryland,fPOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A2_composite,OLF,occluded light,-39.8767261737627,3.2,2008.0,5.0,14.0,3.95500440785511,22.8611664401508,1.88220453923473,dryland,oPOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A2_composite,HF,heavy,32.7770727971806,4.2,2008.0,5.0,14.0,3.95500440785511,25.0868212833951,89.4894747432378,dryland,MAOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A3_composite,FLF,free light,17.9609560444096,3.2,2008.0,14.0,24.0,1.6905938899607,39.4749771922978,2.52773412144064,dryland,fPOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A3_composite,OLF,occluded light,-107.194573087329,3.5,2008.0,14.0,24.0,1.6905938899607,20.4268659299443,0.837010617662781,dryland,oPOC_proxy
+Heckman_2010,Chiricahua Rhyolite,CHRY_composite,CHRY1_A3_composite,HF,heavy,23.5443257270913,4.2,2008.0,14.0,24.0,1.6905938899607,40.0981568777579,96.6352552608966,dryland,MAOC_proxy
+Heckman_2010,Mt. Lemmon Granite,MLGR_composite,MLGR1_A1_composite,FLF,free light,100.450039854542,3.3,2008.0,0.0,10.0,2.82843333333333,64.1415048924218,8.80948672939867,dryland,fPOC_proxy
+Heckman_2010,Mt. Lemmon Granite,MLGR_composite,MLGR1_A1_composite,OLF,occluded light,15.9236130082794,3.2,2008.0,0.0,10.0,2.82843333333333,15.6376352255096,1.18384579785987,dryland,oPOC_proxy
+Heckman_2010,Mt. Lemmon Granite,MLGR_composite,MLGR1_A1_composite,HF,heavy,79.1393618480585,4.3,2008.0,0.0,10.0,2.82843333333333,20.2208598820686,90.0066674727415,dryland,MAOC_proxy
+Heckman_2010,Mt. Lemmon Granite,MLGR_composite,MLGR1_A2_composite,FLF,free light,44.2661392088921,3.1,2008.0,10.0,22.0,1.76313333333333,51.5239205196999,3.6845741257535,dryland,fPOC_proxy
+Heckman_2010,Mt. Lemmon Granite,MLGR_composite,MLGR1_A2_composite,OLF,occluded light,-30.1464179178194,3.3,2008.0,10.0,22.0,1.76313333333333,16.7228025255728,0.698316980120584,dryland,oPOC_proxy
+Heckman_2010,Mt. Lemmon Granite,MLGR_composite,MLGR1_A2_composite,HF,heavy,55.7100251970795,4.3,2008.0,10.0,22.0,1.76313333333333,31.7532769547273,95.6171088941259,dryland,MAOC_proxy
+Heckman_2010,Flagstaff Basalt,FGBA_composite,FGBA1_A_composite,FLF,free light,91.4169392207003,3.2,2008.0,0.0,10.0,4.40112891438213,33.8029726550997,4.53983692305071,dryland,fPOC_proxy
+Heckman_2010,Flagstaff Basalt,FGBA_composite,FGBA1_A_composite,OLF,occluded light,39.8522282091192,3.6,2008.0,0.0,10.0,4.40112891438213,35.8895293246822,2.81485359089522,dryland,oPOC_proxy
+Heckman_2010,Flagstaff Basalt,FGBA_composite,FGBA1_A_composite,HF,heavy,74.175519337258,4.4,2008.0,0.0,10.0,4.40112891438213,30.3074980202181,92.6453094860541,dryland,MAOC_proxy
+Heckman_2010,Flagstaff Basalt,FGBA_composite,FGBA1_Bt1_composite,FLF,free light,80.3985417442568,3.2,2008.0,10.0,27.0,1.4533486708226,22.2021154456286,1.0350826198981,dryland,fPOC_proxy
+Heckman_2010,Flagstaff Basalt,FGBA_composite,FGBA1_Bt1_composite,OLF,occluded light,-49.6070344297058,5.1,2008.0,10.0,27.0,1.4533486708226,21.5056187459766,0.70400903584345,dryland,oPOC_proxy
+Heckman_2010,Flagstaff Basalt,FGBA_composite,FGBA1_Bt1_composite,HF,heavy,-5.44451453598427,4.1,2008.0,10.0,27.0,1.4533486708226,56.2922658083948,98.2609083442585,dryland,MAOC_proxy
+Heckman_2010,Flagstaff Dolostone,FGDS_composite,FGDS1_A_composite,FLF,free light,103.825044486966,4.8,2008.0,0.0,4.0,1.83857536493224,47.8525111532035,4.37840069166384,dryland,fPOC_proxy
+Heckman_2010,Flagstaff Dolostone,FGDS_composite,FGDS1_A_composite,OLF,occluded light,58.4192449832153,3.2,2008.0,0.0,4.0,1.83857536493224,21.5358414590008,1.40649923379917,dryland,oPOC_proxy
+Heckman_2010,Flagstaff Dolostone,FGDS_composite,FGDS1_A_composite,HF,heavy,76.3596100420103,4.3,2008.0,0.0,4.0,1.83857536493224,30.6116473877956,94.215100074537,dryland,MAOC_proxy
+Heckman_2010,Flagstaff Dolostone,FGDS_composite,FGDS1_Bt_composite,FLF,free light,105.611811645308,4.6,2008.0,4.0,20.0,1.47874705383338,28.4591328814841,1.34264201960477,dryland,fPOC_proxy
+Heckman_2010,Flagstaff Dolostone,FGDS_composite,FGDS1_Bt_composite,OLF,occluded light,13.0442360753982,3.0,2008.0,4.0,20.0,1.47874705383338,28.2367244894443,1.20681082748605,dryland,oPOC_proxy
+Heckman_2010,Flagstaff Dolostone,FGDS_composite,FGDS1_Bt_composite,HF,heavy,51.5403974880069,4.5,2008.0,4.0,20.0,1.47874705383338,43.3041426290716,97.4505471529092,dryland,MAOC_proxy
+Heckman_2018,MI_Spodosol,MiB1,MI_2,Free Light,free light,143.867477739083,,1992.0,5.0,8.0,2.05,41.8804859501582,1.66583751677144,temperate_humid,fPOC_proxy
+Heckman_2018,MI_Spodosol,MiB1,MI_2,Occluded,occluded light,30.4908934969528,,1992.0,5.0,8.0,2.05,10.8987490733315,0.37336871039553,temperate_humid,oPOC_proxy
+Heckman_2018,MI_Spodosol,MiB1,MI_2,Heavy,heavy,22.4856485514837,,1992.0,5.0,8.0,2.05,47.2207649765103,97.960793772833,temperate_humid,MAOC_proxy
+Heckman_2018,HI_Andisol,WPL1204,HI_18,Free Light,free light,-14.0643115551549,,2012.0,10.0,30.0,10.9494,3.61486647368326,1.11627398458427,temperate_humid,fPOC_proxy
+Heckman_2018,HI_Andisol,WPL1204,HI_18,Occluded,occluded light,-190.87705591255,,2012.0,10.0,30.0,10.9494,0.671275016599258,0.168370414912809,temperate_humid,oPOC_proxy
+Heckman_2018,HI_Andisol,WPL1204,HI_18,Heavy,heavy,-330.54130829636,,2012.0,10.0,30.0,10.9494,95.7138585097175,98.7153556005029,temperate_humid,MAOC_proxy
+Heckman_2018,CA_Mollisol,SCT2,CA_29,Free Light,free light,32.8567804995854,,2012.0,0.0,15.0,2.4165,5.14047585975435,0.59236133007345,temperate_humid,fPOC_proxy
+Heckman_2018,CA_Mollisol,SCT2,CA_29,Occluded,occluded light,82.1941961444235,,2012.0,0.0,15.0,2.4165,5.29223251069441,0.3845696593147,temperate_humid,oPOC_proxy
+Heckman_2018,CA_Mollisol,SCT2,CA_29,Heavy,heavy,44.3882559849269,,2012.0,0.0,15.0,2.4165,89.5672916295512,99.0230690106118,temperate_humid,MAOC_proxy
+Heckman_2018,CA_Mollisol,SCT2,CA_30,Free Light,free light,33.8189470100221,,2012.0,16.0,30.0,1.7699,2.01617322994456,0.141897165097352,temperate_humid,fPOC_proxy
+Heckman_2018,CA_Mollisol,SCT2,CA_30,Occluded,occluded light,67.0385217235789,,2012.0,16.0,30.0,1.7699,4.97207594500548,0.228555790924663,temperate_humid,oPOC_proxy
+Heckman_2018,CA_Mollisol,SCT2,CA_30,Heavy,heavy,12.9968553322186,,2012.0,16.0,30.0,1.7699,93.01175082505,99.629547043978,temperate_humid,MAOC_proxy
+Heckman_2018,AZ_Mollisol,Basalt,AZ_607,Free Light,free light,91.2844434938098,,2008.0,0.0,10.0,4.93683409107723,45.4820283856345,6.62633437808539,dryland,fPOC_proxy
+Heckman_2018,AZ_Mollisol,Basalt,AZ_607,Occluded,occluded light,39.8269432120579,,2008.0,0.0,10.0,4.93683409107723,28.5123958320539,2.80360207536791,dryland,oPOC_proxy
+Heckman_2018,AZ_Mollisol,Basalt,AZ_607,Heavy,heavy,75.0,,2008.0,0.0,10.0,4.93683409107723,26.0055757823116,90.5700635465467,dryland,MAOC_proxy
+Heckman_2018,AZ_Mollisol,Basalt,AZ_608,Free Light,free light,80.2673836277059,,2008.0,10.0,27.0,1.31297452243176,29.7667431427875,1.16757187507145,dryland,fPOC_proxy
+Heckman_2018,AZ_Mollisol,Basalt,AZ_608,Occluded,occluded light,-49.6,,2008.0,10.0,27.0,1.31297452243176,27.1940150246699,0.744306658262344,dryland,oPOC_proxy
+Heckman_2018,AZ_Mollisol,Basalt,AZ_608,Heavy,heavy,-5.0,,2008.0,10.0,27.0,1.31297452243176,43.0392418325426,98.0881214666662,dryland,MAOC_proxy
+HicksPries_2017,Blodgett Forest,Pit1,Pit1_13,Pit1_13_free light,free light,32.09862173,,2013.0,13.0,20.0,,19.1806548273898,1.57520123716246,temperate_humid,fPOC_proxy
+HicksPries_2017,Blodgett Forest,Pit1,Pit1_13,Pit1_13_heavy,heavy,24.59824874,,2013.0,13.0,20.0,,62.611572320442,97.1603751140013,temperate_humid,MAOC_proxy
+HicksPries_2017,Blodgett Forest,Pit2,Pit2_10,Pit2_10_free light,free light,94.03193056,,2013.0,10.0,20.0,,29.483478221276,3.3953168730018,temperate_humid,fPOC_proxy
+HicksPries_2017,Blodgett Forest,Pit2,Pit2_10,Pit2_10_heavy,heavy,90.90929336,,2013.0,10.0,20.0,,54.7220901853568,95.1614991583917,temperate_humid,MAOC_proxy
+HicksPries_2017,Blodgett Forest,Pit3,Pit3_10,Pit3_10_free light,free light,62.30828666,,2013.0,10.0,20.0,,33.307047188798,3.77569605772173,temperate_humid,fPOC_proxy
+HicksPries_2017,Blodgett Forest,Pit3,Pit3_10,Pit3_10_heavy,heavy,61.4,,2013.0,10.0,20.0,,46.8247083171829,94.500780226893,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,2 Control,2 Control_A,2 Control_A_free light,free light,103.3,3.2,2011.0,0.0,10.0,,63.3873901136958,7.91288520363021,temperate_humid,fPOC_proxy
+Hicks Pries_2017b,Blodgett Forest,2 Control,2 Control_A,2 Control_A_heavy1,heavy,82.2,3.1,2011.0,0.0,10.0,,26.8265999786307,20.255074955128,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,2 Control,2 Control_A,2 Control_A_heavy2,heavy,106.2,3.4,2011.0,0.0,10.0,,9.00191314202457,66.9570493212327,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,2 Control,2 Control_A,2 Control_A_heavy3,heavy,132.3,3.3,2011.0,0.0,10.0,,0.784096765649001,4.87499052000911,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,3 Control,3 Control_A,3 Control_A_free light,free light,115.9,3.9,2011.0,0.0,10.0,,56.8844870709292,5.7214574323364,temperate_humid,fPOC_proxy
+Hicks Pries_2017b,Blodgett Forest,3 Control,3 Control_A,3 Control_A_heavy1,heavy,105.7,4.2,2011.0,0.0,10.0,,32.5352603963788,20.8051613165215,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,3 Control,3 Control_A,3 Control_A_heavy2,heavy,115.2,3.2,2011.0,0.0,10.0,,9.71672921525297,68.5899778684697,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,3 Control,3 Control_A,3 Control_A_heavy3,heavy,48.8,3.0,2011.0,0.0,10.0,,0.863523317439066,4.88340338267244,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,4 Control,4 Control_A,4 Control_A_free light,free light,52.3,3.3,2011.0,0.0,10.0,,57.3317461663512,5.19406335242428,temperate_humid,fPOC_proxy
+Hicks Pries_2017b,Blodgett Forest,4 Control,4 Control_A,4 Control_A_heavy1,heavy,33.2,3.0,2011.0,0.0,10.0,,30.0354697472817,18.5613342862032,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,4 Control,4 Control_A,4 Control_A_heavy2,heavy,53.2,3.1,2011.0,0.0,10.0,,11.2197997336929,68.6277667616182,temperate_humid,MAOC_proxy
+Hicks Pries_2017b,Blodgett Forest,4 Control,4 Control_A,4 Control_A_heavy3,heavy,20.2,2.9,2011.0,0.0,10.0,,1.41298435267426,7.61683559975438,temperate_humid,MAOC_proxy
+Jungkunst_2023,Cancha Cancha,pristine forest 3,PF_3_10-20,free light_PF_3_10-20,free light,109.9,2.7,2012.0,10.0,20.0,9.58,,,temperate_humid,fPOC_proxy
+Jungkunst_2023,Cancha Cancha,pristine forest 3,PF_3_20-30,free light_PF_3_20-30,free light,57.0,4.6,2012.0,20.0,30.0,6.521,,,temperate_humid,fPOC_proxy
+Jungkunst_2023,Cancha Cancha,pristine grassland 3,PG_3_0-5,free light_PG_3_0-5,free light,66.8,3.4,2012.0,0.0,5.0,11.47,,,temperate_humid,fPOC_proxy
+Jungkunst_2023,Cancha Cancha,pristine grassland 3,PG_3_5-10,free light_PG_3_5-10,free light,-18.4,2.9,2012.0,5.0,10.0,9.881,,,temperate_humid,fPOC_proxy
+Jungkunst_2023,Cancha Cancha,pristine grassland 3,PG_3_10-20,free light_PG_3_10-20,free light,17.7,2.8,2012.0,10.0,20.0,9.971,,,temperate_humid,fPOC_proxy
+Jungkunst_2023,Cancha Cancha,pristine grassland 3,PG_3_20-30,free light_PG_3_20-30,free light,-14.3,2.4,2012.0,20.0,30.0,10.01,,,temperate_humid,fPOC_proxy
+Jungkunst_2023,Cancha Cancha,managed pasture 2,MP_2_10-20,free light_MP_2_10-20,free light,-159.6,2.5,2012.0,10.0,20.0,11.209,,,temperate_humid,fPOC_proxy
+Jungkunst_2023,Cancha Cancha,managed pasture 2,MP_2_20-30,free light_MP_2_20-30,free light,-198.8,2.3,2012.0,20.0,30.0,9.437,,,temperate_humid,fPOC_proxy
+Khomo_2017,RH-450-C,RH-450-C,RH-450-C.0-3,RH-450-C.0-3.LF,free light,98.4,,2010.0,0.0,3.0,0.82,0.2002915300997,0.008,dryland,fPOC_proxy
+Khomo_2017,RH-450-C,RH-450-C,RH-450-C.0-3,RH-450-C.0-3.HF,heavy,72.9,,2010.0,0.0,3.0,0.82,99.7997084699003,99.0,dryland,MAOC_proxy
+Khomo_2017,RH-450-C,RH-450-C,RH-450-C.3-15,RH-450-C.3-15.LF,free light,76.7,,2010.0,3.0,15.0,0.636,0.0109398461506196,0.003,dryland,fPOC_proxy
+Khomo_2017,RH-450-C,RH-450-C,RH-450-C.3-15,RH-450-C.3-15.HF,heavy,40.9,,2010.0,3.0,15.0,0.636,99.9890601538494,98.0,dryland,MAOC_proxy
+Khomo_2017,RH-450-C,RH-450-C,RH-450-C.15-30,RH-450-C.15-30.HF,heavy,-12.6,,2010.0,15.0,30.0,0.62,,,dryland,MAOC_proxy
+Khomo_2017,GR-450-C,GR-450-C,GR-450-C.0-23,GR-450-C.0-23.LF,free light,99.3,,2004.0,0.0,23.0,0.78,70.8857526023373,3.0,dryland,fPOC_proxy
+Khomo_2017,GR-450-C,GR-450-C,GR-450-C.0-23,GR-450-C.0-23.HF,heavy,30.1,,2004.0,0.0,23.0,0.78,29.1142473976627,97.0,dryland,MAOC_proxy
+Khomo_2017,NE-450-C,NE-450-C,NE-450-C.0-2,NE-450-C.0-2.LF,free light,88.3,,2010.0,0.0,2.0,6.04,0.227233668773511,0.028,dryland,fPOC_proxy
+Khomo_2017,NE-450-C,NE-450-C,NE-450-C.0-2,NE-450-C.0-2.HF,heavy,74.4,,2010.0,0.0,2.0,6.04,99.7727663312265,92.0,dryland,MAOC_proxy
+Khomo_2017,NE-450-C,NE-450-C,NE-450-C.2-18,NE-450-C.2-18.LF,free light,64.4,,2010.0,2.0,18.0,3.04,0.0934581663806372,0.007,dryland,fPOC_proxy
+Khomo_2017,NE-450-C,NE-450-C,NE-450-C.2-18,NE-450-C.2-18.HF,heavy,1.8,,2010.0,2.0,18.0,3.04,99.9065418336194,95.0,dryland,MAOC_proxy
+Khomo_2017,GA-450-C,GA-450-C,GA-450-C.0-2,GA-450-C.0-2.LF,free light,61.0,,2010.0,0.0,2.0,1.62,0.0932765499846961,0.006,dryland,fPOC_proxy
+Khomo_2017,GA-450-C,GA-450-C,GA-450-C.0-2,GA-450-C.0-2.HF,heavy,-16.1,,2010.0,0.0,2.0,1.62,99.9067234500153,96.0,dryland,MAOC_proxy
+Khomo_2017,GA-450-C,GA-450-C,GA-450-C.2-11,GA-450-C.2-11.LF,free light,54.4,,2010.0,2.0,11.0,1.86,0.309897447178221,0.009,dryland,fPOC_proxy
+Khomo_2017,GA-450-C,GA-450-C,GA-450-C.2-11,GA-450-C.2-11.HF,heavy,-0.1,,2010.0,2.0,11.0,1.86,99.6901025528218,95.0,dryland,MAOC_proxy
+Khomo_2017,GA-450-C,GA-450-C,GA-450-C.11-20,GA-450-C.11-20.HF,heavy,-54.6,,2010.0,11.0,20.0,1.74,,,dryland,MAOC_proxy
+Khomo_2017,GA-450-C,GA-450-C*,GA-450-C*.0-2,GA-450-C*.0-2.LF,free light,44.1,,2010.0,0.0,2.0,3.27,0.394955654101996,0.016,dryland,fPOC_proxy
+Khomo_2017,GA-450-C,GA-450-C*,GA-450-C*.0-2,GA-450-C*.0-2.HF,heavy,6.2,,2010.0,0.0,2.0,3.27,99.605044345898,92.0,dryland,MAOC_proxy
+Khomo_2017,GA-450-C,GA-450-C*,GA-450-C*.2-12,GA-450-C*.2-12.LF,free light,34.4,,2010.0,2.0,12.0,1.9,0.302095371229972,0.01,dryland,fPOC_proxy
+Khomo_2017,GA-450-C,GA-450-C*,GA-450-C*.2-12,GA-450-C*.2-12.HF,heavy,20.9,,2010.0,2.0,12.0,1.9,99.69790462877,93.0,dryland,MAOC_proxy
+Khomo_2017,GA-450-C,GA-450-C*,GA-450-C*.12-25,GA-450-C*.12-25.HF,heavy,-82.6,,2010.0,12.0,25.0,1.73,,,dryland,MAOC_proxy
+Khomo_2017,RB-450-C,RB-450-C,RB-450-C.0-4,RB-450-C.0-4.LF,free light,60.0,,2009.0,0.0,4.0,1.94,38.976510695688,9.0,dryland,fPOC_proxy
+Khomo_2017,RB-450-C,RB-450-C,RB-450-C.0-4,RB-450-C.0-4.HF,heavy,-23.1,,2009.0,0.0,4.0,1.94,61.023489304312,91.0,dryland,MAOC_proxy
+Khomo_2017,RB-450-C,RB-450-C,RB-450-C.4-15,RB-450-C.4-15.LF,free light,30.0,,2009.0,4.0,15.0,1.7,57.5635103926097,16.0,dryland,fPOC_proxy
+Khomo_2017,RB-450-C,RB-450-C,RB-450-C.4-15,RB-450-C.4-15.HF,heavy,-95.2,,2009.0,4.0,15.0,1.7,42.4364896073903,84.0,dryland,MAOC_proxy
+Khomo_2017,RB-450-C,RB-450-C,RB-450-C.15-30,RB-450-C.15-30.HF,heavy,-151.6,,2009.0,15.0,30.0,1.23,40.2544457721234,83.0,dryland,MAOC_proxy
+Khomo_2017,BB-450-C,BB-450-C,BB-450-C.0-3,BB-450-C.0-3.LF,free light,33.5,,2009.0,0.0,3.0,2.41,44.5235975066785,11.0,dryland,fPOC_proxy
+Khomo_2017,BB-450-C,BB-450-C,BB-450-C.0-3,BB-450-C.0-3.HF,heavy,-25.4,,2009.0,0.0,3.0,2.41,55.4764024933215,89.0,dryland,MAOC_proxy
+Khomo_2017,BB-450-C,BB-450-C,BB-450-C.3-11,BB-450-C.3-11.LF,free light,33.5,,2009.0,3.0,11.0,1.79,38.8466850828729,12.0,dryland,fPOC_proxy
+Khomo_2017,BB-450-C,BB-450-C,BB-450-C.3-11,BB-450-C.3-11.HF,heavy,-65.6,,2009.0,3.0,11.0,1.79,61.1533149171271,88.0,dryland,MAOC_proxy
+Khomo_2017,GR-550-C,GR-550-C,GR-550-C.0-15,GR-550-C.0-15.LF,free light,57.7,,2006.0,0.0,15.0,0.72,27.5909639593033,1.2,dryland,fPOC_proxy
+Khomo_2017,GR-550-C,GR-550-C,GR-550-C.0-15,GR-550-C.0-15.HF,heavy,50.3,,2006.0,0.0,15.0,0.72,72.4090360406967,98.8,dryland,MAOC_proxy
+Khomo_2017,GR-550-S,GR-550-S,GR-550-S.0-2,GR-550-S.0-2.LF,free light,62.4,,2006.0,0.0,2.0,0.66,32.1239822882445,1.0,dryland,fPOC_proxy
+Khomo_2017,GR-550-S,GR-550-S,GR-550-S.0-2,GR-550-S.0-2.HF,heavy,62.9,,2006.0,0.0,2.0,0.66,67.8760177117555,99.0,dryland,MAOC_proxy
+Khomo_2017,GR-550-S,GR-550-S,GR-550-S.2-10,GR-550-S.2-10.LF,free light,82.1,,2006.0,2.0,10.0,0.35,34.9860449844032,1.0,dryland,fPOC_proxy
+Khomo_2017,GR-550-S,GR-550-S,GR-550-S.2-10,GR-550-S.2-10.HF,heavy,96.1,,2006.0,2.0,10.0,0.35,65.0139550155968,99.0,dryland,MAOC_proxy
+Khomo_2017,GR-550-S,GR-550-S,GR-550-S.10-20,GR-550-S.10-20.HF,heavy,53.6,,2006.0,10.0,20.0,0.25,,,dryland,MAOC_proxy
+Khomo_2017,GR-550-S,GR-550-S,GR-550-S.20-30,GR-550-S.20-30.HF,heavy,36.0,,2006.0,20.0,30.0,0.18,,,dryland,MAOC_proxy
+Khomo_2017,GR-550-T,GR-550-T,GR-550-T.0-8,GR-550-T.0-8.LF,free light,54.7,,2006.0,0.0,8.0,0.8,53.7055837563452,4.0,dryland,fPOC_proxy
+Khomo_2017,GR-550-T,GR-550-T,GR-550-T.0-8,GR-550-T.0-8.HF,heavy,58.0,,2006.0,0.0,8.0,0.8,46.2944162436548,96.0,dryland,MAOC_proxy
+Khomo_2017,GR-550-T,GR-550-T,GR-550-T.8-15,GR-550-T.8-15.LF,free light,74.4,,2006.0,8.0,15.0,0.7,38.7187340479837,2.0,dryland,fPOC_proxy
+Khomo_2017,GR-550-T,GR-550-T,GR-550-T.8-15,GR-550-T.8-15.HF,heavy,79.0,,2006.0,8.0,15.0,0.7,61.2812659520163,98.0,dryland,MAOC_proxy
+Khomo_2017,GR-550-T,GR-550-T,GR-550-T.15-29,GR-550-T.15-29.HF,heavy,2.6,,2006.0,15.0,29.0,0.48,,,dryland,MAOC_proxy
+Khomo_2017,GA-740-C,GA-740-C1,GA-740-C1.0-4,GA-740-C1.0-4.LF,free light,72.6,,2010.0,0.0,4.0,2.18,0.135741369945276,0.006,dryland,fPOC_proxy
+Khomo_2017,GA-740-C,GA-740-C1,GA-740-C1.0-4,GA-740-C1.0-4.HF,heavy,78.2,,2010.0,0.0,4.0,2.18,99.8642586300547,97.0,dryland,MAOC_proxy
+Khomo_2017,GA-740-C,GA-740-C1,GA-740-C1.4-24,GA-740-C1.4-24.LF,free light,40.5,,2010.0,4.0,24.0,1.97,0.145594614363609,0.009,dryland,fPOC_proxy
+Khomo_2017,GA-740-C,GA-740-C1,GA-740-C1.4-24,GA-740-C1.4-24.HF,heavy,6.1,,2010.0,4.0,24.0,1.97,99.8544053856364,95.0,dryland,MAOC_proxy
+Khomo_2017,GA-740-C,GA-740-C,GA-740-C.0-3,GA-740-C.0-3.LF,free light,67.6,,2010.0,0.0,3.0,1.76,0.165704346394129,0.007,dryland,fPOC_proxy
+Khomo_2017,GA-740-C,GA-740-C,GA-740-C.0-3,GA-740-C.0-3.HF,heavy,85.2,,2010.0,0.0,3.0,1.76,99.8342956536059,97.0,dryland,MAOC_proxy
+Khomo_2017,GA-740-C,GA-740-C,GA-740-C.3-9,GA-740-C.3-9.LF,free light,64.4,,2010.0,3.0,9.0,2.24,0.207138314010408,0.01,dryland,fPOC_proxy
+Khomo_2017,GA-740-C,GA-740-C,GA-740-C.3-9,GA-740-C.3-9.HF,heavy,60.6,,2010.0,3.0,9.0,2.24,99.7928616859896,96.0,dryland,MAOC_proxy
+Khomo_2017,GA-740-C,GA-740-C,GA-740-C.9-25,GA-740-C.9-25.LF,free light,78.5,,2010.0,9.0,25.0,1.21,,,dryland,fPOC_proxy
+Khomo_2017,GA-740-C,GA-740-C,GA-740-C.9-25,GA-740-C.9-25.HF,heavy,-12.1,,2010.0,9.0,25.0,1.21,,,dryland,MAOC_proxy
+Khomo_2017,GR-740-C,GR-740-C,GR-740-C.0-8,GR-740-C.0-8.LF,free light,145.8,,2004.0,0.0,8.0,2.34,57.9394583112055,4.0,dryland,fPOC_proxy
+Khomo_2017,GR-740-C,GR-740-C,GR-740-C.0-8,GR-740-C.0-8.HF,heavy,143.9,,2004.0,0.0,8.0,2.34,42.0605416887945,96.0,dryland,MAOC_proxy
+Khomo_2017,GR-740-C,GR-740-C,GR-740-C.8-17,GR-740-C.8-17.LF,free light,95.0,,2004.0,8.0,17.0,0.48,54.1922290388548,2.0,dryland,fPOC_proxy
+Khomo_2017,GR-740-C,GR-740-C,GR-740-C.8-17,GR-740-C.8-17.HF,heavy,109.4,,2004.0,8.0,17.0,0.48,45.8077709611452,98.0,dryland,MAOC_proxy
+Khomo_2017,MG-550-C,MG-550-C1,MG-550-C1.0-3,MG-550-C1.0-3.HF,heavy,65.8,,2010.0,0.0,3.0,1.25,,,dryland,MAOC_proxy
+Khomo_2017,MG-550-C,MG-550-C1,MG-550-C1.3-15,MG-550-C1.3-15.HF,heavy,41.8,,2010.0,3.0,15.0,0.82,,,dryland,MAOC_proxy
+Khomo_2017,MG-550-C,MG-550-C2,MG-550-C2.0-3,MG-550-C2.0-3.LF,free light,71.7,,2010.0,0.0,3.0,1.07,0.244952952689599,0.006,dryland,fPOC_proxy
+Khomo_2017,MG-550-C,MG-550-C2,MG-550-C2.0-3,MG-550-C2.0-3.HF,heavy,60.2,,2010.0,0.0,3.0,1.07,99.7550470473104,99.0,dryland,MAOC_proxy
+Khomo_2017,MG-550-C,MG-550-C2,MG-550-C2.3-10,MG-550-C2.3-10.LF,free light,80.5,,2010.0,3.0,10.0,0.8,0.168531817307598,0.008,dryland,fPOC_proxy
+Khomo_2017,MG-550-C,MG-550-C2,MG-550-C2.3-10,MG-550-C2.3-10.HF,heavy,54.1,,2010.0,3.0,10.0,0.8,99.8314681826924,98.0,dryland,MAOC_proxy
+Khomo_2017,GA-550-C,GA-550-C,GA-550-C.0-9,GA-550-C.0-9.LF,free light,98.3,,2005.0,0.0,9.0,1.86,18.1207241024399,2.0,dryland,fPOC_proxy
+Khomo_2017,GA-550-C,GA-550-C,GA-550-C.0-9,GA-550-C.0-9.HF,heavy,45.8,,2005.0,0.0,9.0,1.86,81.8792758975601,98.0,dryland,MAOC_proxy
+Khomo_2017,GA-550-C,GA-550-C,GA-550-C.9-24,GA-550-C.9-24.LF,free light,88.0,,2005.0,9.0,24.0,1.54,6.34298812252552,1.0,dryland,fPOC_proxy
+Khomo_2017,GA-550-C,GA-550-C,GA-550-C.9-24,GA-550-C.9-24.HF,heavy,38.4,,2005.0,9.0,24.0,1.54,93.6570118774745,99.0,dryland,MAOC_proxy
+Lang_2023,Treehaven_TREE,TREE_002,TREE_002‐M‐3.5‐14‐20150722‐BA,MAOM,heavy,9.4,4.1,2015.0,0.0,24.0,,62.7239979,0.965647121171973,temperate_humid,MAOC_proxy
+Lang_2023,Treehaven_TREE,TREE_003,TREE_003‐M‐19.5‐9.5‐20200708‐ba,MAOM,heavy,42.7,4.2,2020.0,0.0,30.0,,80.494498,0.972595959966272,temperate_humid,MAOC_proxy
+Lang_2023,BartlettExperimentalForest_BART,BART_032,BART_032‐M‐39‐30‐20140821‐BA,MAOM,heavy,-12.4,4.0,2014.0,0.0,22.7,,71.6727584,0.93644756131384,temperate_humid,MAOC_proxy
+Lang_2023,BartlettExperimentalForest_BART,BART_033,BART_033‐M‐36‐16‐20140820‐BA,MAOM,heavy,-6.9,3.8,2014.0,0.0,27.3,,87.1866929,0.975432944019331,temperate_humid,MAOC_proxy
+Lang_2023,BartlettExperimentalForest_BART,BART_034,BART_034‐M‐30‐38‐20140820‐BA,MAOM,heavy,-28.7,3.9,2014.0,0.0,28.2,,66.8523396,0.935166139240506,temperate_humid,MAOC_proxy
+Lang_2023,BartlettExperimentalForest_BART,BART_036,BART_036‐M‐33.5‐24.5‐20150728‐BA,MAOM,heavy,8.5,4.0,2015.0,0.0,28.0,,67.6108673,0.957060234690272,temperate_humid,MAOC_proxy
+Lang_2023,BartlettExperimentalForest_BART,BART_040,BART_040‐M‐26‐9‐20150727‐BA,MAOM,heavy,-42.4,3.9,2015.0,0.0,25.0,,82.3692005,0.970211183528076,temperate_humid,MAOC_proxy
+Lang_2023,BartlettExperimentalForest_BART,BART_042,BART_042‐M‐37.5‐24‐20150728‐BA,MAOM,heavy,-51.6,2.6,2015.0,0.0,23.0,,82.8258692,0.985889522922247,temperate_humid,MAOC_proxy
+Lang_2023,BartlettExperimentalForest_BART,BART_071,BART_071‐M‐39‐19.5‐20150727‐BA,MAOM,heavy,-28.3,3.9,2015.0,0.0,24.0,,78.4775962,0.979545851867679,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,HARV_001,HARV_001‐M‐30‐37‐20140715‐BA,MAOM,heavy,-34.2,3.9,2014.0,0.0,28.5,,81.2305035,0.977560608163023,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,HARV_004,HARV_004‐M‐9‐4‐20140715‐BA,MAOM,heavy,13.2,3.9,2014.0,0.0,25.7,,81.9004867,0.970371403522755,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,HARV_010,HARV_010‐M‐8‐11‐20140715‐BA,MAOM,heavy,9.8,4.1,2014.0,0.0,27.0,,78.8805655,0.974999508251539,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,HARV_016,HARV_016‐M‐16‐7‐20140715‐BA,MAOM,heavy,-35.4,3.9,2014.0,0.0,24.0,,82.1763782,0.955488603145568,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,HARV_021,HARV_021‐M‐3‐37‐20140717‐BA,MAOM,heavy,-12.2,4.0,2014.0,0.0,3.3,,64.7597758,0.957279317375217,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,HARV_033,HARV_033‐M‐30‐38‐20140717‐BA,MAOM,heavy,-7.8,4.0,2014.0,0.0,19.0,,77.3008748,0.961808078229623,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,HARV_037,HARV_037‐M‐0‐34.5‐20180710‐ba,MAOM,heavy,28.9,4.2,2018.0,0.0,17.5,,33.2449609,0.847136146528244,temperate_humid,MAOC_proxy
+Lang_2023,HarvardForest_HARV,LENO_002,LENO_002‐M‐2‐13‐20180709‐ba,MAOM,heavy,-4.1,4.0,2018.0,0.0,27.0,,93.2802472,0.988073674205061,temperate_humid,MAOC_proxy
+Lang_2023,SmithsonianEnvironmentalResearchCenter_SERC,SERC_001,SERC_001‐M‐5.5‐19‐20170710‐ba,MAOM,heavy,56.2,2.9,2017.0,0.0,27.5,,86.8705707,0.986296196385217,temperate_humid,MAOC_proxy
+Lang_2023,SmithsonianEnvironmentalResearchCenter_SERC,SERC_002,SERC_002‐M‐32‐20‐20170712‐ba,MAOM,heavy,35.8,2.8,2017.0,0.0,29.1,,92.3405276,0.987630862550929,temperate_humid,MAOC_proxy
+Lang_2023,SmithsonianEnvironmentalResearchCenter_SERC,SERC_003,SERC_003‐M‐28.5‐2.5‐20170711‐ba,MAOM,heavy,66.6,4.3,2017.0,0.0,27.7,,92.7163087,0.988053806749306,temperate_humid,MAOC_proxy
+Lang_2023,SmithsonianEnvironmentalResearchCenter_SERC,SERC_005,SERC_005‐M‐22‐0.5‐20170711‐ba,MAOM,heavy,71.2,4.3,2017.0,0.0,27.0,,85.2636893,0.978897155532871,temperate_humid,MAOC_proxy
+Lang_2023,SmithsonianEnvironmentalResearchCenter_SERC,SERC_045,SERC_045‐M‐31.5‐8‐20170711‐ba,MAOM,heavy,27.7,2.8,2017.0,0.0,29.0,,80.1249386,0.984916926775363,temperate_humid,MAOC_proxy
+Lang_2023,SmithsonianEnvironmentalResearchCenter_SERC,SERC_047,SERC_047‐M‐3‐26.5‐20170711‐ba,MAOM,heavy,53.1,2.6,2017.0,0.0,26.8,,74.5230294,0.977511591962906,temperate_humid,MAOC_proxy
+Lang_2023,SmithsonianEnvironmentalResearchCenter_SERC,SERC_049,SERC_049‐M‐33‐25‐20170711‐ba,MAOM,heavy,51.3,2.9,2017.0,0.0,29.6,,77.9551934,0.984564562244031,temperate_humid,MAOC_proxy
+Lang_2023,DeadLake_DELA,DELA_001,DELA_001‐M‐6‐6.5‐20190626‐ba,MAOM,heavy,-88.4,2.5,2019.0,0.0,30.0,,81.9947457,0.989470108695652,temperate_humid,MAOC_proxy
+Lang_2023,DeadLake_DELA,DELA_002,DELA_002‐M‐32.5‐18.5‐20190624‐ba,MAOM,heavy,-108.6,2.4,2019.0,0.0,29.0,,79.5548895,0.98047666879737,temperate_humid,MAOC_proxy
+Lang_2023,DeadLake_DELA,DELA_004,DELA_004‐M‐2‐13.5‐20190624‐ba,MAOM,heavy,-17.5,4.0,2019.0,0.0,29.5,,83.3586529,0.986314418459983,temperate_humid,MAOC_proxy
+Lang_2023,DeadLake_DELA,DELA_014,DELA_014‐M‐8.5‐1‐20190624‐ba,MAOM,heavy,-52.0,3.8,2019.0,0.0,30.0,,79.8532371,0.980107157079245,temperate_humid,MAOC_proxy
+Lang_2023,LenoirLanding_LENO,LENO_003,LENO_003‐M‐24.5‐37‐20180709‐ba,MAOM,heavy,-10.1,4.0,2018.0,0.0,29.0,,85.8049027,0.982162494641293,temperate_humid,MAOC_proxy
+Lang_2023,LenoirLanding_LENO,LENO_005,LENO_005‐M‐30‐38‐20180709‐ba,MAOM,heavy,-44.8,2.4,2018.0,0.0,30.0,,74.8886472,0.98558223563047,temperate_humid,MAOC_proxy
+Lang_2023,LenoirLanding_LENO,LENO_006,LENO_006‐M‐39‐12.5‐20180709‐ba,MAOM,heavy,17.1,4.1,2018.0,0.0,29.0,,88.8356637,0.98652446494199,temperate_humid,MAOC_proxy
+Lang_2023,LenoirLanding_LENO,LENO_062,LENO_062‐M‐0.5‐38.5‐20180709‐ba,MAOM,heavy,-46.1,2.6,2018.0,0.0,30.0,,87.4868205,0.989101297278259,temperate_humid,MAOC_proxy
+Lang_2023,LenoirLanding_LENO,LENO_063,LENO_063‐M‐6.5‐15.5‐20180709‐ba,MAOM,heavy,1.0,2.7,2018.0,0.0,30.0,,84.2759592,0.984886040747234,temperate_humid,MAOC_proxy
+Lang_2023,LenoirLanding_LENO,LENO_064,LENO_064‐M‐32‐9.5‐20180709‐ba,MAOM,heavy,1.6,2.6,2018.0,0.0,30.0,,81.764335,0.986692316845821,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F1,Solling_DO_F1_5-10,Solling_DO_F1_5-10_FPOM,free light,158.122373252523,,2004.0,5.0,10.0,3.6024,10.1693861366228,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F1,Solling_DO_F1_5-10,Solling_DO_F1_5-10_oPOM,occluded light,28.456939018173,,2004.0,5.0,10.0,3.6024,16.4544718823241,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F1,Solling_DO_F1_5-10,Solling_DO_F1_5-10_intermediate,heavy,-6.04167037765269,,2004.0,5.0,10.0,3.6024,16.3610745376704,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F1,Solling_DO_F1_5-10,Solling_DO_F1_5-10_MOM,heavy,-12.8321439737426,,2004.0,5.0,10.0,3.6024,47.4238732732772,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F1,Solling_DO_F1_10_30,Solling_DO_F1_10-30_FPOM,free light,-240.624055103676,,2004.0,10.0,30.0,1.0134,5.08693041825317,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F1,Solling_DO_F1_10_30,Solling_DO_F1_10-30_oPOM,occluded light,-145.275748802965,,2004.0,10.0,30.0,1.0134,25.9503198761464,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F1,Solling_DO_F1_10_30,Solling_DO_F1_10-30_MOM,heavy,-147.826207953521,,2004.0,10.0,30.0,1.0134,59.276071751865,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_0-5,Solling_DO_F2_0-5_FPOM,free light,41.6274615734251,,2004.0,0.0,5.0,8.7478,5.26019508762049,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_0-5,Solling_DO_F2_0-5_oPOM,occluded light,-58.1052458134537,,2004.0,0.0,5.0,8.7478,10.4719801759742,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_0-5,Solling_DO_F2_0-5_intermediate,heavy,-46.7438389802505,,2004.0,0.0,5.0,8.7478,14.3908357679506,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_0-5,Solling_DO_F2_0-5_MOM,heavy,-38.5440610548911,,2004.0,0.0,5.0,8.7478,14.7660000414548,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_5-10,Solling_DO_F2_5-10_FPOM,free light,76.1594248726807,,2004.0,5.0,10.0,3.9519,8.79359514351472,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_5-10,Solling_DO_F2_5-10_oPOM,occluded light,-20.3665048228139,,2004.0,5.0,10.0,3.9519,22.7218883924494,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_5-10,Solling_DO_F2_5-10_intermediate,heavy,-26.9265505494469,,2004.0,5.0,10.0,3.9519,16.1502304901707,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_5-10,Solling_DO_F2_5-10_MOM,heavy,-30.5527629797228,,2004.0,5.0,10.0,3.9519,33.8774552131179,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_10_30,Solling_DO_F2_10_30_FPOM,free light,-240.624055103676,,2004.0,10.0,30.0,0.888,20.6096318870794,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_10_30,Solling_DO_F2_10_30_oPOM,occluded light,-227.11700286487,,2004.0,10.0,30.0,0.888,17.9142762940986,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F2,Solling_DO_F2_10_30,Solling_DO_F2_10_30_MOM,heavy,-236.574558249023,,2004.0,10.0,30.0,0.888,70.0267641528769,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_0-5,Solling_DO_F3_0-5_FPOM,free light,41.0885959096083,,2004.0,0.0,5.0,5.24701,12.2935476336158,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_0-5,Solling_DO_F3_0-5_oPOM,occluded light,-21.5925943129045,,2004.0,0.0,5.0,5.24701,8.0084828649133,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_0-5,Solling_DO_F3_0-5_intermediate,heavy,-17.3114206842301,,2004.0,0.0,5.0,5.24701,16.7747981980929,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_0-5,Solling_DO_F3_0-5_MOM,heavy,-24.8826292550606,,2004.0,0.0,5.0,5.24701,46.9188429537765,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_5-10,Solling_DO_F3_5-10_FPOM,free light,54.7690329405,,2004.0,5.0,10.0,6.7403,14.9922280172803,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_5-10,Solling_DO_F3_5-10_oPOM,occluded light,-12.7790254549202,,2004.0,5.0,10.0,6.7403,21.305301476546,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_5-10,Solling_DO_F3_5-10_intermediate,heavy,-21.6198110981036,,2004.0,5.0,10.0,6.7403,26.9532130651027,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_5-10,Solling_DO_F3_5-10_MOM,heavy,-21.9302292657859,,2004.0,5.0,10.0,6.7403,21.5268767588041,,temperate_humid,MAOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_10_30,Solling_DO_F3_10_30_FPOM,free light,-240.624055103676,,2004.0,10.0,30.0,0.6685,10.6994264777829,,temperate_humid,fPOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_10_30,Solling_DO_F3_10_30_oPOM,occluded light,-227.907885595512,,2004.0,10.0,30.0,0.6685,23.6425872587962,,temperate_humid,oPOC_proxy
+Lemke_2006,Solling,Solling_DO_F3,Solling_DO_F3_10_30,Solling_DO_F3_10_30_MOM,heavy,-241.852213122308,,2004.0,10.0,30.0,0.6685,65.3086715310233,,temperate_humid,MAOC_proxy
+Lybrand_2017,Catalina CZO desert,desert scrub_convergent,ds_con 0-10,fLF,free light,112.0,3.2,2015.0,0.0,10.0,,23.0,,dryland,fPOC_proxy
+Lybrand_2017,Catalina CZO desert,desert scrub_convergent,ds_con 0-10,HF,heavy,67.4435126032495,3.07562656239725,2015.0,0.0,10.0,,70.0,,dryland,MAOC_proxy
+Lybrand_2017,Catalina CZO desert,desert scrub_convergent,ds_con 0-10,oLF,occluded light,115.50985579513,3.70544010814108,2015.0,0.0,10.0,,7.0,,dryland,oPOC_proxy
+Lybrand_2017,Catalina CZO desert,desert scrub_divergent,ds_div 0-10,fLF,free light,85.5347669085493,3.14424211490686,2015.0,0.0,10.0,,26.0,,dryland,fPOC_proxy
+Lybrand_2017,Catalina CZO desert,desert scrub_divergent,ds_div 0-10,HF,heavy,26.8316901032193,2.97711626343627,2015.0,0.0,10.0,,69.0,,dryland,MAOC_proxy
+Lybrand_2017,Catalina CZO desert,desert scrub_divergent,ds_div 0-10,oLF,occluded light,86.5884384580733,3.15010435152467,2015.0,0.0,10.0,,5.0,,dryland,oPOC_proxy
+Lybrand_2017,Catalina CZO ponderosa,ponderosa pine_convergent,pp_con 0-10,fLF,free light,92.6,3.22876434365326,2015.0,0.0,10.0,,65.0,,dryland,fPOC_proxy
+Lybrand_2017,Catalina CZO ponderosa,ponderosa pine_convergent,pp_con 0-10,HF,heavy,109.696156958796,3.16304506757892,2015.0,0.0,10.0,,30.0,,dryland,MAOC_proxy
+Lybrand_2017,Catalina CZO ponderosa,ponderosa pine_convergent,pp_con 0-10,oLF,occluded light,107.1,3.27063647160491,2015.0,0.0,10.0,,5.0,,dryland,oPOC_proxy
+Lybrand_2017,Catalina CZO ponderosa,ponderosa pine_divergent,pp_div 0-10,fLF,free light,74.9597456725006,3.06042448517982,2015.0,0.0,10.0,,41.0,,dryland,fPOC_proxy
+Lybrand_2017,Catalina CZO ponderosa,ponderosa pine_divergent,pp_div 0-10,HF,heavy,47.7918790803149,2.98820829187077,2015.0,0.0,10.0,,56.0,,dryland,MAOC_proxy
+Lybrand_2017,Catalina CZO ponderosa,ponderosa pine_divergent,pp_div 0-10,oLF,occluded light,35.0839433280881,2.98959070346674,2015.0,0.0,10.0,,3.0,,dryland,oPOC_proxy
+Lybrand_2017,Catalina CZO conifer,mixed conifer_convergent,mc_con 0-10,fLF,free light,29.6426356921198,3.12322431243029,2015.0,0.0,10.0,,20.0,,dryland,fPOC_proxy
+Lybrand_2017,Catalina CZO conifer,mixed conifer_convergent,mc_con 0-10,HF,heavy,47.8803819789755,3.15847111675235,2015.0,0.0,10.0,,66.0,,dryland,MAOC_proxy
+Lybrand_2017,Catalina CZO conifer,mixed conifer_convergent,mc_con 0-10,oLF,occluded light,30.1367843908167,3.12435626955123,2015.0,0.0,10.0,,14.0,,dryland,oPOC_proxy
+Lybrand_2017,Catalina CZO conifer,mixed conifer_divergent,mc_div 0-10,fLF,free light,114.683685783215,3.26597022937605,2015.0,0.0,10.0,,48.0,,dryland,fPOC_proxy
+Lybrand_2017,Catalina CZO conifer,mixed conifer_divergent,mc_div 0-10,HF,heavy,78.0833533071954,3.0716194988681,2015.0,0.0,10.0,,48.0,,dryland,MAOC_proxy
+Lybrand_2017,Catalina CZO conifer,mixed conifer_divergent,mc_div 0-10,oLF,occluded light,85.9895627902785,3.09315316479099,2015.0,0.0,10.0,,4.0,,dryland,oPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,Active pastures,surface,Free light,free light,69.0,,2001.0,0.0,10.0,,1.0,0.2,tropical_humid,fPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,Active pastures,surface,Occluded light,occluded light,91.0,,2001.0,0.0,10.0,,2.6,0.4,tropical_humid,oPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,Active pastures,surface,Heavy,heavy,93.0,,2001.0,0.0,10.0,,83.1,99.5,tropical_humid,MAOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,10yr secondary forest,surface,Free light,free light,78.0,,2001.0,0.0,10.0,,4.3,0.6,tropical_humid,fPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,10yr secondary forest,surface,Occluded light,occluded light,93.0,,2001.0,0.0,10.0,,10.9,2.4,tropical_humid,oPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,10yr secondary forest,surface,Heavy,heavy,99.0,,2001.0,0.0,10.0,,78.3,97.0,tropical_humid,MAOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,20yr secondary forest,surface,Free light,free light,91.0,,2001.0,0.0,10.0,,5.3,0.7,tropical_humid,fPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,20yr secondary forest,surface,Occluded light,occluded light,87.0,,2001.0,0.0,10.0,,3.2,0.5,tropical_humid,oPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,20yr secondary forest,surface,Heavy,heavy,131.0,,2001.0,0.0,10.0,,85.7,98.8,tropical_humid,MAOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,30yr secondary forest,surface,Free light,free light,109.0,,2001.0,0.0,10.0,,3.4,0.6,tropical_humid,fPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,30yr secondary forest,surface,Occluded light,occluded light,121.0,,2001.0,0.0,10.0,,7.2,1.3,tropical_humid,oPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,30yr secondary forest,surface,Heavy,heavy,144.0,,2001.0,0.0,10.0,,83.7,98.1,tropical_humid,MAOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,80yr secondary forest,surface,Free light,free light,86.0,,2001.0,0.0,10.0,,7.5,1.5,tropical_humid,fPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,80yr secondary forest,surface,Occluded light,occluded light,96.0,,2001.0,0.0,10.0,,2.7,0.5,tropical_humid,oPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,80yr secondary forest,surface,Heavy,heavy,130.0,,2001.0,0.0,10.0,,79.5,98.0,tropical_humid,MAOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,Primary forest,surface,Free light,free light,113.0,,2001.0,0.0,10.0,,4.7,1.0,tropical_humid,fPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,Primary forest,surface,Occluded light,occluded light,126.0,,2001.0,0.0,10.0,,6.8,1.3,tropical_humid,oPOC_proxy
+Marin-Spiotta_2008,Sierra de Cayey,Primary forest,surface,Heavy,heavy,129.0,,2001.0,0.0,10.0,,80.9,97.7,tropical_humid,MAOC_proxy
+Martel_1974,Matador,M_Brown,M_Brown_Ap,Light material,free light,243.0,18.0,1968.0,0.0,10.0,1.9,,,dryland,fPOC_proxy
+Martel_1974,Matador,M_Brown,M_Brown_Ap,ZnBr2 residue,heavy,-61.0,16.0,1968.0,0.0,10.0,1.9,,,dryland,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_320_560,1988_Ridge_320_560_0_10,1988_Ridge_320_560_0_10_FLF,free light,224.1,3.0,1988.0,0.0,10.0,4.56,30.0502512562814,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_320_560,1988_Ridge_320_560_0_10,1988_Ridge_320_560_0_10_HF,heavy,216.8,3.8,1988.0,0.0,10.0,4.56,55.3677478300594,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_320_560,1988_Ridge_320_560_0_10,1988_Ridge_320_560_0_10_OLF,occluded light,234.6,3.0,1988.0,0.0,10.0,4.56,20.7309273640932,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_360_680,1988_Ridge_360_680_0_10,1988_Ridge_360_680_0_10_FLF,free light,231.4,3.2,1988.0,0.0,10.0,5.42,13.9994649545211,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_360_680,1988_Ridge_360_680_0_10,1988_Ridge_360_680_0_10_HF,heavy,85.3,3.5,1988.0,0.0,10.0,5.42,60.4601391118245,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_360_680,1988_Ridge_360_680_0_10,1988_Ridge_360_680_0_10_OLF,occluded light,139.8,3.0,1988.0,0.0,10.0,5.42,21.9341894060995,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_120_520,1988_Riparian Valley_120_520_0_10,1988_Riparian Valley_120_520_0_10_FLF,free light,257.4,3.1,1988.0,0.0,10.0,2.59,46.4908637873754,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_120_520,1988_Riparian Valley_120_520_0_10,1988_Riparian Valley_120_520_0_10_HF,heavy,166.98,3.64,1988.0,0.0,10.0,2.59,50.8305647840532,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_120_520,1988_Riparian Valley_120_520_0_10,1988_Riparian Valley_120_520_0_10_OLF,occluded light,117.8,2.6,1988.0,0.0,10.0,2.59,2.69518272425249,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_120_520,1988_Riparian Valley_120_520_10_25,1988_Riparian Valley_120_520_10_25_FLF,free light,220.2,3.0,1988.0,10.0,25.0,1.1,17.7702285361334,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_120_520,1988_Riparian Valley_120_520_10_25,1988_Riparian Valley_120_520_10_25_HF,heavy,109.5,3.5,1988.0,10.0,25.0,1.1,58.2458307597282,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_120_520,1988_Riparian Valley_120_520_10_25,1988_Riparian Valley_120_520_10_25_OLF,occluded light,216.1,3.0,1988.0,10.0,25.0,1.1,23.9839407041384,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_160_680,1988_Riparian Valley_160_680_0_10,1988_Riparian Valley_160_680_0_10_FLF,free light,174.9,2.8,1988.0,0.0,10.0,5.44,12.8269754768392,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_160_680,1988_Riparian Valley_160_680_0_10,1988_Riparian Valley_160_680_0_10_HF,heavy,224.3,3.9,1988.0,0.0,10.0,5.44,66.2579473206176,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Riparian Valley_160_680,1988_Riparian Valley_160_680_0_10,1988_Riparian Valley_160_680_0_10_OLF,occluded light,233.9,3.7,1988.0,0.0,10.0,5.44,20.9196185286104,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_280_560,1988_Slope_280_560_0_10,1988_Slope_280_560_0_10_FLF,free light,221.0,3.3,1988.0,0.0,10.0,6.39,36.4525139664804,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_280_560,1988_Slope_280_560_0_10,1988_Slope_280_560_0_10_HF,heavy,120.4,3.5,1988.0,0.0,10.0,6.39,41.1173184357542,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_280_560,1988_Slope_280_560_0_10,1988_Slope_280_560_0_10_OLF,occluded light,254.1,3.7,1988.0,0.0,10.0,6.39,22.4581005586592,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_360_720,1988_Slope_360_720_0_10,1988_Slope_360_720_0_10_FLF,free light,244.8,2.8,1988.0,0.0,10.0,6.68,18.9893129770992,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_360_720,1988_Slope_360_720_0_10,1988_Slope_360_720_0_10_HF,heavy,156.9,3.6,1988.0,0.0,10.0,6.68,65.5572519083969,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_360_720,1988_Slope_360_720_0_10,1988_Slope_360_720_0_10_OLF,occluded light,207.2,3.8,1988.0,0.0,10.0,6.68,15.4412213740458,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_80_520,1988_Slope_80_520_0_10,1988_Slope_80_520_0_10_FLF,free light,217.5,3.2,1988.0,0.0,10.0,6.09,23.8860103626943,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_80_520,1988_Slope_80_520_0_10,1988_Slope_80_520_0_10_HF,heavy,160.8,2.3,1988.0,0.0,10.0,6.09,57.2107081174439,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Slope_80_520,1988_Slope_80_520_0_10,1988_Slope_80_520_0_10_OLF,occluded light,244.9,3.5,1988.0,0.0,10.0,6.09,18.8903281519862,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_200_600,1988_Upland Valley_200_600_0_10,1988_Upland Valley_200_600_0_10_FLF,free light,112.5,2.4,1988.0,0.0,10.0,3.79,27.8683035714286,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_200_600,1988_Upland Valley_200_600_0_10,1988_Upland Valley_200_600_0_10_HF,heavy,93.9,3.3,1988.0,0.0,10.0,3.79,58.8169642857143,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_200_600,1988_Upland Valley_200_600_0_10,1988_Upland Valley_200_600_0_10_OLF,occluded light,151.1,3.0,1988.0,0.0,10.0,3.79,13.3333333333333,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_280_720,1988_Upland Valley_280_720_0_10,1988_Upland Valley_280_720_0_10_FLF,free light,183.4,3.4,1988.0,0.0,10.0,3.23,11.6987829614604,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_280_720,1988_Upland Valley_280_720_0_10,1988_Upland Valley_280_720_0_10_HF,heavy,97.48,3.43,1988.0,0.0,10.0,3.23,73.1744421906694,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_280_720,1988_Upland Valley_280_720_0_10,1988_Upland Valley_280_720_0_10_OLF,occluded light,212.4,3.9,1988.0,0.0,10.0,3.23,15.1166328600406,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_320_520,1988_Upland Valley_320_520_0_10,1988_Upland Valley_320_520_0_10_FLF,free light,211.4,3.2,1988.0,0.0,10.0,2.99,45.8623811679493,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_320_520,1988_Upland Valley_320_520_0_10,1988_Upland Valley_320_520_0_10_HF,heavy,179.72,3.7,1988.0,0.0,10.0,2.99,49.3888637392485,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Upland Valley_320_520,1988_Upland Valley_320_520_0_10,1988_Upland Valley_320_520_0_10_OLF,occluded light,246.2,3.8,1988.0,0.0,10.0,2.99,4.77591670439113,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_280_440,2018_Ridge_280_440_0_10,2018_Ridge_280_440_0_10_FLF,free light,64.1,3.3,2018.0,0.0,10.0,5.97,14.6802687235631,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_280_440,2018_Ridge_280_440_0_10,2018_Ridge_280_440_0_10_HF,heavy,69.88,3.37,2018.0,0.0,10.0,5.97,64.7922368748445,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_280_440,2018_Ridge_280_440_0_10,2018_Ridge_280_440_0_10_OLF,occluded light,65.7,3.2,2018.0,0.0,10.0,5.97,20.5523762129883,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_280_480,2018_Ridge_280_480_0_10,2018_Ridge_280_480_0_10_FLF,free light,42.7,3.1,2018.0,0.0,10.0,4.02,24.8706577974871,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_280_480,2018_Ridge_280_480_0_10,2018_Ridge_280_480_0_10_HF,heavy,56.98,3.58,2018.0,0.0,10.0,4.02,56.2453806356245,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_280_480,2018_Ridge_280_480_0_10,2018_Ridge_280_480_0_10_OLF,occluded light,52.4,3.4,2018.0,0.0,10.0,4.02,18.9209164818921,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_360_520,2018_Ridge_360_520_0_10,2018_Ridge_360_520_0_10_FLF,free light,19.1,3.1,2018.0,0.0,10.0,5.59,17.6579925650558,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_360_520,2018_Ridge_360_520_0_10,2018_Ridge_360_520_0_10_HF,heavy,58.95,3.85,2018.0,0.0,10.0,5.59,58.7891662241105,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Ridge_360_520,2018_Ridge_360_520_0_10,2018_Ridge_360_520_0_10_OLF,occluded light,52.0,3.4,2018.0,0.0,10.0,5.59,23.5528412108338,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Riparian Valley_120_520,2018_Riparian Valley_120_520_0_10,2018_Riparian Valley_120_520_0_10_FLF,free light,59.4,3.1,2018.0,0.0,10.0,1.78,21.6181229773463,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Riparian Valley_120_520,2018_Riparian Valley_120_520_0_10,2018_Riparian Valley_120_520_0_10_HF,heavy,35.32,3.24,2018.0,0.0,10.0,1.78,45.2427184466019,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Riparian Valley_120_520,2018_Riparian Valley_120_520_0_10,2018_Riparian Valley_120_520_0_10_OLF,occluded light,57.3,3.4,2018.0,0.0,10.0,1.78,33.0744336569579,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_200_560,2018_Slope_200_560_0_10,2018_Slope_200_560_0_10_FLF,free light,29.2,3.2,2018.0,0.0,10.0,11.11,55.2486187845304,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_200_560,2018_Slope_200_560_0_10,2018_Slope_200_560_0_10_HF,heavy,37.96,3.34,2018.0,0.0,10.0,11.11,29.2817679558011,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_200_560,2018_Slope_200_560_0_10,2018_Slope_200_560_0_10_OLF,occluded light,46.6,3.6,2018.0,0.0,10.0,11.11,15.4696132596685,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_240_440,2018_Slope_240_440_0_10,2018_Slope_240_440_0_10_FLF,free light,35.7,3.3,2018.0,0.0,10.0,4.95,10.6382978723404,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_240_440,2018_Slope_240_440_0_10,2018_Slope_240_440_0_10_HF,heavy,54.04,3.4,2018.0,0.0,10.0,4.95,76.4893617021277,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_240_440,2018_Slope_240_440_0_10,2018_Slope_240_440_0_10_OLF,occluded light,45.0,3.4,2018.0,0.0,10.0,4.95,12.8191489361702,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_80_520,2018_Slope_80_520_0_10,2018_Slope_80_520_0_10_FLF,free light,27.6,2.9,2018.0,0.0,10.0,7.48,35.6188466947961,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_80_520,2018_Slope_80_520_0_10,2018_Slope_80_520_0_10_HF,heavy,43.71,3.28,2018.0,0.0,10.0,7.48,49.507735583685,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Slope_80_520,2018_Slope_80_520_0_10,2018_Slope_80_520_0_10_OLF,occluded light,47.1,3.4,2018.0,0.0,10.0,7.48,14.873417721519,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_160_560,2018_Upland Valley_160_560_0_10,2018_Upland Valley_160_560_0_10_FLF,free light,44.0,3.0,2018.0,0.0,10.0,3.52,15.9834368530021,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_160_560,2018_Upland Valley_160_560_0_10,2018_Upland Valley_160_560_0_10_HF,heavy,48.14,3.35,2018.0,0.0,10.0,3.52,65.424430641822,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_160_560,2018_Upland Valley_160_560_0_10,2018_Upland Valley_160_560_0_10_OLF,occluded light,44.3,3.3,2018.0,0.0,10.0,3.52,18.6335403726708,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_200_600,2018_Upland Valley_200_600_0_10,2018_Upland Valley_200_600_0_10_FLF,free light,51.2,2.9,2018.0,0.0,10.0,4.93,12.8109808407206,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_200_600,2018_Upland Valley_200_600_0_10,2018_Upland Valley_200_600_0_10_HF,heavy,61.81,3.27,2018.0,0.0,10.0,4.93,68.2871032313411,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_200_600,2018_Upland Valley_200_600_0_10,2018_Upland Valley_200_600_0_10_OLF,occluded light,45.94,3.3,2018.0,0.0,10.0,4.93,18.9305118673148,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_220_560,2018_Upland Valley_220_560_0_10,2018_Upland Valley_220_560_0_10_FLF,free light,38.6,3.0,2018.0,0.0,10.0,4.43,11.8460019743337,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_220_560,2018_Upland Valley_220_560_0_10,2018_Upland Valley_220_560_0_10_HF,heavy,54.79,3.53,2018.0,0.0,10.0,4.43,56.7291872326423,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Upland Valley_220_560,2018_Upland Valley_220_560_0_10,2018_Upland Valley_220_560_0_10_OLF,occluded light,74.6,3.5,2018.0,0.0,10.0,4.43,31.3919052319842,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_360_600,1988_Ridge_360_600_0_10,1988_Ridge_360_600_0_10_FLF,free light,196.3,3.3,1988.0,0.0,10.0,2.0,15.359246171967,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_360_600,1988_Ridge_360_600_0_10,1988_Ridge_360_600_0_10_HF,heavy,137.5,3.5,1988.0,0.0,10.0,2.0,65.9599528857479,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,1988_Ridge_360_600,1988_Ridge_360_600_0_10,1988_Ridge_360_600_0_10_OLF,occluded light,242.4,3.1,1988.0,0.0,10.0,2.0,18.680800942285,,tropical_humid,oPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Riparian Valley_120_560,2018_Riparian Valley_120_560_0_10,2018_Riparian Valley_120_560_0_10_FLF,free light,27.4,3.0,2018.0,0.0,10.0,2.79,20.6825657894737,,tropical_humid,fPOC_proxy
+Mayer_2024,Bisley Watershed,2018_Riparian Valley_120_560,2018_Riparian Valley_120_560_0_10,2018_Riparian Valley_120_560_0_10_HF,heavy,65.55,3.43,2018.0,0.0,10.0,2.79,55.6332236842105,,tropical_humid,MAOC_proxy
+Mayer_2024,Bisley Watershed,2018_Riparian Valley_120_560,2018_Riparian Valley_120_560_0_10,2018_Riparian Valley_120_560_0_10_OLF,occluded light,45.1,3.4,2018.0,0.0,10.0,2.79,23.6842105263158,,tropical_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H1,4,ELH-0-1-5-fLF,free light,61.4409124290878,2.58141256740104,2007.0,0.0,5.0,,23.6668424604439,3.78598059653624,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H1,4,ELH-0-1-5-oLF,occluded light,3.83380746101847,2.65121149085657,2007.0,0.0,5.0,,23.6004648436942,3.2923749198204,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H1,4,ELH-0-1-5-DF,heavy,22.13901173025,2.77720702944186,2007.0,0.0,5.0,,52.7326926958619,92.9216444836433,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H1,5,ELH-0-1-15-fLF,free light,73.6773143609817,2.61747484560589,2007.0,5.0,15.0,,13.8986878823518,1.64897117871848,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H1,5,ELH-0-1-15-oLF,occluded light,-17.7904186600347,2.60495068929422,2007.0,5.0,15.0,,6.0579113487914,0.622956005326504,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H1,5,ELH-0-1-15-DF,heavy,-30.3372662457488,2.82836314088543,2007.0,5.0,15.0,,80.0434007688569,97.728072815955,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H2,4,ELH-0-2-5-fLF,free light,35.6350875777882,2.72873893759314,2007.0,0.0,5.0,,29.9113194070821,6.95950895450757,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H2,4,ELH-0-2-5-oLF,occluded light,-13.3623006716213,2.45800426460729,2007.0,0.0,5.0,,10.0046914459262,1.76362120791129,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H2,4,ELH-0-2-5-DF,heavy,1.56417198478098,3.3499928591034,2007.0,0.0,5.0,,60.0839891469917,91.2768698375811,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H2,5,ELH-0-2-15-fLF,free light,13.2807037151803,2.94504583026756,2007.0,5.0,15.0,,7.70353136821081,1.3397006189318,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H2,5,ELH-0-2-15-oLF,occluded light,-3.3563885242589,3.01131394826373,2007.0,5.0,15.0,,30.5295691121736,4.14021870241838,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H2,5,ELH-0-2-15-DF,heavy,-59.5697437150189,2.82063747501336,2007.0,5.0,15.0,,61.7668995196156,94.5200806786498,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H3,4,ELH-0-3-5-fLF,free light,77.5893427932899,2.8399718916059,2007.0,0.0,5.0,,46.8203858366748,10.3437051121743,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H3,4,ELH-0-3-5-oLF,occluded light,30.3646858081998,4.160209073422,2007.0,0.0,5.0,,9.09957470256571,1.64205479027374,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H3,4,ELH-0-3-5-DF,heavy,29.5316008596667,2.99174657867246,2007.0,0.0,5.0,,44.0800394607595,88.0142400975519,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H3,5,ELH-0-3-15-fLF,free light,24.610003745571,2.99988402224617,2007.0,5.0,15.0,,6.80072482823105,0.568759403082178,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H3,5,ELH-0-3-15-oLF,occluded light,-64.0327889182072,2.69213921573908,2007.0,5.0,15.0,,89.9755375121817,0.24346358719961,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H3,5,ELH-0-3-15-DF,heavy,-31.5417435674934,2.78563554188395,2007.0,5.0,15.0,,3.22373765958727,99.1877770097182,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H4,4,ELH-0-4-5-fLF,free light,74.2842140973114,3.24831668863487,2007.0,0.0,5.0,,70.8620471739569,39.1377091377091,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H4,4,ELH-0-4-5-oLF,occluded light,36.3523205705199,3.12761082577315,2007.0,0.0,5.0,,14.9351287618303,7.14500214500214,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H4,4,ELH-0-4-5-DF,heavy,34.0164040439921,3.01139290454081,2007.0,0.0,5.0,,14.2028240642128,53.7172887172887,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H4,5,ELH-0-4-15-fLF,free light,4.14768918556985,3.03450055821639,2007.0,5.0,15.0,,26.3605801249198,5.48166352189941,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H4,5,ELH-0-4-15-oLF,occluded light,-92.3858830802323,2.52711458024973,2007.0,5.0,15.0,,11.2433558691203,2.06886269106389,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H4,5,ELH-0-4-15-DF,heavy,-3.51102992685592,3.36461079668218,2007.0,5.0,15.0,,62.3960640059599,92.4494737870367,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H5,4,ELH-0-5-5-fLF,free light,86.8260218970636,3.0756588564019,2007.0,0.0,5.0,,20.4143695206329,2.31967738516436,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H5,4,ELH-0-5-5-oLF,occluded light,1.47938231839939,3.38932057438563,2007.0,0.0,5.0,,9.22321828921659,0.921107751941898,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H5,4,ELH-0-5-5-DF,heavy,-25.341346948191,2.83756556991242,2007.0,0.0,5.0,,70.3624121901505,96.7592148628938,temperate_humid,MAOC_proxy
+McFarlane_2013,Harvard Forest,H5,5,ELH-0-5-15-fLF,free light,57.6321323523905,2.53494102179784,2007.0,5.0,15.0,,15.0865634238382,1.59307455791548,temperate_humid,fPOC_proxy
+McFarlane_2013,Harvard Forest,H5,5,ELH-0-5-15-oLF,occluded light,-56.3364391427277,3.12684371776648,2007.0,5.0,15.0,,9.28730723989329,0.761332610666759,temperate_humid,oPOC_proxy
+McFarlane_2013,Harvard Forest,H5,5,ELH-0-5-15-DF,heavy,-69.9029060547666,2.82576464209975,2007.0,5.0,15.0,,75.6261293362685,97.6455928314178,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,60M,4,ELU1-0-60M-5-fLF,free light,82.8892005260486,3.1717406950257,2007.0,0.0,5.0,,66.0303342328657,1.65087039193432,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,60M,4,ELU1-0-60M-5-oLF,occluded light,54.5887993499961,3.03238362497076,2007.0,0.0,5.0,,10.2821608428038,0.21127210372969,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,60M,4,ELU1-0-60M-5-DF,heavy,73.8866742259383,3.37027092216654,2007.0,0.0,5.0,,23.6875049243306,98.137857504336,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,60M,5,ELU1-0-60M-15-fLF,free light,42.5071190578719,3.14561844680631,2007.0,5.0,15.0,,74.7357052357944,0.463534689010136,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,60M,5,ELU1-0-60M-15-oLF,occluded light,-14.1401291891538,2.99957674903026,2007.0,5.0,15.0,,5.56404536379011,0.0274428502643245,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,60M,5,ELU1-0-60M-15-DF,heavy,36.5562004361903,3.59254503199462,2007.0,5.0,15.0,,19.7002494004155,99.5090224607255,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,C7,4,ELU1-0-C7-5-fLF,free light,69.8350963897958,3.15842098789514,2007.0,0.0,5.0,,50.0149685756816,3.07070544995061,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,C7,4,ELU1-0-C7-5-oLF,occluded light,40.7249890495798,3.22905485365998,2007.0,0.0,5.0,,13.8306739135252,0.598195885334924,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,C7,4,ELU1-0-C7-5-DF,heavy,48.764088702518,3.13675264442891,2007.0,0.0,5.0,,36.1543575107931,96.3310986647145,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,C7,5,ELU1-0-C7-15-fLF,free light,-32.5145296536528,2.92567466037994,2007.0,5.0,15.0,,36.9290373561123,0.403625584426696,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,C7,5,ELU1-0-C7-15-oLF,occluded light,-173.496885934702,2.90850628368865,2007.0,5.0,15.0,,9.27645129928536,0.065677230383646,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,C7,5,ELU1-0-C7-15-DF,heavy,-6.70532891466902,2.75023607664309,2007.0,5.0,15.0,,53.7945113446024,99.5306971851897,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,D4,4,ELU1-0-D4-5-fLF,free light,47.7778841050775,3.04869116070402,2007.0,0.0,5.0,,47.5096033776069,3.56151571833705,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,D4,4,ELU1-0-D4-5-oLF,occluded light,11.673455006439,2.91556071594223,2007.0,0.0,5.0,,13.1164001695581,0.724572095174882,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,D4,4,ELU1-0-D4-5-DF,heavy,50.5221612810263,3.02266055645274,2007.0,0.0,5.0,,39.373996452835,95.7139121864881,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,D4,5,ELU1-0-D4-15-fLF,free light,-22.1945700074738,3.22602997211308,2007.0,5.0,15.0,,63.7654825846944,1.00339796122327,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,D4,5,ELU1-0-D4-15-oLF,occluded light,-58.4767137604332,2.38135523571342,2007.0,5.0,15.0,,6.85529940550265,0.0984409354387367,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,D4,5,ELU1-0-D4-15-DF,heavy,-0.47862042206237,2.91243648876763,2007.0,5.0,15.0,,29.3792180098029,98.898161103338,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,G3,4,ELU1-0-G3-5-fLF,free light,18.947178862988,2.96242496240013,2007.0,0.0,5.0,,41.8339099675195,2.74249175540619,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,G3,4,ELU1-0-G3-5-oLF,occluded light,20.7257362433135,2.53672300345987,2007.0,0.0,5.0,,14.6834915678228,0.714951035923772,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,G3,4,ELU1-0-G3-5-DF,heavy,48.6992901408014,3.33485551162371,2007.0,0.0,5.0,,43.4825984646577,96.54255720867,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,G3,5,ELU1-0-G3-15-fLF,free light,-6.34863173719735,2.86378981473535,2007.0,5.0,15.0,,41.5734798014008,0.790293408360129,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,G3,5,ELU1-0-G3-15-oLF,occluded light,-50.1890373947741,2.73604294076558,2007.0,5.0,15.0,,5.07066488950827,0.0834003215434084,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,G3,5,ELU1-0-G3-15-DF,heavy,27.1597688665293,3.3319838122871,2007.0,5.0,15.0,,53.3558553090909,99.1263062700965,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,O2,4,ELU1-0-O2-5-fLF,free light,78.5711309560055,3.13740842740779,2007.0,0.0,5.0,,49.4451927727728,4.14203276435335,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,O2,4,ELU1-0-O2-5-oLF,occluded light,58.687466078633,3.04877262823672,2007.0,0.0,5.0,,10.1937394104583,0.668020899655376,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,O2,4,ELU1-0-O2-5-DF,heavy,63.3438956233374,3.05939205341828,2007.0,0.0,5.0,,40.3610678167689,95.1899463359913,temperate_humid,MAOC_proxy
+McFarlane_2013,MI-Coarse UMBS,O2,5,ELU1-0-O2-15-fLF,free light,70.6497395340828,3.23626412739807,2007.0,5.0,15.0,,49.4926378351348,0.665019096832172,temperate_humid,fPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,O2,5,ELU1-0-O2-15-oLF,occluded light,-11.3297072491115,2.71174462556482,2007.0,5.0,15.0,,3.3776001986164,0.039441823310618,temperate_humid,oPOC_proxy
+McFarlane_2013,MI-Coarse UMBS,O2,5,ELU1-0-O2-15-DF,heavy,50.3176356220572,3.18384218258869,2007.0,5.0,15.0,,47.1297619662488,99.2955390798572,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C1,3,ELU2-0-1-5-fLF,free light,58.4687208367711,3.04812772604739,2008.0,0.0,5.0,,8.4360909009804,0.834673056895279,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C1,3,ELU2-0-1-5-oLF,occluded light,48.2163031322775,4.44761361000263,2008.0,0.0,5.0,,6.74370019566684,0.57532279754502,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C1,3,ELU2-0-1-5-DF,heavy,63.5030802497631,2.97548945857529,2008.0,0.0,5.0,,84.8202089033528,98.5900041455597,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C1,4,ELU2-0-1-15-fLF,free light,23.1311494090292,2.92035564270085,2008.0,5.0,15.0,,10.1638679836912,0.747564288486284,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C1,4,ELU2-0-1-15-oLF,occluded light,21.8134762196309,3.0822263016057,2008.0,5.0,15.0,,15.7140916465846,0.982965338344329,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C1,4,ELU2-0-1-15-DF,heavy,53.4359650418912,3.0112714849855,2008.0,5.0,15.0,,74.1220403697241,98.2694703731694,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C2,3,ELU2-0-2-5-fLF,free light,48.5581641493993,3.09568305315814,2008.0,0.0,5.0,,16.311666955249,2.13356345622977,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C2,3,ELU2-0-2-5-oLF,occluded light,50.6879835035934,3.1004974051017,2008.0,0.0,5.0,,11.2788845385607,1.34927029745927,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C2,3,ELU2-0-2-5-DF,heavy,44.3769478104856,3.63573933876691,2008.0,0.0,5.0,,72.4094485061903,96.517166246311,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C2,4,ELU2-0-2-15-fLF,free light,23.908365324004,4.40528974408552,2008.0,5.0,15.0,,7.71952494271405,0.960066312350675,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C2,4,ELU2-0-2-15-oLF,occluded light,5.31762171753258,2.94311795684448,2008.0,5.0,15.0,,33.2943775422239,3.82953825149934,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C2,4,ELU2-0-2-15-DF,heavy,-29.7438743696352,2.77556930774062,2008.0,5.0,15.0,,58.986097515062,95.21039543615,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C3,3,ELU2-0-3-5-fLF,free light,85.5506214112731,3.20008838553762,2008.0,0.0,5.0,,12.5843098774312,3.2619710594787,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C3,3,ELU2-0-3-5-oLF,occluded light,73.6849812017355,3.57746256535761,2008.0,0.0,5.0,,29.8389519433908,7.36705162733373,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C3,3,ELU2-0-3-5-DF,heavy,60.0796009326208,3.74224844880057,2008.0,0.0,5.0,,57.576738179178,89.3709773131876,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C3,4,ELU2-0-3-15-fLF,free light,74.7040312997203,3.06795787285313,2008.0,5.0,15.0,,15.0938180790261,4.0353482134304,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C3,4,ELU2-0-3-15-oLF,occluded light,70.1763712908516,3.13826819476442,2008.0,5.0,15.0,,24.13398792293,15.7764153654565,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C3,4,ELU2-0-3-15-DF,heavy,4.90445295959141,3.5820385763312,2008.0,5.0,15.0,,60.7721939980439,80.1882364211131,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C4,3,ELU2-0-4-5-fLF,free light,73.3960612362221,2.7368745656388,2008.0,0.0,5.0,,12.2525300901969,5.85539847431592,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C4,3,ELU2-0-4-5-oLF,occluded light,68.2883225772624,3.58524479971097,2008.0,0.0,5.0,,48.6425326707291,21.2236715353172,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C4,3,ELU2-0-4-5-DF,heavy,69.1294708534542,3.23222072848376,2008.0,0.0,5.0,,39.104937239074,72.9209299903668,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C4,4,ELU2-0-4-15-fLF,free light,28.2298121435689,3.03507981966078,2008.0,5.0,15.0,,4.84786612080811,2.31115736579571,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C4,4,ELU2-0-4-15-oLF,occluded light,44.4428962826235,3.05779936620138,2008.0,5.0,15.0,,59.3191503012046,27.847422615387,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C4,4,ELU2-0-4-15-DF,heavy,46.8339170565542,3.16302846925148,2008.0,5.0,15.0,,35.8329835779873,69.8414200188172,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C5,3,ELU2-0-5-5-fLF,free light,76.9383249438995,2.59471785084011,2008.0,0.0,5.0,,15.9035714094015,2.92831921446838,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C5,3,ELU2-0-5-5-oLF,occluded light,67.3119640080217,3.16733041630891,2008.0,0.0,5.0,,24.4924509315038,4.21721015328321,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C5,3,ELU2-0-5-5-DF,heavy,44.8926192521437,3.94219282259696,2008.0,0.0,5.0,,59.6039776590947,92.8544706322484,temperate_humid,MAOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C5,4,ELU2-0-5-15-fLF,free light,54.074889377822,3.54188139139808,2008.0,5.0,15.0,,4.84506488258297,0.498200941046222,temperate_humid,fPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C5,4,ELU2-0-5-15-oLF,occluded light,44.9182065009093,3.86877758065959,2008.0,5.0,15.0,,15.5363388100767,1.51239571389032,temperate_humid,oPOC_proxy
+McFarlane_2013,Mi-Fine Colonial Point,C5,4,ELU2-0-5-15-DF,heavy,6.2399270112492,4.42234574012204,2008.0,5.0,15.0,,79.6185963073403,97.9894033450635,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M1,3,ELM-0-1-5-fLF,free light,88.1607544411429,3.59128041979194,2007.0,0.0,5.0,,15.6263199720309,1.37466733940779,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M1,3,ELM-0-1-5-oLF,occluded light,109.010777822742,3.34617065426705,2007.0,0.0,5.0,,27.6446218902444,2.02267533315525,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M1,3,ELM-0-1-5-DF,heavy,111.58634917004,4.25230621706971,2007.0,0.0,5.0,,56.7290581377247,96.6026573274369,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M1,4,ELM-0-1-15-fLF,free light,124.664846454178,3.30100064443447,2007.0,5.0,15.0,,14.9051499233772,0.614430248873791,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M1,4,ELM-0-1-15-oLF,occluded light,113.27810963673,2.8068601241904,2007.0,5.0,15.0,,15.5791422394198,0.655293799079339,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M1,4,ELM-0-1-15-DF,heavy,73.3277317378316,3.11169983325535,2007.0,5.0,15.0,,69.5157078372031,98.7302759520469,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M2,3,ELM-0-2-5-fLF,free light,117.30983091506,3.2626034562844,2007.0,0.0,5.0,,24.611566948784,2.19393686469729,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M2,3,ELM-0-2-5-oLF,occluded light,109.904741682676,2.74618441858993,2007.0,0.0,5.0,,16.8495215522392,1.14764360449519,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M2,3,ELM-0-2-5-DF,heavy,88.0447205171113,3.18280886307934,2007.0,0.0,5.0,,58.5389114989768,96.6584195308075,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M2,4,ELM-0-2-15-fLF,free light,134.946585142733,3.35399656205301,2007.0,5.0,15.0,,18.1557923022198,0.547614073830911,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M2,4,ELM-0-2-15-oLF,occluded light,50.2375594159394,3.1686716212328,2007.0,5.0,15.0,,12.6262799308103,0.297432530563928,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M2,4,ELM-0-2-15-DF,heavy,40.9753223832905,2.91851172732781,2007.0,5.0,15.0,,69.2179277669699,99.1549533956052,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M3,3,ELM-0-3-5fLF,free light,102.773296327156,3.23813864126088,2007.0,0.0,5.0,,19.2451248195958,1.5285242345052,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M3,3,ELM-0-3-5oLF,occluded light,104.694188877395,2.56476270218936,2007.0,0.0,5.0,,18.0002573965765,1.03742419012869,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M3,3,ELM-0-3-5DF,heavy,89.3191723605262,3.10600808752238,2007.0,0.0,5.0,,62.7546177838277,97.4340515753661,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M3,4,ELM-0-3-15-fLF,free light,99.5204106768697,3.3151622876817,2007.0,5.0,15.0,,18.5799620813682,0.561988420842483,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M3,4,ELM-0-3-15-oLF,occluded light,7.51602905836446,2.62488336534576,2007.0,5.0,15.0,,11.037421131321,0.302954681573168,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M3,4,ELM-0-3-15-DF,heavy,4.67756482708537,2.87618838741756,2007.0,5.0,15.0,,70.3826167873108,99.1350568975843,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M4,3,ELM-0-4-5-fLF,free light,124.928537201377,3.54523800660283,2007.0,0.0,5.0,,21.8815322982007,1.82813904184065,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M4,3,ELM-0-4-5-oLF,occluded light,119.524612391428,3.25206465262505,2007.0,0.0,5.0,,20.5685061566476,1.40014994513597,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M4,3,ELM-0-4-5-DF,heavy,97.7049013612632,3.2110202450367,2007.0,0.0,5.0,,57.5499615451517,96.7717110130234,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M4,4,ELM-0-4-15-fLF,free light,99.7461871434777,3.35882607303812,2007.0,5.0,15.0,,19.5319199617471,0.517384410726645,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M4,4,ELM-0-4-15-oLF,occluded light,34.2063157341546,3.11581540303487,2007.0,5.0,15.0,,14.7600789595084,0.307779910365851,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M4,4,ELM-0-4-15-DF,heavy,25.4479368782869,3.90261667815575,2007.0,5.0,15.0,,65.7080010787445,99.1748356789075,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M5,3,ELM-0-5-5-fLF,free light,108.940505415368,3.25563871228287,2007.0,0.0,5.0,,24.4846072615974,1.67406202115288,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M5,3,ELM-0-5-5-oLF,occluded light,122.631345792904,3.28424831771124,2007.0,0.0,5.0,,20.8736683892164,1.1554721463831,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M5,3,ELM-0-5-5-DF,heavy,82.3888339006271,3.16905258671537,2007.0,0.0,5.0,,54.6417243491862,97.170465832464,temperate_humid,MAOC_proxy
+McFarlane_2013,MO Ozark BREA,M5,4,ELM-0-5-15-fLF,free light,94.6875332182029,3.34407877977712,2007.0,5.0,15.0,,15.1611273318407,0.346513971148411,temperate_humid,fPOC_proxy
+McFarlane_2013,MO Ozark BREA,M5,4,ELM-0-5-15-oLF,occluded light,75.4966164151785,2.59406960629158,2007.0,5.0,15.0,,15.3681744635679,0.255584773045637,temperate_humid,oPOC_proxy
+McFarlane_2013,MO Ozark BREA,M5,4,ELM-0-5-15-DF,heavy,14.7392122725358,2.90501463007076,2007.0,5.0,15.0,,69.4706982045914,99.3979012558059,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B1,4,ELB-0-1-5-fLF,free light,33.3763904559643,3.26636983591102,2007.0,0.0,5.0,,23.9063634121151,4.37424920548834,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B1,4,ELB-0-1-5-oLF,occluded light,13.1690989055451,3.0253057306381,2007.0,0.0,5.0,,6.99148702775314,0.72532452063196,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B1,4,ELB-0-1-5-DF,heavy,23.4105666794828,2.97858289066824,2007.0,0.0,5.0,,69.1021495601317,94.9004262738797,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B1,5,ELB-0-1-15-fLF,free light,30.3796136728729,2.93044451973834,2007.0,5.0,15.0,,14.2790462630222,1.65162651733041,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B1,5,ELB-0-1-15-oLF,occluded light,19.4139337577988,2.47699848034533,2007.0,5.0,15.0,,6.58438169704965,0.648273553178215,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B1,5,ELB-0-1-15-DF,heavy,-26.5454971130409,2.81827598640377,2007.0,5.0,15.0,,79.1365720399281,97.7000999294914,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B2,4,ELB-0-2-5-fLF,free light,21.0970001531812,2.56066362900656,2007.0,0.0,5.0,,32.4110109183576,3.39469412574691,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B2,4,ELB-0-2-5-oLF,occluded light,14.7399121627652,4.09067773714218,2007.0,0.0,5.0,,11.4325350511935,0.823671898164203,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B2,4,ELB-0-2-5-DF,heavy,-8.94008530523893,3.17451085163649,2007.0,0.0,5.0,,56.1564540304489,95.7816339760889,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B2,5,ELB-0-2-15-fLF,free light,6.07336253368662,2.87802925229147,2007.0,5.0,15.0,,21.4344670619579,4.02795640522441,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B2,5,ELB-0-2-15-oLF,occluded light,-47.5614821391562,2.44422912647063,2007.0,5.0,15.0,,6.45626948746389,1.01659655361471,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B2,5,ELB-0-2-15-DF,heavy,-37.9233293308473,2.41966996277442,2007.0,5.0,15.0,,72.1092634505782,94.9554470411609,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B3,4,ELB-0-3-5-fLF,free light,-21.0140473684146,2.58609988958253,2007.0,0.0,5.0,,37.6805409453254,2.49688266763203,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B3,4,ELB-0-3-5-oLF,occluded light,-77.2099160627924,3.72070350400371,2007.0,0.0,5.0,,14.3844691638495,0.661176139334701,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B3,4,ELB-0-3-5-DF,heavy,-21.2563566633126,2.97996326021625,2007.0,0.0,5.0,,47.9349898908251,96.8419411930333,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B3,5,ELB-0-3-15-fLF,free light,0.785667091453224,3.05996190240753,2007.0,5.0,15.0,,12.8634127180638,0.549447814899792,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B3,5,ELB-0-3-15-oLF,occluded light,-31.0287093922406,2.51296190166049,2007.0,5.0,15.0,,3.47228872725675,0.260290948544014,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B3,5,ELB-0-3-15-DF,heavy,-29.417663967814,2.4157347996304,2007.0,5.0,15.0,,83.6642985546795,99.1902612365562,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B4,4,ELB-0-4-5-fLF,free light,53.4427450811272,2.78142632857223,2007.0,0.0,5.0,,45.3966152223494,6.81489083879097,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B4,4,ELB-0-4-5-oLF,occluded light,25.0895664821646,4.22668162056077,2007.0,0.0,5.0,,8.61999093794776,0.921658986175117,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B4,4,ELB-0-4-5-DF,heavy,0.35378995335722,3.2862581970361,2007.0,0.0,5.0,,45.9833938397028,92.2634501750339,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B4,5,ELB-0-4-15-fLF,free light,28.2664383175655,2.49868411682064,2007.0,5.0,15.0,,28.5502717019447,3.66074554393656,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B4,5,ELB-0-4-15-oLF,occluded light,-39.1054050613766,2.4421204834882,2007.0,5.0,15.0,,7.36515057098231,0.688514442567139,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B4,5,ELB-0-4-15-DF,heavy,-38.0130350890138,2.69175758035324,2007.0,5.0,15.0,,64.084577727073,95.6507400134963,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B5,4,ELB-0-5-5-fLF,free light,21.9912930120383,2.69716049406914,2007.0,0.0,5.0,,75.3725950243453,11.0830600873046,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B5,4,ELB-0-5-5-oLF,occluded light,-74.1678616031393,3.74120114211353,2007.0,0.0,5.0,,6.23124654454512,1.17378447426123,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B5,4,ELB-0-5-5-DF,heavy,-12.4227775024338,2.87626017866019,2007.0,0.0,5.0,,18.3961584311096,87.7431554384341,temperate_humid,MAOC_proxy
+McFarlane_2013,NH Bartlett Forest,B5,5,ELB-0-5-15-fLF,free light,46.5227037508671,2.54007967703041,2007.0,5.0,15.0,,13.454996645983,1.4599057080998,temperate_humid,fPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B5,5,ELB-0-5-15-oLF,occluded light,-2.81472167460584,2.4491540680831,2007.0,5.0,15.0,,5.50221204747377,0.441613888832682,temperate_humid,oPOC_proxy
+McFarlane_2013,NH Bartlett Forest,B5,5,ELB-0-5-15-DF,heavy,-12.2164367202729,2.27417790975694,2007.0,5.0,15.0,,81.0427913065432,98.0984804030675,temperate_humid,MAOC_proxy
+McFarlane_2024a,BoyesPrairie,PR1,PR1_0-10,PR1_1_DF,heavy,-0.636956240437803,4.31146973573758,2009.0,0.0,10.0,,78.0163361732503,90.9945767657226,temperate_humid,MAOC_proxy
+McFarlane_2024a,BoyesPrairie,PR1,PR1_0-10,PR1_1_fLF,free light,77.83519916823,3.07758566638013,2009.0,0.0,10.0,,17.7254684642212,7.80607444525493,temperate_humid,fPOC_proxy
+McFarlane_2024a,BoyesPrairie,PR1,PR1_0-10,PR1_1_oLF,occluded light,21.771550997725,2.88808756345968,2009.0,0.0,10.0,,4.25819536252853,1.19934878902244,temperate_humid,oPOC_proxy
+McFarlane_2024a,BoyesPrairie,PR3,PR3_0-10,PR3_1_DF,heavy,15.6169168634677,2.96156788181264,2009.0,0.0,10.0,,81.2697361109765,93.226159797224,temperate_humid,MAOC_proxy
+McFarlane_2024a,BoyesPrairie,PR3,PR3_0-10,PR3_1_fLF,free light,46.9863502739625,3.17081245115006,2009.0,0.0,10.0,,14.5502347744918,5.79329759706208,temperate_humid,fPOC_proxy
+McFarlane_2024a,BoyesPrairie,PR3,PR3_0-10,PR3_1_oLF,occluded light,28.3182995781104,3.04747605904525,2009.0,0.0,10.0,,4.18002911453165,0.980542605713923,temperate_humid,oPOC_proxy
+McFarlane_2024a,BoyesPrairie,PR5,PR5_0-10,Pr_5_1_fLF,free light,63.7917334187823,3.33858551802901,2009.0,0.0,10.0,,17.9135324366045,8.84082935949415,temperate_humid,fPOC_proxy
+McFarlane_2024a,BoyesPrairie,PR5,PR5_0-10,Pr_5_1_DF,heavy,-20.7500508235513,2.89621567888307,2009.0,0.0,10.0,,76.8617362931595,89.4623238031217,temperate_humid,MAOC_proxy
+McFarlane_2024a,BoyesPrairie,PR5,PR5_0-10,Pr_5_1_oLF,occluded light,42.1680823741941,3.12959289104793,2009.0,0.0,10.0,,5.224731270236,1.6968468373842,temperate_humid,oPOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW2,RW2_0-10,RW2_1_DF,heavy,96.6824193272797,8.58628469112656,2009.0,0.0,10.0,,64.8080850177137,92.8187731183242,temperate_humid,MAOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW2,RW2_0-10,RW2_1_fLF,free light,39.795057933206,2.58103378730635,2009.0,0.0,10.0,,4.67684198202794,1.14240887743652,temperate_humid,fPOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW2,RW2_0-10,RW2_1_oLF,occluded light,48.7318979609839,3.72521440994827,2009.0,0.0,10.0,,30.5150730002584,6.03881800423923,temperate_humid,oPOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW4,RW4_0-10,RW_4_1_fLF,free light,72.228531832877,3.73923839352527,2009.0,0.0,10.0,,13.5617259001364,2.04635591037857,temperate_humid,fPOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW4,RW4_0-10,RW_4_1_DF,heavy,74.4761621632561,3.84939382184008,2009.0,0.0,10.0,,77.5662289831232,96.4800412052537,temperate_humid,MAOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW4,RW4_0-10,RW_4_1_oLF,occluded light,4.69043543872627,3.01702513546007,2009.0,0.0,10.0,,8.87204511674043,1.47360288436776,temperate_humid,oPOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW6,RW6_0-10,RW6_1_DF,heavy,75.6424221237546,3.08313007222952,2009.0,0.0,10.0,,70.6235135772813,93.7801980302814,temperate_humid,MAOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW6,RW6_0-10,RW6_1_fLF,free light,19.6605750296057,2.98777090442395,2009.0,0.0,10.0,,5.61316474190595,1.24470128756728,temperate_humid,fPOC_proxy
+McFarlane_2024a,AtlasRedwoodGrove,RW6,RW6_0-10,RW6_1_oLF,occluded light,22.2037927183154,3.59370969454877,2009.0,0.0,10.0,,23.7633216808127,4.97510068215134,temperate_humid,oPOC_proxy
+McFarlane_2024b,P12,P12_1,P12_1_0-10,P12_1_0-10_free_light_fraction,free light,29.0,3.0,2015.0,0.0,10.0,,0.0813,,tropical_humid,fPOC_proxy
+McFarlane_2024b,P12,P12_1,P12_1_0-10,P12_1_0-10_occluded_light_fraction,occluded light,37.8,3.5,2015.0,0.0,10.0,,0.134,,tropical_humid,oPOC_proxy
+McFarlane_2024b,P12,P12_1,P12_1_0-10,P12_1_0-10_dense_fraction,heavy,44.8,2.4,2015.0,0.0,10.0,,0.7847,,tropical_humid,MAOC_proxy
+McFarlane_2024b,P12,P12_2,P12_2_0-10,P12_2_0-10_free_light_fraction,free light,30.2,3.8,2015.0,0.0,10.0,,0.1074,,tropical_humid,fPOC_proxy
+McFarlane_2024b,P12,P12_2,P12_2_0-10,P12_2_0-10_occluded_light_fraction,occluded light,34.2,2.4,2015.0,0.0,10.0,,0.1575,,tropical_humid,oPOC_proxy
+McFarlane_2024b,P12,P12_2,P12_2_0-10,P12_2_0-10_dense_fraction,heavy,52.5,2.6,2015.0,0.0,10.0,,0.735,,tropical_humid,MAOC_proxy
+McFarlane_2024b,P12,P12_3,P12_3_0-10,P12_3_0-10_free_light_fraction,free light,34.0,2.8,2015.0,0.0,10.0,,0.1926,,tropical_humid,fPOC_proxy
+McFarlane_2024b,P12,P12_3,P12_3_0-10,P12_3_0-10_occluded_light_fraction,occluded light,53.3,4.0,2015.0,0.0,10.0,,0.1511,,tropical_humid,oPOC_proxy
+McFarlane_2024b,P12,P12_3,P12_3_0-10,P12_3_0-10_dense_fraction,heavy,52.4,3.8,2015.0,0.0,10.0,,0.6563,,tropical_humid,MAOC_proxy
+McFarlane_2024b,San Lorenzo,SL_2,SL_2_0-10,SL_2_0-10_free_light_fraction,free light,30.5,2.5,2015.0,0.0,10.0,,0.0779,,tropical_humid,fPOC_proxy
+McFarlane_2024b,San Lorenzo,SL_2,SL_2_0-10,SL_2_0-10_occluded_light_fraction,occluded light,56.2,2.5,2015.0,0.0,10.0,,0.1575,,tropical_humid,oPOC_proxy
+McFarlane_2024b,San Lorenzo,SL_2,SL_2_0-10,SL_2_0-10_dense_fraction,heavy,52.8,2.9,2015.0,0.0,10.0,,0.8075,,tropical_humid,MAOC_proxy
+McFarlane_2024b,San Lorenzo,SL_3,SL_3_0-10,SL_3_0-10_free_light_fraction,free light,30.8,2.9,2015.0,0.0,10.0,,0.1318,,tropical_humid,fPOC_proxy
+McFarlane_2024b,San Lorenzo,SL_3,SL_3_0-10,SL_3_0-10_occluded_light_fraction,occluded light,45.9,2.6,2015.0,0.0,10.0,,0.1511,,tropical_humid,oPOC_proxy
+McFarlane_2024b,San Lorenzo,SL_3,SL_3_0-10,SL_3_0-10_dense_fraction,heavy,60.5,2.7,2015.0,0.0,10.0,,0.7161,,tropical_humid,MAOC_proxy
+McFarlane_2024b,San Lorenzo,SL_1,SL_1_0-10,SL_1_0-10_free_light_fraction,free light,46.7,3.9,2015.0,0.0,10.0,,0.1045,,tropical_humid,fPOC_proxy
+McFarlane_2024b,San Lorenzo,SL_1,SL_1_0-10,SL_1_0-10_occluded_light_fraction,occluded light,74.2,2.5,2015.0,0.0,10.0,,0.134,,tropical_humid,oPOC_proxy
+McFarlane_2024b,San Lorenzo,SL_1,SL_1_0-10,SL_1_0-10_dense_fraction,heavy,90.5,3.8,2015.0,0.0,10.0,,0.7145,,tropical_humid,MAOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR1,757,fLF,free light,-61.5,2.35607209458046,2020.0,0.0,20.0,1.67,,0.817856959,temperate_humid,fPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR1,757,oLF,occluded light,0.4,2.61041921757352,2020.0,0.0,20.0,1.67,,3.562248231,temperate_humid,oPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR1,757,HF,heavy,-35.4,2.50717996528142,2020.0,0.0,20.0,1.67,,95.61989481,temperate_humid,MAOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR2,767,fLF,free light,-22.8,2.5593891073126,2020.0,0.0,20.0,2.21,,1.493611435,temperate_humid,fPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR2,767,oLF,occluded light,11.8,2.63921754979075,2020.0,0.0,20.0,2.21,,4.204725146,temperate_humid,oPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR2,767,HF,heavy,-85.2,2.37354721964552,2020.0,0.0,20.0,2.21,,94.30166342,temperate_humid,MAOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR3,777,fLF,free light,-47.3,2.38885524566479,2020.0,0.0,20.0,2.29,,0.729700256,temperate_humid,fPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR3,777,oLF,occluded light,-26.2,2.54237238524947,2020.0,0.0,20.0,2.29,,5.25644292,temperate_humid,oPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_DR3,777,HF,heavy,-78.5,2.38841658147247,2020.0,0.0,20.0,2.29,,94.01385682,temperate_humid,MAOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR1,787,fLF,free light,-34.5,2.53049522467525,2020.0,0.0,20.0,2.03,,1.220338161,temperate_humid,fPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR1,787,oLF,occluded light,0.1,2.60922619008432,2020.0,0.0,20.0,2.03,,4.584287818,temperate_humid,oPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR1,787,HF,heavy,-84.0,2.37629505061156,2020.0,0.0,20.0,2.03,,94.19537402,temperate_humid,MAOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR2,797,fLF,free light,-45.8,2.50226854268777,2020.0,0.0,20.0,2.05,,0.951766123,temperate_humid,fPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR2,797,oLF,occluded light,-2.7,2.58853334819007,2020.0,0.0,20.0,2.05,,4.27234764,temperate_humid,oPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR2,797,HF,heavy,-92.5,2.26764540097329,2020.0,0.0,20.0,2.05,,94.77588624,temperate_humid,MAOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR3,807,fLF,free light,-80.3,2.41684240606509,2020.0,0.0,20.0,2.59,,1.520600911,temperate_humid,fPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR3,807,oLF,occluded light,-83.5,2.28949007223407,2020.0,0.0,20.0,2.59,,5.183042014,temperate_humid,oPOC_proxy
+Min_2025,Wisconsin Integrated Cropping Systems Trial,WI_SR3,807,HF,heavy,-120.4,2.29115466684245,2020.0,0.0,20.0,2.59,,93.29635707,temperate_humid,MAOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR1,637,fLF,free light,5.7,4.93569979013699,2020.0,0.0,20.0,0.41,,1.537706679,temperate_humid,fPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR1,637,oLF,occluded light,10.9,4.95946527549358,2020.0,0.0,20.0,0.41,,2.644883759,temperate_humid,oPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR1,637,HF,heavy,16.5,3.67351451771436,2020.0,0.0,20.0,0.41,,95.81740956,temperate_humid,MAOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR2,647,fLF,free light,-23.8,4.79633398593416,2020.0,0.0,20.0,0.05,,0.670572221,temperate_humid,fPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR2,647,oLF,occluded light,-5.9,4.87909861978764,2020.0,0.0,20.0,0.05,,2.096789895,temperate_humid,oPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR2,647,HF,heavy,-0.1,3.61645821604853,2020.0,0.0,20.0,0.05,,97.23263788,temperate_humid,MAOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR3,657,fLF,free light,-16.3,4.83092502020007,2020.0,0.0,20.0,0.0,,0.65306885,temperate_humid,fPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR3,657,oLF,occluded light,12.4,4.9664682829058,2020.0,0.0,20.0,0.0,,1.333703652,temperate_humid,oPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_DR3,657,HF,heavy,18.3,3.511857475568,2020.0,0.0,20.0,0.0,,98.0132275,temperate_humid,MAOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR1,667,fLF,free light,-62.2,4.6201091070585,2020.0,0.0,20.0,0.0,,0.503988298,temperate_humid,fPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR1,667,oLF,occluded light,-2.1,4.99327195074702,2020.0,0.0,20.0,0.0,,0.982185945,temperate_humid,oPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR1,667,HF,heavy,19.6,3.76676197087066,2020.0,0.0,20.0,0.0,,98.51382576,temperate_humid,MAOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR2,677,fLF,free light,-27.8,4.77774435744321,2020.0,0.0,20.0,0.16,,0.663820414,temperate_humid,fPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR2,677,oLF,occluded light,-4.4,4.98194610870438,2020.0,0.0,20.0,0.16,,2.02375561,temperate_humid,oPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR2,677,HF,heavy,-14.6,3.64706343618824,2020.0,0.0,20.0,0.16,,97.31242398,temperate_humid,MAOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR3,687,fLF,free light,-8.7,4.86693484087056,2020.0,0.0,20.0,0.0,,0.714420623,temperate_humid,fPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR3,687,oLF,occluded light,0.0,4.90679555135401,2020.0,0.0,20.0,0.0,,0.896339638,temperate_humid,oPOC_proxy
+Min_2025,Michigan GLBRC Biofuel Cropping System Experiment,MI_SR3,687,HF,heavy,36.1,3.82382773866393,2020.0,0.0,20.0,0.0,,98.38923974,temperate_humid,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_1_0,CP_1_0_A,CP_1_0_A_<1mm_heavy,heavy,1.9,2.2,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_1_0,CP_1_0_A,CP_1_0_A_<1mm_light,free light,56.9,2.4,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_1_50,CP_1_50_A,CP_1_50_A_<1mm_heavy,heavy,39.3,2.3,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_1_50,CP_1_50_A,CP_1_50_A_<1mm_light,free light,132.6,2.6,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_1_150,CP_1_150_A,CP_1_150_A_<1mm_heavy,heavy,-13.5,2.2,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_1_150,CP_1_150_A,CP_1_150_A_<1mm_light,free light,61.4,2.2,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_2_0,CP_2_0_A,CP_2_0_A_<1mm_heavy,heavy,17.1,2.0,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_2_0,CP_2_0_A,CP_2_0_A_<1mm_light,free light,93.5,2.4,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_2_50,CP_2_50_A,CP_2_50_A_<1mm_heavy,heavy,19.1,2.5,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_2_50,CP_2_50_A,CP_2_50_A_<1mm_light,free light,154.2,2.6,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_2_150,CP_2_150_A,CP_2_150_A_<1mm_heavy,heavy,-28.6,2.2,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_2_150,CP_2_150_A,CP_2_150_A_<1mm_light,free light,129.2,2.3,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_3_0,CP_3_0_A,CP_3_0_A_<1mm_heavy,heavy,2.7,2.2,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_3_0,CP_3_0_A,CP_3_0_A_<1mm_light,free light,67.6,2.4,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_3_50,CP_3_50_A,CP_3_50_A_<1mm_heavy,heavy,21.9,2.1,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_3_50,CP_3_50_A,CP_3_50_A_<1mm_light,free light,166.0,2.6,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_3_150,CP_3_150_A,CP_3_150_A_<1mm_heavy,heavy,-13.5,2.2,2006.0,0.0,20.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Paivika,Paivika_3_150,CP_3_150_A,CP_3_150_A_<1mm_light,free light,81.0,2.4,2006.0,0.0,20.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_1_0,CO_1_0_A,CO_1_0_A_<1mm_heavy,heavy,-5.5,1.4,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_1_0,CO_1_0_A,CO_1_0_A_<1mm_light,free light,62.9,3.0,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_1_50,CO_1_50_A,CO_1_50_A_<1mm_heavy,heavy,34.0,1.4,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_1_50,CO_1_50_A,CO_1_50_A_<1mm_light,free light,96.3,2.2,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_1_150,CO_1_150_A,CO_1_150_A_<1mm_heavy,heavy,24.5,1.5,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_1_150,CO_1_150_A,CO_1_150_A_<1mm_light,free light,65.1,3.0,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_2_0,CO_2_0_A,CO_2_0_A_<1mm_heavy,heavy,34.1,1.5,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_2_0,CO_2_0_A,CO_2_0_A_<1mm_light,free light,41.1,2.3,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_2_50,CO_2_50_A,CO_2_50_A_<1mm_heavy,heavy,33.1,1.5,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_2_50,CO_2_50_A,CO_2_50_A_<1mm_light,free light,14.4,2.9,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_2_150,CO_2_150_A,CO_2_150_A_<1mm_heavy,heavy,28.9,1.5,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_2_150,CO_2_150_A,CO_2_150_A_<1mm_light,free light,138.7,2.5,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_3_0,CO_3_0_A,CO_3_0_A_<1mm_heavy,heavy,25.9,1.4,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_3_0,CO_3_0_A,CO_3_0_A_<1mm_light,free light,38.7,2.3,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_3_50,CO_3_50_A,CO_3_50_A_<1mm_heavy,heavy,32.8,1.6,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_3_50,CO_3_50_A,CO_3_50_A_<1mm_light,free light,138.6,2.5,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_3_150,CO_3_150_A,CO_3_150_A_<1mm_heavy,heavy,46.4,1.4,2006.0,0.0,10.0,,,,dryland,MAOC_proxy
+Nowinski_2009,Camp_Osceola,Osceola_3_150,CO_3_150_A,CO_3_150_A_<1mm_light,free light,29.2,2.6,2006.0,0.0,10.0,,,,dryland,fPOC_proxy
+O'Donnell_2011,Hess Creek,HCCN_2/3,HCCN 2.30/HCCN 3.30,FLF,free light,6.4,2.6,2012.0,5.0,11.0,,19.4144199152895,2.89398569836186,boreal_polar,fPOC_proxy
+O'Donnell_2011,Hess Creek,HCCN_2/3,HCCN 2.30/HCCN 3.30,OCC,occluded light,-106.7,2.5,2012.0,5.0,11.0,,5.65009664620708,0.608835952901006,boreal_polar,oPOC_proxy
+O'Donnell_2011,Hess Creek,HCCN_2/3,HCCN 2.30/HCCN 3.30,HF,heavy,-163.0,2.4,2012.0,5.0,11.0,,74.9354834385034,96.4971783487371,boreal_polar,MAOC_proxy
+O'Donnell_2011,Hess Creek,HCCN_2/3,HCCN 2.53/HCCN 3.50,FLF,free light,3.6,2.9,2012.0,11.0,18.0,,21.6730330037579,3.63026442248454,boreal_polar,fPOC_proxy
+O'Donnell_2011,Hess Creek,HCCN_2/3,HCCN 2.53/HCCN 3.50,OCC,occluded light,-89.8,2.6,2012.0,11.0,18.0,,17.1441607020605,2.3905529953917,boreal_polar,oPOC_proxy
+O'Donnell_2011,Hess Creek,HCCN_2/3,HCCN 2.53/HCCN 3.50,HF,heavy,-136.5,2.6,2012.0,11.0,18.0,,61.1828062941816,93.9791825821238,boreal_polar,MAOC_proxy
+Quideau_2001,San Dimas Experimental Forest,Oak,A,FL,free light,319.0,,1997.0,0.0,7.0,3.3,,,dryland,fPOC_proxy
+Quideau_2001,San Dimas Experimental Forest,Pine,A,FL,free light,220.0,,1997.0,0.0,1.0,1.6,,,dryland,fPOC_proxy
+Rasmussen_2005,Blodgett,Andesite,A2_a,A2_afree light,free light,30.3985541909866,,2001.0,5.0,13.0,7.43143311333987,30.5620826203468,7.68322972647241,temperate_humid,fPOC_proxy
+Rasmussen_2005,Blodgett,Andesite,A2_a,A2_aoccluded light,occluded light,-26.0,,2001.0,5.0,13.0,7.43143311333987,18.3674780673751,3.44546139976277,temperate_humid,oPOC_proxy
+Rasmussen_2005,Blodgett,Andesite,A2_a,A2_aheavy,heavy,-6.41498430217502,,2001.0,5.0,13.0,7.43143311333987,51.0704393122781,88.8713088737648,temperate_humid,MAOC_proxy
+Rasmussen_2005,Blodgett,Granite,A2_g,A2_gfree light,free light,68.6218485004741,,2001.0,6.0,16.0,3.63056550956276,37.7333199323312,4.31091332807556,temperate_humid,fPOC_proxy
+Rasmussen_2005,Blodgett,Granite,A2_g,A2_goccluded light,occluded light,-31.9581540863896,,2001.0,6.0,16.0,3.63056550956276,24.6660976046951,2.61162276137629,temperate_humid,oPOC_proxy
+Rasmussen_2005,Blodgett,Granite,A2_g,A2_gheavy,heavy,0.993844205888772,,2001.0,6.0,16.0,3.63056550956276,37.6005824629736,93.0774639105481,temperate_humid,MAOC_proxy
+Rasmussen_2018,ANpp,ANpp,AndesitePP1,AndesitePP1free light,free light,152.664115452833,4.13958882482533,2009.0,0.0,6.0,10.92,34.6482,8.04533333333,temperate_humid,fPOC_proxy
+Rasmussen_2018,ANpp,ANpp,AndesitePP1,AndesitePP1occluded light,occluded light,60.5040084618025,3.81057689912042,2009.0,0.0,6.0,10.92,26.260263333333,5.94266666667,temperate_humid,oPOC_proxy
+Rasmussen_2018,ANpp,ANpp,AndesitePP1,AndesitePP1heavy,heavy,73.3074885737171,3.85458330903827,2009.0,0.0,6.0,10.92,39.091533333333,86.01233333333,temperate_humid,MAOC_proxy
+Rasmussen_2018,BSpp,BSpp,BasaltPP1,BasaltPP1free light,free light,120.635282542406,4.00262472364476,2009.0,0.0,10.0,7.45,46.304010303333,14.02398024667,temperate_humid,fPOC_proxy
+Rasmussen_2018,BSpp,BSpp,BasaltPP1,BasaltPP1occluded light,occluded light,49.6340342656239,4.31709368765595,2009.0,0.0,10.0,7.45,17.354694043333,3.51447040667,temperate_humid,oPOC_proxy
+Rasmussen_2018,BSpp,BSpp,BasaltPP1,BasaltPP1heavy,heavy,25.7604506235338,3.66551119072175,2009.0,0.0,10.0,7.45,36.341295653333,82.46154934333,temperate_humid,MAOC_proxy
+Rasmussen_2018,GRpp,GRpp,GranitePP1,GranitePP1free light,free light,79.0634363795315,3.82210199419765,2010.0,0.0,10.0,4.76,43.868802763333,7.36654682333,temperate_humid,fPOC_proxy
+Rasmussen_2018,GRpp,GRpp,GranitePP1,GranitePP1occluded light,occluded light,9.42395831569831,3.57540214516837,2010.0,0.0,10.0,4.76,26.000404143333,3.15083192,temperate_humid,oPOC_proxy
+Rasmussen_2018,GRpp,GRpp,GranitePP1,GranitePP1heavy,heavy,23.5305071253284,3.62726774496762,2010.0,0.0,10.0,4.76,30.130793093333,89.48262126,temperate_humid,MAOC_proxy
+Rasmussen_2018,ANwf,ANwf,AndesiteWF1,AndesiteWF1free light,free light,14.4094985803551,3.63010467917795,2009.0,0.0,10.0,7.69,37.77604,9.796,temperate_humid,fPOC_proxy
+Rasmussen_2018,ANwf,ANwf,AndesiteWF1,AndesiteWF1occluded light,occluded light,-59.2513692193816,3.36804931797829,2009.0,0.0,10.0,7.69,2.32307,0.30533333333,temperate_humid,oPOC_proxy
+Rasmussen_2018,ANwf,ANwf,AndesiteWF1,AndesiteWF1heavy,heavy,-5.22705818231095,3.55992199196621,2009.0,0.0,10.0,7.69,59.90089,89.89866666667,temperate_humid,MAOC_proxy
+Rasmussen_2018,ANwf,ANwf,AndesiteWF2,AndesiteWF2free light,free light,-43.2166950461026,3.42045245642962,2009.0,10.0,21.0,4.46,28.507723333333,5.84733333333,temperate_humid,fPOC_proxy
+Rasmussen_2018,ANwf,ANwf,AndesiteWF2,AndesiteWF2occluded light,occluded light,-113.331939424392,3.18432596392508,2009.0,10.0,21.0,4.46,2.1607533333333,0.24933333333,temperate_humid,oPOC_proxy
+Rasmussen_2018,ANwf,ANwf,AndesiteWF2,AndesiteWF2heavy,heavy,-55.3837033886679,3.37899343112674,2009.0,10.0,21.0,4.46,69.331523333333,93.904,temperate_humid,MAOC_proxy
+Rasmussen_2018,BSwf,BSwf,BasaltWF1,BasaltWF1free light,free light,49.4345964455054,3.71063806017747,2009.0,0.0,8.0,4.71,79.261933516667,28.14170045333,temperate_humid,fPOC_proxy
+Rasmussen_2018,BSwf,BSwf,BasaltWF1,BasaltWF1occluded light,occluded light,-54.4734819882462,3.34447792781977,2009.0,0.0,8.0,4.71,8.6416620376667,1.56915233333,temperate_humid,oPOC_proxy
+Rasmussen_2018,BSwf,BSwf,BasaltWF1,BasaltWF1heavy,heavy,59.3535317989591,3.74579042780649,2009.0,0.0,8.0,4.71,12.096404446667,70.28914721333,temperate_humid,MAOC_proxy
+Rasmussen_2018,ANrf,ANrf,AndesiteRF1,AndesiteRF1free light,free light,71.6261173086321,3.85077956369025,2009.0,0.0,4.0,9.44,44.93413,9.64633333333,temperate_humid,fPOC_proxy
+Rasmussen_2018,ANrf,ANrf,AndesiteRF1,AndesiteRF1occluded light,occluded light,-31.8022314008377,3.65518457283485,2009.0,0.0,4.0,9.44,12.167266666667,1.189,temperate_humid,oPOC_proxy
+Rasmussen_2018,ANrf,ANrf,AndesiteRF1,AndesiteRF1heavy,heavy,24.9277081889516,3.68126094391772,2009.0,0.0,4.0,9.44,42.898603333333,89.16533333333,temperate_humid,MAOC_proxy
+Rasmussen_2018,BSrf,BSrf,BasaltRF1,BasaltRF1free light,free light,47.755431177992,4.39934413791559,2009.0,0.0,9.0,9.01,88.27691215,23.93067341667,temperate_humid,fPOC_proxy
+Rasmussen_2018,BSrf,BSrf,BasaltRF1,BasaltRF1occluded light,occluded light,-12.4377538998174,3.49190986761354,2009.0,0.0,9.0,9.01,6.67831867,1.32087215,temperate_humid,oPOC_proxy
+Rasmussen_2018,BSrf,BSrf,BasaltRF1,BasaltRF1heavy,heavy,-10.2226914642145,3.50119734633617,2009.0,0.0,9.0,9.01,5.04476918,74.74845443,temperate_humid,MAOC_proxy
+Rasmussen_2018,GRrf,GRrf,GraniteRF1,GraniteRF1free light,free light,62.5651694574561,4.43243437078874,2010.0,0.0,13.0,3.06,70.70907058,6.56540809333,temperate_humid,fPOC_proxy
+Rasmussen_2018,GRrf,GRrf,GraniteRF1,GraniteRF1occluded light,occluded light,-13.8479822270259,3.4933540869203,2010.0,0.0,13.0,3.06,8.2840540616667,0.55965973667,temperate_humid,oPOC_proxy
+Rasmussen_2018,GRrf,GRrf,GraniteRF1,GraniteRF1heavy,heavy,-10.8507658582653,3.47975913353347,2010.0,0.0,13.0,3.06,21.006875356667,92.87493217333,temperate_humid,MAOC_proxy
+Schrumpf_2013,Hesse,Hesse.1,Hesse.1.5,Hesse.1.5.fLF,free light,139.985,,2004.0,0.0,5.0,3.4,17.9310344827586,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Hesse,Hesse.1,Hesse.1.5,Hesse.1.5.oLF,occluded light,122.01,,2004.0,0.0,5.0,3.4,13.1034482758621,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Hesse,Hesse.1,Hesse.1.5,Hesse.1.5.HF,heavy,88.19,,2004.0,0.0,5.0,3.4,68.9655172413793,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Hesse,Hesse.1,Hesse.1.20,Hesse.1.20.fLF,free light,116.178,,2004.0,10.0,20.0,1.5,13.2183908045977,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Hesse,Hesse.1,Hesse.1.20,Hesse.1.20.oLF,occluded light,24.954,,2004.0,10.0,20.0,1.5,14.367816091954,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Hesse,Hesse.1,Hesse.1.20,Hesse.1.20.HF,heavy,5.6,,2004.0,10.0,20.0,1.5,72.4137931034483,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Sorø,Sorø.1,Sorø.1.5,Sorø.1.5.fLF,free light,101.291666666667,,2004.0,0.0,5.0,6.2,12.7572016460905,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Sorø,Sorø.1,Sorø.1.5,Sorø.1.5.oLF,occluded light,107.433333333333,,2004.0,0.0,5.0,6.2,16.8724279835391,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Sorø,Sorø.1,Sorø.1.5,Sorø.1.5.HF,heavy,93.51,,2004.0,0.0,5.0,6.2,70.3703703703704,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Sorø,Sorø.1,Sorø.1.20,Sorø.1.20.fLF,free light,94.585,,2004.0,10.0,20.0,2.4,4.28015564202335,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Sorø,Sorø.1,Sorø.1.20,Sorø.1.20.oLF,occluded light,42.98,,2004.0,10.0,20.0,2.4,15.9533073929961,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Sorø,Sorø.1,Sorø.1.20,Sorø.1.20.HF,heavy,-5.05333333333333,,2004.0,10.0,20.0,2.4,79.7665369649805,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Hainich,Hainich.1,Hainich.1.5,Hainich.1.5.fLF,free light,124.192,,2004.0,0.0,5.0,6.2,7.421875,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Hainich,Hainich.1,Hainich.1.5,Hainich.1.5.oLF,occluded light,105.522,,2004.0,0.0,5.0,6.2,6.25,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Hainich,Hainich.1,Hainich.1.5,Hainich.1.5.HF,heavy,90.886,,2004.0,0.0,5.0,6.2,86.328125,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Hainich,Hainich.1,Hainich.1.20,Hainich.1.20.fLF,free light,70.8233333333333,,2004.0,10.0,20.0,2.4,1.78571428571429,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Hainich,Hainich.1,Hainich.1.20,Hainich.1.20.oLF,occluded light,-19.382,,2004.0,10.0,20.0,2.4,4.64285714285714,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Hainich,Hainich.1,Hainich.1.20,Hainich.1.20.HF,heavy,-40.29,,2004.0,10.0,20.0,2.4,93.5714285714286,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Bugac,Bugac.1,Bugac.1.5,Bugac.1.5.fLF,free light,155.7,,2004.0,0.0,5.0,7.4,33.2278481012658,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Bugac,Bugac.1,Bugac.1.5,Bugac.1.5.oLF,occluded light,148.675,,2004.0,0.0,5.0,7.4,4.43037974683544,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Bugac,Bugac.1,Bugac.1.5,Bugac.1.5.HF,heavy,127.825,,2004.0,0.0,5.0,7.4,62.3417721518987,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Bugac,Bugac.1,Bugac.1.20,Bugac.1.20.fLF,free light,111.266666666667,,2004.0,10.0,20.0,1.9,4.46096654275093,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Bugac,Bugac.1,Bugac.1.20,Bugac.1.20.oLF,occluded light,62.35,,2004.0,10.0,20.0,1.9,2.23048327137546,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Bugac,Bugac.1,Bugac.1.20,Bugac.1.20.HF,heavy,-49.9333333333333,,2004.0,10.0,20.0,1.9,93.3085501858736,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Laqueuille,Laqueuille.1,Laqueuille.1.20,Laqueuille.1.20.fLF,free light,43.4,,2004.0,10.0,20.0,7.0,1.13636363636364,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Laqueuille,Laqueuille.1,Laqueuille.1.20,Laqueuille.1.20.oLF,occluded light,-28.06,,2004.0,10.0,20.0,7.0,5.49242424242424,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Laqueuille,Laqueuille.1,Laqueuille.1.20,Laqueuille.1.20.HF,heavy,-51.62,,2004.0,10.0,20.0,7.0,93.3712121212121,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Easter Bush,Easter Bush.1,Easter Bush.1.5,Easter Bush.1.5.fLF,free light,-5.6,,2004.0,0.0,5.0,4.8,19.4805194805195,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Easter Bush,Easter Bush.1,Easter Bush.1.5,Easter Bush.1.5.oLF,occluded light,-38.1666666666667,,2004.0,0.0,5.0,4.8,7.35930735930736,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Easter Bush,Easter Bush.1,Easter Bush.1.5,Easter Bush.1.5.HF,heavy,-0.733333333333335,,2004.0,0.0,5.0,4.8,73.1601731601732,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Easter Bush,Easter Bush.1,Easter Bush.1.20,Easter Bush.1.20.fLF,free light,-814.4,,2004.0,10.0,20.0,2.5,4.92307692307692,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Easter Bush,Easter Bush.1,Easter Bush.1.20,Easter Bush.1.20.oLF,occluded light,-505.766666666667,,2004.0,10.0,20.0,2.5,4.30769230769231,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Easter Bush,Easter Bush.1,Easter Bush.1.20,Easter Bush.1.20.HF,heavy,-119.633333333333,,2004.0,10.0,20.0,2.5,90.7692307692308,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Carlow,Carlow.1,Carlow.1.5,Carlow.1.5.fLF,free light,-183.233333333333,,2004.0,0.0,5.0,2.4,2.94117647058824,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Carlow,Carlow.1,Carlow.1.5,Carlow.1.5.oLF,occluded light,-178.333333333333,,2004.0,0.0,5.0,2.4,2.20588235294118,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Carlow,Carlow.1,Carlow.1.5,Carlow.1.5.HF,heavy,-25.3666666666667,,2004.0,0.0,5.0,2.4,94.8529411764706,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Carlow,Carlow.1,Carlow.1.20,Carlow.1.20.fLF,free light,-99.3,,2004.0,10.0,20.0,2.5,3.59712230215827,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Carlow,Carlow.1,Carlow.1.20,Carlow.1.20.oLF,occluded light,-165.65,,2004.0,10.0,20.0,2.5,2.15827338129496,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Carlow,Carlow.1,Carlow.1.20,Carlow.1.20.HF,heavy,-23.0333333333333,,2004.0,10.0,20.0,2.5,94.2446043165468,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Gebesee,Gebesee.1,Gebesee.1.5,Gebesee.1.5.fLF,free light,18.0666666666667,,2004.0,0.0,5.0,2.7,19.6850393700787,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Gebesee,Gebesee.1,Gebesee.1.5,Gebesee.1.5.oLF,occluded light,-1.26666666666667,,2004.0,0.0,5.0,2.7,7.08661417322835,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Gebesee,Gebesee.1,Gebesee.1.5,Gebesee.1.5.HF,heavy,-117.166666666667,,2004.0,0.0,5.0,2.7,73.2283464566929,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Gebesee,Gebesee.1,Gebesee.1.20,Gebesee.1.20.fLF,free light,-20.1333333333333,,2004.0,10.0,20.0,2.1,3.04182509505703,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Gebesee,Gebesee.1,Gebesee.1.20,Gebesee.1.20.oLF,occluded light,-23.8666666666667,,2004.0,10.0,20.0,2.1,7.60456273764259,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Gebesee,Gebesee.1,Gebesee.1.20,Gebesee.1.20.HF,heavy,-124.7,,2004.0,10.0,20.0,2.1,89.3536121673004,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Grignon,Grignon.1,Grignon.1.5,Grignon.1.5.fLF,free light,-528.0,,2004.0,0.0,5.0,2.2,17.0068027210884,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Grignon,Grignon.1,Grignon.1.5,Grignon.1.5.oLF,occluded light,-299.5,,2004.0,0.0,5.0,2.2,8.16326530612245,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Grignon,Grignon.1,Grignon.1.5,Grignon.1.5.HF,heavy,-115.233333333333,,2004.0,0.0,5.0,2.2,74.8299319727891,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Grignon,Grignon.1,Grignon.1.20,Grignon.1.20.fLF,free light,-940.333333333333,,2004.0,10.0,20.0,2.0,8.85245901639344,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Grignon,Grignon.1,Grignon.1.20,Grignon.1.20.oLF,occluded light,-342.133333333333,,2004.0,10.0,20.0,2.0,10.1639344262295,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Grignon,Grignon.1,Grignon.1.20,Grignon.1.20.HF,heavy,-120.3,,2004.0,10.0,20.0,2.0,80.9836065573771,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Norunda,Norunda.1,Norunda.1.5,Norunda.1.5.fLF,free light,86.2,,2004.0,0.0,5.0,6.7,31.7647058823529,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Norunda,Norunda.1,Norunda.1.5,Norunda.1.5.oLF,occluded light,54.6666666666667,,2004.0,0.0,5.0,6.7,12.3529411764706,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Norunda,Norunda.1,Norunda.1.5,Norunda.1.5.HF,heavy,65.0333333333333,,2004.0,0.0,5.0,6.7,55.8823529411765,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Norunda,Norunda.1,Norunda.1.10,Norunda.1.10.fLF,free light,58.6666666666667,,2004.0,5.0,10.0,2.5,20.2702702702703,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Norunda,Norunda.1,Norunda.1.10,Norunda.1.10.oLF,occluded light,-51.9666666666667,,2004.0,5.0,10.0,2.5,10.8108108108108,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Norunda,Norunda.1,Norunda.1.10,Norunda.1.10.HF,heavy,14.1333333333333,,2004.0,5.0,10.0,2.5,68.9189189189189,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Wetzstein,Wetzstein.1,Wetzstein.1.10,Wetzstein.1.10.fLF,free light,28.8666666666667,,2004.0,0.0,10.0,7.7,11.4754098360656,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Wetzstein,Wetzstein.1,Wetzstein.1.10,Wetzstein.1.10.oLF,occluded light,-38.4666666666667,,2004.0,0.0,10.0,7.7,18.0327868852459,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Wetzstein,Wetzstein.1,Wetzstein.1.10,Wetzstein.1.10.HF,heavy,-48.0,,2004.0,0.0,10.0,7.7,70.4918032786885,,temperate_humid,MAOC_proxy
+Schrumpf_2013,Wetzstein,Wetzstein.1,Wetzstein.1.30,Wetzstein.1.30.fLF,free light,74.2333333333333,,2004.0,10.0,30.0,5.4,5.74412532637076,,temperate_humid,fPOC_proxy
+Schrumpf_2013,Wetzstein,Wetzstein.1,Wetzstein.1.30,Wetzstein.1.30.oLF,occluded light,-37.1,,2004.0,10.0,30.0,5.4,7.83289817232376,,temperate_humid,oPOC_proxy
+Schrumpf_2013,Wetzstein,Wetzstein.1,Wetzstein.1.30,Wetzstein.1.30.HF,heavy,-87.4666666666667,,2004.0,10.0,30.0,5.4,86.4229765013055,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_EA,Pit1_Ea_fPOM,free light,119.8,,2006.0,0.0,5.2,8.3,45.8333333333333,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_EA,Pit1_Ea_MOM,heavy,12.1,,2006.0,0.0,5.2,8.3,10.4166666666667,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_EA,Pit1_Ea_oPOM,occluded light,43.7,,2006.0,0.0,5.2,8.3,33.3333333333333,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_Bsh,Pit1_Bsh_fPOM,free light,25.3,,2006.0,5.2,10.5,6.0,15.0,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_Bsh,Pit1_Bsh_MOM,heavy,-28.4,,2006.0,5.2,10.5,6.0,40.0,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_Bsh,Pit1_Bsh_oPOM,occluded light,-41.0,,2006.0,5.2,10.5,6.0,35.0,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_Bs,Pit1_Bs_fPOM,free light,-92.2,,2006.0,10.5,21.9,3.6,7.69230769230769,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_Bs,Pit1_Bs_MOM,heavy,-48.1,,2006.0,10.5,21.9,3.6,69.2307692307692,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit1,Pit1_Bs,Pit1_Bs_oPOM,occluded light,-138.9,,2006.0,10.5,21.9,3.6,15.3846153846154,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_EA,Pit2_Ea_fPOM,free light,34.7,,2007.0,0.0,5.2,8.3,45.8333333333333,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_EA,Pit2_Ea_MOM,heavy,-13.4,,2007.0,0.0,5.2,8.3,10.4166666666667,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_EA,Pit2_Ea_oPOM,occluded light,-2.5,,2007.0,0.0,5.2,8.3,33.3333333333333,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_Bsh,Pit2_Bsh_fPOM,free light,13.8,,2007.0,5.2,10.5,6.0,15.0,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_Bsh,Pit2_Bsh_MOM,heavy,-16.9,,2007.0,5.2,10.5,6.0,40.0,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_Bsh,Pit2_Bsh_oPOM,occluded light,-27.6,,2007.0,5.2,10.5,6.0,35.0,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_Bs,Pit2_Bs_fPOM,free light,-31.0,,2007.0,10.5,21.9,3.6,7.69230769230769,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_Bs,Pit2_Bs_MOM,heavy,-63.9,,2007.0,10.5,21.9,3.6,69.2307692307692,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit2,Pit2_Bs,Pit2_Bs_oPOM,occluded light,-149.3,,2007.0,10.5,21.9,3.6,15.3846153846154,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_EA,Pit3_Ea_fPOM,free light,-31.9,,2007.0,0.0,5.2,8.3,45.8333333333333,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_EA,Pit3_Ea_MOM,heavy,-48.0,,2007.0,0.0,5.2,8.3,10.4166666666667,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_EA,Pit3_Ea_oPOM,occluded light,-64.3,,2007.0,0.0,5.2,8.3,33.3333333333333,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_Bsh,Pit3_Bsh_fPOM,free light,-26.9,,2007.0,5.2,10.5,6.0,15.0,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_Bsh,Pit3_Bsh_MOM,heavy,-20.4,,2007.0,5.2,10.5,6.0,40.0,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_Bsh,Pit3_Bsh_oPOM,occluded light,1.2,,2007.0,5.2,10.5,6.0,35.0,,temperate_humid,oPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_Bs,Pit3_Bs_fPOM,free light,-120.0,,2007.0,10.5,21.9,3.6,7.69230769230769,,temperate_humid,fPOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_Bs,Pit3_Bs_MOM,heavy,-43.8,,2007.0,10.5,21.9,3.6,69.2307692307692,,temperate_humid,MAOC_proxy
+Schulze_2009,Fichtelgeberge,Pit3,Pit3_Bs,Pit3_Bs_oPOM,occluded light,-124.4,,2007.0,10.5,21.9,3.6,15.3846153846154,,temperate_humid,oPOC_proxy
+Schuur_2001,Maui,Maui_1,Maui_1_A,Maui_1_A_amorphous,occluded light,55.1794792614877,,1996.0,0.0,6.0,,,,tropical_humid,oPOC_proxy
+Schuur_2001,Maui,Maui_1,Maui_1_A,Maui_1_A_light,free light,32.1701816995286,,1996.0,0.0,6.0,,,,tropical_humid,fPOC_proxy
+Schuur_2001,Maui,Maui_1,Maui_1_A,Maui_1_A_heavy,heavy,4.22393457864012,,1996.0,0.0,6.0,,,,tropical_humid,MAOC_proxy
+Schuur_2001,Maui,Maui_2,Maui_2_A,Maui_2_A_amorphous,occluded light,113.318532879858,,1996.0,0.0,3.0,,,,tropical_humid,oPOC_proxy
+Schuur_2001,Maui,Maui_2,Maui_2_A,Maui_2_A_light,free light,54.8877747526106,,1996.0,0.0,3.0,,,,tropical_humid,fPOC_proxy
+Schuur_2001,Maui,Maui_2,Maui_2_A,Maui_2_A_heavy,heavy,98.4200977361855,,1996.0,0.0,3.0,,,,tropical_humid,MAOC_proxy
+Schuur_2001,Maui,Maui_3,Maui_3_A,Maui_3_A_amorphous,occluded light,150.568570561122,,1996.0,0.0,11.0,,,,tropical_humid,oPOC_proxy
+Schuur_2001,Maui,Maui_3,Maui_3_A,Maui_3_A_light,free light,119.149263518933,,1996.0,0.0,11.0,,,,tropical_humid,fPOC_proxy
+Schuur_2001,Maui,Maui_3,Maui_3_A,Maui_3_A_heavy,heavy,93.9625317873927,,1996.0,0.0,11.0,,,,tropical_humid,MAOC_proxy
+Schuur_2001,Maui,Maui_4,Maui_4_A1,Maui_4_A1_amorphous,occluded light,55.8800608938028,,1996.0,3.0,8.0,,,,tropical_humid,oPOC_proxy
+Schuur_2001,Maui,Maui_4,Maui_4_A1,Maui_4_A1_light,free light,14.7788145539496,,1996.0,3.0,8.0,,,,tropical_humid,fPOC_proxy
+Schuur_2001,Maui,Maui_4,Maui_4_A1,Maui_4_A1_heavy,heavy,-56.717805997588,,1996.0,3.0,8.0,,,,tropical_humid,MAOC_proxy
+Schuur_2001,Maui,Maui_5,Maui_5_AG,Maui_5_AG_amorphous,occluded light,-183.358889773261,,1996.0,10.0,22.0,,,,tropical_humid,oPOC_proxy
+Schuur_2001,Maui,Maui_5,Maui_5_AG,Maui_5_AG_light,free light,-236.13333318033,,1996.0,10.0,22.0,,,,tropical_humid,fPOC_proxy
+Schuur_2001,Maui,Maui_5,Maui_5_AG,Maui_5_AG_heavy,heavy,-204.757017622153,,1996.0,10.0,22.0,,,,tropical_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_LF,free light,172.1,4.0,2007.0,0.0,2.3,,70.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_HF,heavy,103.8,4.0,2007.0,0.0,2.3,,29.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_LF,free light,3.6,4.0,2007.0,2.3,6.3,,28.9181795573241,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_HF,heavy,-14.8,4.0,2007.0,2.3,6.3,,71.0818204426759,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_LF,free light,-12.0,4.0,2007.0,6.3,13.8,,29.9319727891156,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_HF,heavy,-74.0,4.0,2007.0,6.3,13.8,,70.0680272108844,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_LF,free light,-68.3,4.0,2007.0,13.8,21.3,,23.6497545008183,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_HF,heavy,-134.9,4.0,2007.0,13.8,21.3,,76.3502454991817,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_LF,free light,65.0,4.0,2007.0,0.0,2.3,,82.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_HF,heavy,35.7,4.0,2007.0,0.0,2.3,,75.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_LF,free light,50.7,4.0,2007.0,2.3,9.8,,25.5267423014587,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_HF,heavy,5.0,4.0,2007.0,2.3,9.8,,74.4732576985413,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_LF,free light,13.6,4.0,2007.0,9.8,12.2,,26.9872423945044,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_HF,heavy,-59.9,4.0,2007.0,9.8,12.2,,73.0127576054956,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_LF,free light,-122.0,4.0,2007.0,12.2,17.9,,14.1176905721789,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_HF,heavy,-94.8,4.0,2007.0,12.2,17.9,,85.8823094278211,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_LF,free light,-63.2,4.0,2007.0,17.9,26.4,,10.7334525939177,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_HF,heavy,-167.0,4.0,2007.0,17.9,26.4,,89.2665474060823,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_LF,free light,172.1,4.0,2007.0,0.0,2.3,,70.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-A,NWN1_2007-A_HF,heavy,103.8,4.0,2007.0,0.0,2.3,,29.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_LF,free light,3.6,4.0,2007.0,2.3,6.3,,28.9181795573241,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-Ap,NWN1_2007-Ap_HF,heavy,-14.8,4.0,2007.0,2.3,6.3,,71.0818204426759,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_LF,free light,-12.0,4.0,2007.0,6.3,13.8,,29.9319727891156,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1a,NWN1_2007-B1a_HF,heavy,-74.0,4.0,2007.0,6.3,13.8,,70.0680272108844,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_LF,free light,-68.3,4.0,2007.0,13.8,21.3,,23.6497545008183,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN1_2007,NWN1_2007-B1b,NWN1_2007-B1b_HF,heavy,-134.9,4.0,2007.0,13.8,21.3,,76.3502454991817,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_LF,free light,65.0,4.0,2007.0,0.0,2.3,,82.0,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-A,NWN2_2007-A_HF,heavy,35.7,4.0,2007.0,0.0,2.3,,75.0,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_LF,free light,50.7,4.0,2007.0,2.3,9.8,,25.5267423014587,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-Ap,NWN2_2007-Ap_HF,heavy,5.0,4.0,2007.0,2.3,9.8,,74.4732576985413,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_LF,free light,13.6,4.0,2007.0,9.8,12.2,,26.9872423945044,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1a,NWN2_2007-B1a_HF,heavy,-59.9,4.0,2007.0,9.8,12.2,,73.0127576054956,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_LF,free light,-122.0,4.0,2007.0,12.2,17.9,,14.1176905721789,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B1b,NWN2_2007-B1b_HF,heavy,-94.8,4.0,2007.0,12.2,17.9,,85.8823094278211,,temperate_humid,MAOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_LF,free light,-63.2,4.0,2007.0,17.9,26.4,,10.7334525939177,,temperate_humid,fPOC_proxy
+Sierra_2012,Harvard Forest,NWN2_2007,NWN2_2007-B2,NWN2_2007-B2_HF,heavy,-167.0,4.0,2007.0,17.9,26.4,,89.2665474060823,,temperate_humid,MAOC_proxy
+Sollins_2006,Andrews Experimental Forest,Andrews_1,Andrews_1_A,F1,free light,6.0,,2004.0,2.0,5.0,4.9,22.3503259422533,2.98,temperate_humid,fPOC_proxy
+Sollins_2006,Andrews Experimental Forest,Andrews_1,Andrews_1_A,F2,heavy,36.0,,2004.0,2.0,5.0,4.9,10.9251593252402,1.84,temperate_humid,MAOC_proxy
+Sollins_2006,Andrews Experimental Forest,Andrews_1,Andrews_1_A,F3,heavy,55.0,,2004.0,2.0,5.0,4.9,31.4317083790805,10.7,temperate_humid,MAOC_proxy
+Sollins_2006,Andrews Experimental Forest,Andrews_1,Andrews_1_A,F4,heavy,30.0,,2004.0,2.0,5.0,4.9,32.2244282729123,57.5,temperate_humid,MAOC_proxy
+Sollins_2006,Andrews Experimental Forest,Andrews_1,Andrews_1_A,F5,heavy,-59.0,,2004.0,2.0,5.0,4.9,2.6054546628805,16.9,temperate_humid,MAOC_proxy
+Sollins_2006,Andrews Experimental Forest,Andrews_1,Andrews_1_A,F6,heavy,-95.0,,2004.0,2.0,5.0,4.9,0.462923417633174,10.1,temperate_humid,MAOC_proxy
+Sollins_2009,Andrews Experimental Forest,1,1,<1.65,free light,8.0,,2008.0,2.0,5.0,,36.0,3.0,temperate_humid,fPOC_proxy
+Sollins_2009,Andrews Experimental Forest,1,1,1.65-1.85,free light,38.0,,2008.0,2.0,5.0,,28.5,1.8,temperate_humid,fPOC_proxy
+Sollins_2009,Andrews Experimental Forest,1,1,1.85-2.00,heavy,57.0,,2008.0,2.0,5.0,,14.1,10.7,temperate_humid,MAOC_proxy
+Sollins_2009,Andrews Experimental Forest,1,1,2.00-2.28,heavy,32.0,,2008.0,2.0,5.0,,2.7,57.5,temperate_humid,MAOC_proxy
+Sollins_2009,Andrews Experimental Forest,1,1,2.28-2.55,heavy,-58.0,,2008.0,2.0,5.0,,0.7,16.9,temperate_humid,MAOC_proxy
+Sollins_2009,Andrews Experimental Forest,1,1,>2.55,heavy,-95.0,,2008.0,2.0,5.0,,0.2,10.1,temperate_humid,MAOC_proxy
+Sollins_2009,Susua State Forest,1,1,<1.65,free light,95.0,,2008.0,2.0,12.0,,27.5,2.2,tropical_humid,fPOC_proxy
+Sollins_2009,Susua State Forest,1,1,1.65-1.85,free light,107.0,,2008.0,2.0,12.0,,30.0,1.2,tropical_humid,fPOC_proxy
+Sollins_2009,Susua State Forest,1,1,1.85-2.00,heavy,104.0,,2008.0,2.0,12.0,,20.9,2.0,tropical_humid,MAOC_proxy
+Sollins_2009,Susua State Forest,1,1,2.00-2.30,heavy,65.0,,2008.0,2.0,12.0,,13.6,4.5,tropical_humid,MAOC_proxy
+Sollins_2009,Susua State Forest,1,1,2.30-2.60,heavy,83.0,,2008.0,2.0,12.0,,9.1,8.2,tropical_humid,MAOC_proxy
+Sollins_2009,Susua State Forest,1,1,2.60-2.80,heavy,65.0,,2008.0,2.0,12.0,,4.9,45.0,tropical_humid,MAOC_proxy
+Sollins_2009,Susua State Forest,1,1,2.80-3.00,heavy,16.0,,2008.0,2.0,12.0,,3.8,12.4,tropical_humid,MAOC_proxy
+Sollins_2009,Susua State Forest,1,1,>3.00,heavy,-16.0,,2008.0,2.0,12.0,,1.1,24.6,tropical_humid,MAOC_proxy
+Sollins_2009,Kellogg Biological Station,1,1,<1.65,free light,49.0,,2008.0,0.0,25.0,,27.9,0.7,temperate_humid,fPOC_proxy
+Sollins_2009,Kellogg Biological Station,1,1,1.65-1.85,free light,26.0,,2008.0,0.0,25.0,,24.4,0.4,temperate_humid,fPOC_proxy
+Sollins_2009,Kellogg Biological Station,1,1,1.85-2.00,heavy,57.0,,2008.0,0.0,25.0,,16.8,1.0,temperate_humid,MAOC_proxy
+Sollins_2009,Kellogg Biological Station,1,1,2.00-2.30,heavy,83.0,,2008.0,0.0,25.0,,9.2,5.1,temperate_humid,MAOC_proxy
+Sollins_2009,Kellogg Biological Station,1,1,2.30-2.60,heavy,44.0,,2008.0,0.0,25.0,,1.4,17.6,temperate_humid,MAOC_proxy
+Sollins_2009,Kellogg Biological Station,1,1,2.60-2.80,heavy,-60.0,,2008.0,0.0,25.0,,0.1,73.1,temperate_humid,MAOC_proxy
+Sollins_2009,Kellogg Biological Station,1,1,>2.80,heavy,-103.0,,2008.0,0.0,25.0,,0.2,2.0,temperate_humid,MAOC_proxy
+Sollins_2009,Kinabalu National Park,1,1,<1.6,free light,131.0,,2008.0,0.0,5.0,,35.3,2.4,tropical_humid,fPOC_proxy
+Sollins_2009,Kinabalu National Park,1,1,1.6-1.8,free light,115.0,,2008.0,0.0,5.0,,26.5,2.6,tropical_humid,fPOC_proxy
+Sollins_2009,Kinabalu National Park,1,1,1.8-2.0,heavy,121.0,,2008.0,0.0,5.0,,21.4,3.0,tropical_humid,MAOC_proxy
+Sollins_2009,Kinabalu National Park,1,1,2.0-2.2,heavy,118.0,,2008.0,0.0,5.0,,14.4,11.1,tropical_humid,MAOC_proxy
+Sollins_2009,Kinabalu National Park,1,1,2.2-2.4,heavy,108.0,,2008.0,0.0,5.0,,8.1,7.9,tropical_humid,MAOC_proxy
+Sollins_2009,Kinabalu National Park,1,1,2.4-2.6,heavy,83.0,,2008.0,0.0,5.0,,0.4,59.2,tropical_humid,MAOC_proxy
+Sollins_2009,Kinabalu National Park,1,1,2.6-2.9,heavy,7.0,,2008.0,0.0,5.0,,0.6,13.9,tropical_humid,MAOC_proxy
+Swanston_2005,Oak Ridge Reservation,Walker Branch,0-15,Free LF,free light,132.86,12.85,2000.0,0.0,15.0,,25.52,2.17,temperate_humid,fPOC_proxy
+Swanston_2005,Oak Ridge Reservation,Walker Branch,0-15,Occluded LF,occluded light,93.93,7.5,2000.0,0.0,15.0,,16.74,1.08,temperate_humid,oPOC_proxy
+Swanston_2005,Oak Ridge Reservation,Walker Branch,0-15,DF,heavy,58.93,11.06,2000.0,0.0,15.0,,49.69,96.74,temperate_humid,MAOC_proxy
+Swanston_2005,Oak Ridge Reservation,Walker Branch,15-30,Free LF,free light,92.86,12.85,2000.0,15.0,30.0,,23.84,0.44,temperate_humid,fPOC_proxy
+Swanston_2005,Oak Ridge Reservation,Walker Branch,15-30,Occluded LF,occluded light,17.5,7.86,2000.0,15.0,30.0,,14.93,0.24,temperate_humid,oPOC_proxy
+Swanston_2005,Oak Ridge Reservation,Walker Branch,15-30,DF,heavy,-22.5,10.71,2000.0,15.0,30.0,,51.93,99.31,temperate_humid,MAOC_proxy
+Swanston_2005,Oak Ridge Reservation,TVA,0-15,Free LF,free light,281.71,8.03,2000.0,0.0,15.0,,25.58,2.16,temperate_humid,fPOC_proxy
+Swanston_2005,Oak Ridge Reservation,TVA,0-15,Occluded LF,occluded light,112.77,5.74,2000.0,0.0,15.0,,13.33,0.88,temperate_humid,oPOC_proxy
+Swanston_2005,Oak Ridge Reservation,TVA,0-15,DF,heavy,157.66,5.355,2000.0,0.0,15.0,,51.92,96.96,temperate_humid,MAOC_proxy
+Swanston_2005,Oak Ridge Reservation,TVA,15-30,Free LF,free light,213.24,8.03,2000.0,15.0,30.0,,19.27,0.5,temperate_humid,fPOC_proxy
+Swanston_2005,Oak Ridge Reservation,TVA,15-30,Occluded LF,occluded light,65.64,6.5,2000.0,15.0,30.0,,15.59,0.32,temperate_humid,oPOC_proxy
+Swanston_2005,Oak Ridge Reservation,TVA,15-30,DF,heavy,71.8,4.59,2000.0,15.0,30.0,,54.71,99.18,temperate_humid,MAOC_proxy
+Trumbore_1990,Tama_County_Iowa,S59Iowa-86-1,S59Iowa-86-1-1,S59Iowa-86-1-1-HF,heavy,-103.0,,1959.0,0.0,16.5,2.35,98.9,,temperate_humid,MAOC_proxy
+Trumbore_1990,Tama_County_Iowa,S59Iowa-86-1,S59Iowa-86-1-2,S59Iowa-86-1-2-HF,heavy,-163.1,,1959.0,16.5,28.0,1.95,87.7,,temperate_humid,MAOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1959,Musick_Amador_1959_A1,Musick_Amador_1959_A1_LF1,free light,21.0,,1990.0,0.0,23.0,3.9,9.0,,temperate_humid,fPOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1959,Musick_Amador_1959_A1,Musick_Amador_1959_A1_LF2,free light,-43.0,,1990.0,0.0,23.0,3.9,34.0,,temperate_humid,fPOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1959,Musick_Amador_1959_A1,Musick_Amador_1959_A1_HF,heavy,-48.0,,1990.0,0.0,23.0,3.9,57.0,,temperate_humid,MAOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1990,Musick_Amador_1990_A1,Musick_Amador_1990_A1_LF1,free light,266.0,,1990.0,0.0,12.0,2.8,11.0,,temperate_humid,fPOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1990,Musick_Amador_1990_A1,Musick_Amador_1990_A1_LF2,free light,107.0,,1990.0,0.0,12.0,2.8,47.0,,temperate_humid,fPOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1990,Musick_Amador_1990_A1,Musick_Amador_1990_A1_HF,heavy,66.0,,1990.0,0.0,12.0,2.8,42.0,,temperate_humid,MAOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1990,Musick_Amador_1990_A2,Musick_Amador_1990_A2_LF1,free light,260.0,,1990.0,12.0,23.0,1.8,7.0,,temperate_humid,fPOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1990,Musick_Amador_1990_A2,Musick_Amador_1990_A2_LF2,free light,65.0,,1990.0,12.0,23.0,1.8,43.0,,temperate_humid,fPOC_proxy
+Trumbore_1993,Musick_Amador,Musick_Amador_1990,Musick_Amador_1990_A2,Musick_Amador_1990_A2_HF,heavy,47.0,,1990.0,12.0,23.0,1.8,50.0,,temperate_humid,MAOC_proxy
+Camargo_1999,Fazenda Victoria,compMF_1992,compMF_1992,compMF_1992_LF,free light,141.0,,1993.0,0.0,10.0,2.87,,,tropical_humid,fPOC_proxy
+Camargo_1999,Fazenda Victoria,compMF_1992,compMF_1992,compMF_1992_HF,heavy,125.0,,1993.0,0.0,10.0,2.87,,91.0,tropical_humid,MAOC_proxy
+Camargo_1999,Fazenda Victoria,compCAP_1992_1,compCAP_1992_1,compCAP_1992_1_LF,free light,148.0,,1993.0,0.0,10.0,2.72,,,tropical_humid,fPOC_proxy
+Camargo_1999,Fazenda Victoria,compCAP_1992_1,compCAP_1992_1,compCAP_1992_1_HF,heavy,124.0,,1993.0,0.0,10.0,2.72,,91.3,tropical_humid,MAOC_proxy
+Camargo_1999,Fazenda Victoria,compCAP_1992_2,compCAP_1992_2,compCAP_1992_2_LF,free light,162.0,,1993.0,0.0,10.0,2.77,,,tropical_humid,fPOC_proxy
+Camargo_1999,Fazenda Victoria,compCAP_1992_2,compCAP_1992_2,compCAP_1992_2_HF,heavy,134.0,,1993.0,0.0,10.0,2.77,,91.7,tropical_humid,MAOC_proxy
+Camargo_1999,Fazenda Victoria,compDP_1992,compDP_1992,compDP_1992_LF,free light,132.0,,1993.0,0.0,10.0,2.86,,,tropical_humid,fPOC_proxy
+Camargo_1999,Fazenda Victoria,compDP_1992,compDP_1992,compDP_1992_HF,heavy,109.0,,1993.0,0.0,10.0,2.86,,91.1,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,MFC_1996,MFC_1996_1,MFC_1996_1_heavy,heavy,113.23,,1996.0,0.0,5.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,MFC_1996,MFC_1996_2,MFC_1996_2_heavy,heavy,1.0,,1996.0,5.0,10.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,MFC_1996,MFC_1996_3,MFC_1996_3_heavy,heavy,-146.18,,1996.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,CAP_1996,CAP_1996_1,CAP_1996_1_heavy,heavy,95.54,,1996.0,0.0,5.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,CAP_1996,CAP_1996_2,CAP_1996_2_heavy,heavy,-17.01,,1996.0,5.0,10.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,CAP_1996,CAP_1996_3,CAP_1996_3_heavy,heavy,-133.84,,1996.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,MP_1996,MP_1996_1,MP_1996_1_heavy,heavy,138.02,,1996.0,0.0,5.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,MP_1996,MP_1996_2,MP_1996_2_heavy,heavy,-24.19,,1996.0,5.0,10.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,MP_1996,MP_1996_3,MP_1996_3_heavy,heavy,-169.55,,1996.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,DP_1996,DP_1996_1,DP_1996_1_heavy,heavy,153.94,,1996.0,0.0,5.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,DP_1996,DP_1996_2,DP_1996_2_heavy,heavy,-40.75,,1996.0,5.0,10.0,,,,tropical_humid,MAOC_proxy
+Telles_2011,Fazenda Victoria,DP_1996,DP_1996_3,DP_1996_3_heavy,heavy,-191.16,,1996.0,10.0,20.0,,,,tropical_humid,MAOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1959,Trumbore Falbrook 1959 0-10,Trumbore Falbrook 1959 0-10 HF,heavy,-43.34,,1959.0,0.0,10.0,0.99862,26.1180428992009,96.6,dryland,MAOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1959,Trumbore Falbrook 1959 10-23,Trumbore Falbrook 1959 10-23 HF,heavy,-135.0,,1959.0,10.0,23.0,0.391249,57.9807232734141,98.63,dryland,MAOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1992,Trumbore Falbrook 1992 0-4,Trumbore Falbrook 1992 0-4 HF,heavy,165.8,,1992.0,0.0,4.0,2.159872,25.3214079352851,84.14,dryland,MAOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1992,Trumbore Falbrook 1992 0-4,Trumbore Falbrook 1992 0-4 LF,free light,189.3,,1992.0,0.0,4.0,2.159872,74.6785920647149,15.86,dryland,fPOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1992,Trumbore Falbrook 1992 4-8,Trumbore Falbrook 1992 4-8 HF,heavy,109.6,,1992.0,4.0,8.0,1.5766225,30.6371690116055,95.65,dryland,MAOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1992,Trumbore Falbrook 1992 4-8,Trumbore Falbrook 1992 4-8 LF,free light,171.5,,1992.0,4.0,8.0,1.5766225,69.3628309883945,4.35,dryland,fPOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1992,Trumbore Falbrook 1992 8-12,Trumbore Falbrook 1992 8-12 HF,heavy,17.0,,1992.0,8.0,12.0,0.66578,68.75844873682,97.4,dryland,MAOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1992,Trumbore Falbrook 1992 12-27,Trumbore Falbrook 1992 12-27 HF,heavy,-87.0,,1992.0,12.0,27.0,0.406983148148148,84.7977092913069,98.6035390946502,dryland,MAOC_proxy
+Trumbore_1996,Trumbore Falbrook,Trumbore Falbrook 1992,Trumbore Falbrook 1992 12-27,Trumbore Falbrook 1992 12-27 LF,free light,-50.3,,1992.0,12.0,27.0,0.406983148148148,15.2022907086931,1.39646090534979,dryland,fPOC_proxy
+Trumbore_1996,Trumbore Ahwahnee,Trumbore Ahwahnee 1959,Trumbore Ahwahnee 1959 0-5,Trumbore Ahwahnee 1959 0-5 HF,heavy,-46.6,,1959.0,0.0,5.0,2.14586,24.6455966372457,85.3,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Ahwahnee,Trumbore Ahwahnee 1992,Trumbore Ahwahnee 1992 0-6,Trumbore Ahwahnee 1992 0-6 HF,heavy,31.23,,1992.0,0.0,6.0,3.2132,20.5278227312337,77.6,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Ahwahnee,Trumbore Ahwahnee 1992,Trumbore Ahwahnee 1992 0-6,Trumbore Ahwahnee 1992 0-6 LF,free light,143.8,,1992.0,0.0,6.0,3.2132,79.4721772687663,22.4,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Ahwahnee,Trumbore Ahwahnee 1992,Trumbore Ahwahnee 1992 12-17,Trumbore Ahwahnee 1992 12-17 HF,heavy,-26.8,,1992.0,12.0,17.0,2.085695,55.6239047415849,91.35,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Ahwahnee,Trumbore Ahwahnee 1992,Trumbore Ahwahnee 1992 12-17,Trumbore Ahwahnee 1992 12-17 LF,free light,26.4,,1992.0,12.0,17.0,2.085695,44.3760952584151,8.65,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Ahwahnee,Trumbore Ahwahnee 1992,Trumbore Ahwahnee 1992 17-25,Trumbore Ahwahnee 1992 17-25 HF,heavy,-94.35,,1992.0,17.0,25.0,1.97562,40.170680596471,88.18,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1958,Trumbore Musick 1958 0-18,Trumbore Musick 1958 0-18 HF,heavy,-59.1,,1959.0,0.0,18.0,3.82139,46.3967823226627,87.34,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1958,Trumbore Musick 1958 0-18,Trumbore Musick 1958 0-18 LF,free light,-46.8,,1959.0,0.0,18.0,3.82139,53.6032176773373,12.66,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 0-7,Trumbore Musick 1992 0-7 HF,heavy,23.7,,1992.0,0.0,7.0,4.837383,39.9247485675623,81.49,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 0-7,Trumbore Musick 1992 0-7 LF,free light,163.7,,1992.0,0.0,7.0,4.837383,60.0752514324377,18.51,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 7-13,Trumbore Musick 1992 7-13 HF,heavy,-15.6,,1992.0,7.0,13.0,2.555426,49.7128854445404,93.41,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 7-13,Trumbore Musick 1992 7-13 LF,free light,-16.3,,1992.0,7.0,13.0,2.555426,50.2871145554596,6.59,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 13-19,Trumbore Musick 1992 13-19 HF,heavy,-33.196,,1992.0,13.0,19.0,2.81743534947676,50.7259554426127,91.03,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 13-19,Trumbore Musick 1992 13-19 LF,free light,21.3,,1992.0,13.0,19.0,2.81743534947676,49.2740445573873,8.05968362131906,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 19-30,Trumbore Musick 1992 19-30 HF,heavy,-17.84,,1992.0,19.0,30.0,1.83682821284404,48.2457746349547,91.36,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Musick,Trumbore Musick 1992,Trumbore Musick 1992 19-30,Trumbore Musick 1992 19-30 LF,free light,-16.3,,1992.0,19.0,30.0,1.83682821284404,51.7542253650453,8.36873394495413,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1 1959,Trumbore Shaver 1 1959 0-20,Trumbore Shaver 1 1959 0-20 HF,heavy,-83.19,,1959.0,0.0,20.0,,,78.4,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1 1959,Trumbore Shaver 1 1959 0-20,Trumbore Shaver 1 1959 0-20 LF,free light,-35.8,,1959.0,0.0,20.0,,,21.6,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 2 1959,Trumbore Shaver 2 1959 0-15,Trumbore Shaver 2 1959 0-15 HF,heavy,-83.2,,1959.0,0.0,15.0,3.776624,20.9558589894043,82.44,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 2 1959,Trumbore Shaver 2 1959 0-15,Trumbore Shaver 2 1959 0-15 LF,free light,-35.8,,1959.0,0.0,15.0,3.776624,79.0441410105957,17.56,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1992,Trumbore Shaver 1992 0-5,Trumbore Shaver 1992 0-5 HF,heavy,47.6,,1992.0,0.0,5.0,5.1783,24.3323098314119,63.0,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1992,Trumbore Shaver 1992 0-5,Trumbore Shaver 1992 0-5 LF,free light,144.8,,1992.0,0.0,5.0,5.1783,75.6676901685882,37.0,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1992,Trumbore Shaver 1992 5-10,Trumbore Shaver 1992 5-10 HF,heavy,55.0,,1992.0,5.0,10.0,2.6936,51.7894267894268,93.0,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1992,Trumbore Shaver 1992 5-10,Trumbore Shaver 1992 5-10 LF,free light,101.4,,1992.0,5.0,10.0,2.6936,48.2105732105732,4.3,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1992,Trumbore Shaver 1992 10-20,Trumbore Shaver 1992 10-20 HF,heavy,16.2,,1992.0,10.0,20.0,1.58495347414421,27.0039472440096,85.6,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Shaver,Trumbore Shaver 1992,Trumbore Shaver 1992 10-20,Trumbore Shaver 1992 10-20 LF,free light,-64.2,,1992.0,10.0,20.0,1.58495347414421,72.9960527559904,14.0067006554989,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1959,Trumbore Corbett 1959 0-10,Trumbore Corbett 1959 0-10 HF,heavy,-38.7,,1959.0,0.0,10.0,5.21224,15.5154789495495,74.88,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1959,Trumbore Corbett 1959 0-10,Trumbore Corbett 1959 0-10 LF,free light,-32.4,,1959.0,0.0,10.0,5.21224,84.4845210504505,25.12,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1959,Trumbore Corbett 1959 10-20,Trumbore Corbett 1959 10-20 HF,heavy,-26.7,,1959.0,10.0,20.0,1.2772033,26.1668052376626,90.57,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1992,Trumbore Corbett 1992 0-6,Trumbore Corbett 1992 0-6 HF,heavy,118.4,,1992.0,0.0,6.0,5.535822,17.3965853670873,67.82,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1992,Trumbore Corbett 1992 6-13,Trumbore Corbett 1992 6-13 HF,heavy,181.8,,1992.0,6.0,13.0,2.15688606480836,25.0701917483816,84.4899175377468,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1992,Trumbore Corbett 1992 6-13,Trumbore Corbett 1992 6-13 LF,free light,95.3,,1992.0,6.0,13.0,2.15688606480836,74.9298082516184,15.5100824622532,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1992,Trumbore Corbett 1992 13-23,Trumbore Corbett 1992 13-23 HF,heavy,106.5,,1992.0,13.0,23.0,0.755100294910987,47.7179052830099,90.0795108793382,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Corbett,Trumbore Corbett 1992,Trumbore Corbett 1992 13-23,Trumbore Corbett 1992 13-23 LF,free light,38.1,,1992.0,13.0,23.0,0.755100294910987,52.2820947169902,9.92048912066175,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Chiquito,Trumbore Chiquito 1959,Trumbore Chiquito 1959 0-20,Trumbore Chiquito 1959 0-20 HF,heavy,-106.2,,1959.0,0.0,20.0,3.32504,18.5121381998412,84.32,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Chiquito,Trumbore Chiquito 1992,Trumbore Chiquito 1992 0-4,Trumbore Chiquito 1992 0-4 HF,heavy,-3.2,,1992.0,0.0,4.0,2.740116,17.9961724248171,85.02,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Chiquito,Trumbore Chiquito 1992,Trumbore Chiquito 1992 0-4,Trumbore Chiquito 1992 0-4 LF,free light,93.3,,1992.0,0.0,4.0,2.740116,82.003827575183,14.98,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Chiquito,Trumbore Chiquito 1992,Trumbore Chiquito 1992 4-17,Trumbore Chiquito 1992 4-17 HF,heavy,-67.6,,1992.0,4.0,17.0,2.27934661654135,28.8679218520279,94.0,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Chiquito,Trumbore Chiquito 1992,Trumbore Chiquito 1992 4-17,Trumbore Chiquito 1992 4-17 LF,free light,-53.0,,1992.0,4.0,17.0,2.27934661654135,71.1320781479721,5.89366272824919,temperate_humid,fPOC_proxy
+Trumbore_1996,Trumbore Chiquito,Trumbore Chiquito 1992,Trumbore Chiquito 1992 17-30,Trumbore Chiquito 1992 17-30 HF,heavy,-133.41,,1992.0,17.0,30.0,1.45916195329994,41.9297528020343,88.67,temperate_humid,MAOC_proxy
+Trumbore_1996,Trumbore Chiquito,Trumbore Chiquito 1992,Trumbore Chiquito 1992 17-30,Trumbore Chiquito 1992 17-30 LF,free light,-142.3,,1992.0,17.0,30.0,1.45916195329994,58.0702471979657,11.0913155568651,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Falbrook,Trumbore Falbrook 2005,Trumbore Falbrook 2005 12-20,Trumbore Falbrook 2005 12-20 HF,heavy,-41.9,,2005.0,12.0,20.0,0.2322591627749,76.2822239897855,98.4291415470833,dryland,MAOC_proxy
+Koarashi_2012,Trumbore Falbrook,Trumbore Falbrook 2005,Trumbore Falbrook 2005 12-20,Trumbore Falbrook 2005 12-20 LF,free light,59.8,,2005.0,12.0,20.0,0.2322591627749,23.7177760102145,0.458928419801308,dryland,fPOC_proxy
+Koarashi_2012,Trumbore Falbrook,Trumbore Falbrook 2005,Trumbore Falbrook 2005 20-30,Trumbore Falbrook 2005 20-30 HF,heavy,-89.8,,2005.0,20.0,30.0,0.141998954209308,75.8277483771187,97.8860088145215,dryland,MAOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2001 (GR-PP-1),Trumbore Musick 2001 (GR-PP-1) 0-7,Trumbore Musick 2001 (GR-PP-1) 0-7 HF,heavy,63.0,,2005.0,0.0,7.0,,,89.5686958305554,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2001 (GR-PP-1),Trumbore Musick 2001 (GR-PP-1) 0-7,Trumbore Musick 2001 (GR-PP-1) 0-7 LF,free light,154.3,,2005.0,0.0,7.0,,,10.4313041694446,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2001 (GR-PP-1),Trumbore Musick 2001 (GR-PP-1) 7-15,Trumbore Musick 2001 (GR-PP-1) 7-15 HF,heavy,44.4,,2005.0,7.0,15.0,,,95.2369362572103,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2001 (GR-PP-1),Trumbore Musick 2001 (GR-PP-1) 7-15,Trumbore Musick 2001 (GR-PP-1) 7-15 LF,free light,66.9,,2005.0,7.0,15.0,,,4.76306374278969,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2001 (GR-PP-1),Trumbore Musick 2001 (GR-PP-1) 15-27,Trumbore Musick 2001 (GR-PP-1) 15-27 HF,heavy,20.4099970492195,,2005.0,15.0,27.0,1.14340194226015,47.0450958156901,97.8026435081357,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2001 (GR-PP-1),Trumbore Musick 2001 (GR-PP-1) 15-27,Trumbore Musick 2001 (GR-PP-1) 15-27 LF,free light,41.1948701430838,,2005.0,15.0,27.0,1.14340194226015,52.9549041843099,1.91246810791345,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2009,Trumbore Musick 2009 5-20,Trumbore Musick 2009 5-20 HF,heavy,-12.1179077235939,,2005.0,5.0,20.0,2.45431115351506,49.5727690540576,93.59,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Musick,Trumbore Musick 2009,Trumbore Musick 2009 5-20,Trumbore Musick 2009 5-20 LF,free light,-14.5361766513454,,2005.0,5.0,20.0,2.45431115351506,50.4272309459424,4.65103778096604,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2001 (GR-SP),Trumbore Shaver 2001 (GR-SP) 0-4,Trumbore Shaver 2001 (GR-SP) 0-4 HF,heavy,78.5,,2005.0,0.0,4.0,,,22.6101218369261,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2001 (GR-SP),Trumbore Shaver 2001 (GR-SP) 0-4,Trumbore Shaver 2001 (GR-SP) 0-4 LF,free light,166.4,,2005.0,0.0,4.0,,,77.3898781630739,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2001 (GR-SP),Trumbore Shaver 2001 (GR-SP) 4-13,Trumbore Shaver 2001 (GR-SP) 4-13 HF,heavy,70.6,,2005.0,4.0,13.0,,,91.8096936374669,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2001 (GR-SP),Trumbore Shaver 2001 (GR-SP) 4-13,Trumbore Shaver 2001 (GR-SP) 4-13 LF,free light,42.1,,2005.0,4.0,13.0,,,8.19030636253313,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2001 (GR-SP),Trumbore Shaver 2001 (GR-SP) 13-28,Trumbore Shaver 2001 (GR-SP) 13-28 HF,heavy,43.4162358875287,,2005.0,13.0,28.0,1.39563226522034,42.5501109272576,95.7811414496537,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2001 (GR-SP),Trumbore Shaver 2001 (GR-SP) 13-28,Trumbore Shaver 2001 (GR-SP) 13-28 LF,free light,-3.08207855436071,,2005.0,13.0,28.0,1.39563226522034,57.4498890727424,3.80355402387327,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2005,Trumbore Shaver 2005 10-20,Trumbore Shaver 2005 10-20 HF,heavy,66.0,,2005.0,10.0,20.0,1.17890729999893,37.6977842846918,92.5879022646007,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2005,Trumbore Shaver 2005 10-20,Trumbore Shaver 2005 10-20 LF,free light,-17.2,,2005.0,10.0,20.0,1.17890729999893,62.3022157153082,6.11659021359556,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2009,Trumbore Shaver 2009 5-20,Trumbore Shaver 2009 5-20 HF,heavy,56.1311762171144,,2005.0,5.0,20.0,2.58849053489655,28.5667260525467,89.09,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Shaver,Trumbore Shaver 2009,Trumbore Shaver 2009 5-20,Trumbore Shaver 2009 5-20 LF,free light,37.5887703521718,,2005.0,5.0,20.0,2.58849053489655,71.4332739474533,8.18523034482759,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Chiquito,Trumbore Chiquito 2001 (GR-RF-1),Trumbore Chiquito 2001 (GR-RF-1) 0-3,Trumbore Chiquito 2001 (GR-RF-1) 0-3 HF,heavy,12.1,,2005.0,0.0,3.0,,,69.2822802197802,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Chiquito,Trumbore Chiquito 2001 (GR-RF-1),Trumbore Chiquito 2001 (GR-RF-1) 0-3,Trumbore Chiquito 2001 (GR-RF-1) 0-3 LF,free light,59.2,,2005.0,0.0,3.0,,,30.7177197802198,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Chiquito,Trumbore Chiquito 2001 (GR-RF-1),Trumbore Chiquito 2001 (GR-RF-1) 3-8,Trumbore Chiquito 2001 (GR-RF-1) 3-8 HF,heavy,2.9,,2005.0,3.0,8.0,,,76.2305077709452,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Chiquito,Trumbore Chiquito 2001 (GR-RF-1),Trumbore Chiquito 2001 (GR-RF-1) 3-8,Trumbore Chiquito 2001 (GR-RF-1) 3-8 LF,free light,-1.9,,2005.0,3.0,8.0,,,23.7694922290548,temperate_humid,fPOC_proxy
+Koarashi_2012,Trumbore Chiquito,Trumbore Chiquito 2001 (GR-RF-1),Trumbore Chiquito 2001 (GR-RF-1) 8-27,Trumbore Chiquito 2001 (GR-RF-1) 8-27 HF,heavy,53.344127482813,,2005.0,8.0,27.0,1.19192158130933,62.8660194378645,96.2191148520228,temperate_humid,MAOC_proxy
+Koarashi_2012,Trumbore Chiquito,Trumbore Chiquito 2001 (GR-RF-1),Trumbore Chiquito 2001 (GR-RF-1) 8-27,Trumbore Chiquito 2001 (GR-RF-1) 8-27 LF,free light,-18.9467459080879,,2005.0,8.0,27.0,1.19192158130933,37.1339805621355,3.58351818742241,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Falbrook,Trumbore Falbrook 2005,Trumbore Falbrook 2005 A1 (0-3),Trumbore Falbrook 2005 A1 (0-3) HF,heavy,120.5,2.0,2005.0,0.0,3.0,9.93332097963529,4.64684287552246,56.7,dryland,MAOC_proxy
+Trumbore_unpublished,Trumbore Falbrook,Trumbore Falbrook 2005,Trumbore Falbrook 2005 A1 (0-3),Trumbore Falbrook 2005 A1 (0-3) LF,free light,100.7,1.9,2005.0,0.0,3.0,9.93332097963529,95.3531571244775,43.3,dryland,fPOC_proxy
+Trumbore_unpublished,Trumbore Falbrook,Trumbore Falbrook 2005,Trumbore Falbrook 2005 A2 (3-12),Trumbore Falbrook 2005 A2 (3-12) HF,heavy,84.9,2.5,2005.0,3.0,12.0,0.342132776437989,78.0355715919316,99.58,dryland,MAOC_proxy
+Trumbore_unpublished,Trumbore Falbrook,Trumbore Falbrook 2005,Trumbore Falbrook 2005 A2 (3-12),Trumbore Falbrook 2005 A2 (3-12) LF,free light,33.6,1.9,2005.0,3.0,12.0,0.342132776437989,21.9644284080684,0.42,dryland,fPOC_proxy
+Trumbore_unpublished,Trumbore Ahwahnee,Trumbore Ahwahnee 2005,Trumbore Ahwahnee 2005 A1,Trumbore Ahwahnee 2005 A1 HF,heavy,-45.9,1.7,2005.0,0.0,10.0,5.6,0.808196281274972,1.78651432133326,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Ahwahnee,Trumbore Ahwahnee 2005,Trumbore Ahwahnee 2005 A1,Trumbore Ahwahnee 2005 A1 LF,free light,38.8,1.8,2005.0,0.0,10.0,5.6,99.191803718725,20.4,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Ahwahnee,Trumbore Ahwahnee 2005,Trumbore Ahwahnee 2005 A2,Trumbore Ahwahnee 2005 A2 HF,heavy,-87.3,1.6,2005.0,10.0,20.0,3.3,0.5808938009327,1.16356832774743,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Ahwahnee,Trumbore Ahwahnee 2005,Trumbore Ahwahnee 2005 A2,Trumbore Ahwahnee 2005 A2 LF,free light,-24.2,1.7,2005.0,10.0,20.0,3.3,99.4191061990673,12.7,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Musick,Trumbore Musick 2005,Trumbore Musick 2005 E (0-7),Trumbore Musick 2005 E (0-7) HF,heavy,92.1,1.9,2005.0,0.0,7.0,3.1,52.4622573039631,95.7,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Musick,Trumbore Musick 2005,Trumbore Musick 2005 E (0-7),Trumbore Musick 2005 E (0-7) LF,free light,112.8,2.4,2005.0,0.0,7.0,3.1,47.5377426960369,4.3,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Musick,Trumbore Musick 2005,Trumbore Musick 2005 A (7-21),Trumbore Musick 2005 A (7-21) HF,heavy,77.8,1.8,2005.0,7.0,21.0,2.1,68.0632369855903,97.32,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Musick,Trumbore Musick 2005,Trumbore Musick 2005 A (7-21),Trumbore Musick 2005 A (7-21) LF,free light,119.3,2.0,2005.0,7.0,21.0,2.1,31.9367630144097,2.68,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Shaver,Trumbore Shaver 2005,Trumbore Shaver 2005 A1 (0-5),Trumbore Shaver 2005 A1 (0-5) HF,heavy,56.9,1.8,2005.0,0.0,5.0,4.21332014238991,16.0731752187061,76.77,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Shaver,Trumbore Shaver 2005,Trumbore Shaver 2005 A1 (0-5),Trumbore Shaver 2005 A1 (0-5) LF,free light,125.8,,2005.0,0.0,5.0,4.21332014238991,83.9268247812939,23.23,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Shaver,Trumbore Shaver 2005,Trumbore Shaver 2005 A2 (5-10),Trumbore Shaver 2005 A2 (5-10) HF,heavy,55.3,1.8,2005.0,5.0,10.0,1.81237159211233,18.4810691542717,81.92,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Shaver,Trumbore Shaver 2005,Trumbore Shaver 2005 A2 (5-10),Trumbore Shaver 2005 A2 (5-10) LF,free light,19.1,,2005.0,5.0,10.0,1.81237159211233,81.5189308457283,18.08,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Chiquito,Trumbore Chiquito 2005,Trumbore Chiquito 2005 A1 (0-4),Trumbore Chiquito 2005 A1 (0-4) HF,heavy,17.2,1.8,2005.0,0.0,4.0,3.11125502357286,9.17443254795261,87.66,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Chiquito,Trumbore Chiquito 2005,Trumbore Chiquito 2005 A1 (0-4),Trumbore Chiquito 2005 A1 (0-4) LF,free light,82.4,1.8,2005.0,0.0,4.0,3.11125502357286,90.8255674520474,12.34,temperate_humid,fPOC_proxy
+Trumbore_unpublished,Trumbore Chiquito,Trumbore Chiquito 2005,Trumbore Chiquito 2005 A2 (4-17),Trumbore Chiquito 2005 A2 (4-17) HF,heavy,-51.1,1.9,2005.0,4.0,17.0,2.4596443204124,16.4904919311952,78.4,temperate_humid,MAOC_proxy
+Trumbore_unpublished,Trumbore Chiquito,Trumbore Chiquito 2005,Trumbore Chiquito 2005 A2 (4-17),Trumbore Chiquito 2005 A2 (4-17) LF,free light,-3.1,1.6,2005.0,4.0,17.0,2.4596443204124,83.5095080688047,21.6,temperate_humid,fPOC_proxy
+Zachary_2020,Sopron_Mountains,Haplic_Luvisol,native,S+A,heavy,51.0,2.1,2015.0,0.0,20.0,2.97,,,temperate_humid,MAOC_proxy
+Zachary_2020,Sopron_Mountains,Haplic_Luvisol,native,POM,free light,75.2,1.9,2015.0,0.0,20.0,2.97,,,temperate_humid,fPOC_proxy

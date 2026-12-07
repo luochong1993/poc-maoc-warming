@@ -1,0 +1,47 @@
+{
+  "source": {
+    "dataset": "Ito, A. & Wagai, R. (2016) Global map of clay minerals in terrestrial soils. PANGAEA, doi:10.1594/PANGAEA.868929 (CC-BY-3.0); paper Sci. Data 4:170103 (2017)",
+    "zip_sha256": "7886353199b8af645a3a61bd403d47674d9aa0c82baf0b503f30a76ba4e23546",
+    "file": "clay_fraction_hd_v1r1.nc4 (0.5 deg)",
+    "file_sha256": "f5a4865fad990108244f0c860595e701566350ada7610aa764c01235d5b50e01",
+    "layer": "topsoil, % of clay"
+  },
+  "definition": "p_HM=(illite/mica+smectite+vermiculite+chlorite)/(those+kaolinite+gibbsite); HM if >=0.5. Mineral groups follow Georgiou et al. 2022 (Nat Commun 13:3797). Ito & Wagai assign composition by dominant USDA soil order per 2' cell then average to 0.5 deg, so this is a soil-order-based mineralogy estimate, not a site assay.",
+  "role": "baseline-static stratification only; not a model feature; fixed under warming",
+  "domain_main": {
+    "HM": {
+      "n": 39967,
+      "area_Mkm2": 86.99315864750282
+    },
+    "LM": {
+      "n": 7319,
+      "area_Mkm2": 21.69352862036193
+    },
+    "unclassified": {
+      "n": 522,
+      "area_Mkm2": 1.3139469215882382
+    }
+  },
+  "p_HM_domain_quantiles": {
+    "0.05": 0.12597892421586643,
+    "0.25": 0.6373922208223312,
+    "0.5": 0.7352978051139034,
+    "0.75": 0.9311704620561871,
+    "0.95": 1.0
+  },
+  "validation_vs_Sun_Calyactivity1_sites": {
+    "n_sites_both_classified": 1781,
+    "crosstab_rows_Sun_cols_ours": {
+      "HM": {
+        "HM": 1513,
+        "LM": 0
+      },
+      "LM": {
+        "HM": 0,
+        "LM": 268
+      }
+    },
+    "agreement": 1.0,
+    "n_sites_sun_unclassified_or_missing": 5
+  }
+}

@@ -1,0 +1,2 @@
+Code availability
+All analysis and figure-generation code will be deposited alongside the data products listed under Data availability.

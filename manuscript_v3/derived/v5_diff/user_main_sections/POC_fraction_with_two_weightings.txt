@@ -1,0 +1,5 @@
+POC fraction with two weightings
+To ensure internal consistency with stock budgets, fPOC was derived directly from predicted POC and MAOC stocks rather than modelled independently. Area-weighted and stock-weighted fPOC were defined as:
+f_area = [ sum_i A_i POC_i / (POC_i + MAOC_i) ] / sum_i A_i   (4)
+f_stock = [ sum_i A_i POC_i ] / [ sum_i A_i (POC_i + MAOC_i) ]   (5)
+We report ΔfPOC in percentage points and relative to baseline, alongside 95% intervals and the fraction of ensemble members with ΔfPOC < 0, without imposing an arbitrary threshold for a "structural shift".
